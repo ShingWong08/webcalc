@@ -1,0 +1,30 @@
+# Local reference repo (separate git repository, not part of WebCal)
+opt-mentor/
+
+# AI / editor / IDE local configs
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Local Python / tooling artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs, temp files, local backups & secrets
+*.log
+*.tmp
+*.bak
+*.zip
+.env
+.env.*

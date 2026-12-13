@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>2 fx-50FH II, fx-3650P II vs older models · WebCal</title>
+<meta name="description" content="Compare features, programming, accuracy, speed and known bugs across the four DSE models.">
+<link rel="alternate" hreflang="zh-Hant-HK" href="../../guides/fx50FHIIVsOlderModels.html">
+<link rel="alternate" hreflang="en" href="fx50FHIIVsOlderModels.html">
+<link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+<script>{let theme=null;try{theme=localStorage.getItem("webcal_theme");}catch{}if(theme!=="light"&&theme!=="dark"){theme="light";if(matchMedia("(prefers-color-scheme: dark)").matches){theme="dark";}}document.documentElement.dataset.theme=theme;try{if(localStorage.getItem("webcal_sidebar")==="collapsed"){document.documentElement.dataset.sidebar="collapsed";}const w=Number(localStorage.getItem("webcal_sidebar_w"));if(w>=200&&w<=480){document.documentElement.style.setProperty("--sidebar-w",w+"px");}}catch{}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&amp;family=Google+Sans+Code:wght@400..700&amp;family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&amp;family=Noto+Sans+HK:wght@400..700&amp;display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha256-AOCwlBcbB/WEIgdfRptP6sKy97zhruyUPAjaTWl/Tc8=" crossorigin="anonymous">
+<link rel="stylesheet" href="../../assets/site.css?v=20261213-prog-v6">
+<script src="../../assets/search-index.js?v=de8943891f124d7f" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha256-+hQEmLjPyDAsvl58sb28H5Urw4s/oljt4J5z7b+adLw=" crossorigin="anonymous" defer></script>
+<script src="../../assets/site.js?v=20261214-guides-v1" defer></script>
+</head>
+<body data-lang="en" data-root="../../" id="top" data-page="guides/fx50FHIIVsOlderModels">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+<button class="menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="sidebar">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+<a class="brand" href="../index.html">
+<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="#121821" stroke="#0B57D0" stroke-width="1.5"/><rect x="6" y="5.5" width="20" height="7" rx="1.8" fill="#CFE0CD"/><circle cx="8.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="23.5" cy="17" r="1.7" fill="#6EA8FE"/><circle cx="8.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="22.5" r="1.7" fill="#E8EDF4"/><rect x="21.8" y="20.8" width="3.4" height="3.4" rx="1" fill="#F5B942"/></svg>
+<span>WebCal</span><span class="brand-model">fx-50FH</span>
+</a>
+<div class="search-wrap" role="search">
+<svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<input class="search-input" id="global-search" type="search" placeholder="Search programs or guides…" aria-label="Search programs or guides…" autocomplete="off">
+<span class="search-kbd">/</span>
+<div class="search-results" id="search-results" hidden></div>
+</div>
+<div class="topbar-tools">
+<a class="lang-switch" href="../../guides/fx50FHIIVsOlderModels.html" hreflang="zh-Hant-HK" aria-label="繁體中文">中文</a>
+<button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch light/dark theme" title="Switch light/dark theme">
+<svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
+</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar" aria-label="Categories">
+<ul class="side-list">
+<li><a class="side-link" href="../index.html"><span>Overview</span></a></li>
+<li><a class="side-link" href="../index.html#guides" aria-current="page"><span>Guides &amp; Tips</span><span class="side-count">26</span></a></li>
+</ul>
+<div class="side-group">
+<div class="side-group-title">Categories</div>
+<ul class="side-list">
+<li><a class="side-link" href="../index.html#cat-A"><span class="side-label"><span class="side-cat-code">A</span><span>Equations</span></span><span class="side-count">49</span></a></li><li><a class="side-link" href="../index.html#cat-B"><span class="side-label"><span class="side-cat-code">B</span><span>Algebra</span></span><span class="side-count">53</span></a></li><li><a class="side-link" href="../index.html#cat-C"><span class="side-label"><span class="side-cat-code">C</span><span>Matrices and vectors</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-D"><span class="side-label"><span class="side-cat-code">D</span><span>Geometry</span></span><span class="side-count">19</span></a></li><li><a class="side-link" href="../index.html#cat-E"><span class="side-label"><span class="side-cat-code">E</span><span>Coordinate geometry</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-F"><span class="side-label"><span class="side-cat-code">F</span><span>Numerical methods</span></span><span class="side-count">51</span></a></li><li><a class="side-link" href="../index.html#cat-G"><span class="side-label"><span class="side-cat-code">G</span><span>Statistics</span></span><span class="side-count">38</span></a></li><li><a class="side-link" href="../index.html#cat-H"><span class="side-label"><span class="side-cat-code">H</span><span>Finance</span></span><span class="side-count">21</span></a></li><li><a class="side-link" href="../index.html#cat-I"><span class="side-label"><span class="side-cat-code">I</span><span>Science and engineering</span></span><span class="side-count">27</span></a></li><li><a class="side-link" href="../index.html#cat-J"><span class="side-label"><span class="side-cat-code">J</span><span>Number theory</span></span><span class="side-count">24</span></a></li><li><a class="side-link" href="../index.html#cat-K"><span class="side-label"><span class="side-cat-code">K</span><span>Dates and time</span></span><span class="side-count">7</span></a></li><li><a class="side-link" href="../index.html#cat-L"><span class="side-label"><span class="side-cat-code">L</span><span>Games</span></span><span class="side-count">23</span></a></li><li><a class="side-link" href="../index.html#cat-M"><span class="side-label"><span class="side-cat-code">M</span><span>Others</span></span><span class="side-count">17</span></a></li><li><a class="side-link" href="../index.html#cat-N"><span class="side-label"><span class="side-cat-code">N</span><span>Built-in functions</span></span><span class="side-count">25</span></a></li><li><a class="side-link" href="../index.html#cat-O"><span class="side-label"><span class="side-cat-code">O</span><span>Built-in formulas</span></span><span class="side-count">23</span></a></li>
+</ul>
+</div>
+</aside>
+<div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+<div class="stage-wrap">
+<main class="stage" id="main" tabindex="-1">
+<article class="doc">
+<nav class="crumbs"><a href="../index.html">Overview</a><span>/</span><a href="../index.html#guides">Guides &amp; Tips</a><span>/</span><span class="crumb-no">2</span></nav>
+<header class="doc-head"><h1><span class="doc-no">2</span>fx-50FH II, fx-3650P II vs older models</h1><p class="doc-summary">Compare features, programming, accuracy, speed and known bugs across the four DSE models.</p>
+<div class="meta-pills"><span class="pill"><span class="pill-k">Approved</span><span class="pill-v">All four by HKEAA (not the fx-50F PLUS)</span></span><span class="pill"><span class="pill-k">Capacity</span><span class="pill-v">680 bytes (50FH II / 50FH); 390 (3650P II); 360 (3650P)</span></span><span class="pill"><span class="pill-k">Precision</span><span class="pill-v">15 digits (SUPER-FX PLUS); 12 (SUPER-FX)</span></span><span class="pill"><span class="pill-k">Memories</span><span class="pill-v">7 (A, B, C, D, X, Y, M)</span></span><span class="pill"><span class="pill-k">Built-ins</span><span class="pill-v">23 formulas plus 40 constants (50FH family only)</span></span><span class="pill"><span class="pill-k">Calculus</span><span class="pill-v">fx-3650P II and fx-3650P only</span></span><span class="pill"><span class="pill-k">Statistics</span><span class="pill-v">SD 40 / 80 sets; REG 26 / 40 (FreqOn / FreqOff)</span></span><span class="pill"><span class="pill-k">Regression</span><span class="pill-v">7 types, adding AB exponential</span></span></div>
+</header>
+<div class="prose">
+<p>The fx-50FH II and fx-3650P II are HKEAA-approved for the HKDSE. With the fx-50FH and fx-50F PLUS they form the SUPER-FX PLUS series, with very similar features; they differ much more from the older SUPER-FX series (fx-3650P, fx-3950P).</p>
+
+
+<h2>(A) fx-50FH II vs fx-3650P II</h2>
+
+
+<div class="note"><ul>
+<li>Same features, programs and use; only three differences.</li>
+<li>The fx-3650P II has no 40 scientific constants and no 23 built-in formulas.</li>
+<li>The fx-3650P II has calculus; the fx-50FH II has none.</li>
+<li>The fx-3650P II has 390 bytes of program memory; the fx-50FH II has 680.</li>
+<li>Programs are largely interchangeable with the fx-50FH, but calculus commands in COMP-mode programs will not run on the 50FH II / 50FH.</li>
+<li>The II models will gradually replace the faulty older models and fix many of their faults.</li>
+</ul></div>
+
+
+<h2>(B) fx-50FH II vs fx-50FH</h2>
+
+
+<div class="note"><ul>
+<li>Implied multiplication: brackets are inserted after ÷ (not in programs), so <code><span class="t-num">2</span><span class="t-op">÷</span><span class="t-num">2</span>(<span class="t-num">2</span> <span class="t-op">+</span> <span class="t-num">2</span>)</code> becomes <code><span class="t-num">2</span><span class="t-op">÷</span>(<span class="t-num">2</span>(<span class="t-num">2</span> <span class="t-op">+</span> <span class="t-num">2</span>))</code>.</li>
+<li>With A=3, <code><span class="t-num">12</span><span class="t-op">÷</span><span class="t-num">2</span>A</code> in a program gives 2 on the II models (2A=6 first) but 18 on the 50FH (12÷2=6 first).</li>
+<li>To share a program across all three: write <code><span class="t-num">12</span><span class="t-op">÷</span>(<span class="t-num">2</span>A</code> for 2, or <code><span class="t-num">12</span>A<span class="t-op">÷</span><span class="t-num">2</span></code> for 18.</li>
+<li>Most fx-50FH / fx-50F PLUS programs run unchanged on the fx-50FH II; only a few containing <code><span class="t-op">÷</span></code> need rewriting.</li>
+<li>Also fixes the 50FH log and coordinate-conversion faults (see (D) 11); slightly faster; better solar cell, so it works more reliably in good indoor light.</li>
+<li>WebCal has rechecked every program containing <code><span class="t-op">÷</span></code>; an update date of July 2014 or later means it is checked.</li>
+</ul></div>
+
+
+<h2>(C) fx-3650P II vs fx-3650P</h2>
+
+
+<div class="note"><ul>
+<li>360 → 390 bytes; commands differ greatly, so programs often cannot be shared.</li>
+<li>Integration by Gauss–Kronrod, differentiation by central difference: more accurate, faster, and free of the old integration fault.</li>
+<li>The old model changes X when using calculus; the 3650P II does not.</li>
+</ul></div>
+
+
+<div class="table-wrap"><table>
+<thead>
+<tr><th>No.</th><th>Integral</th><th>3650P II default</th><th>3650P default</th><th>3650P fastest / least error</th></tr>
+</thead>
+<tbody>
+<tr><td>I</td><td><code>∫(X⁻¹<span class="t-op">,</span> <span class="t-num">1</span><span class="t-op">,</span> <span class="t-num">2</span></code> <kbd>EXE</kbd></td><td>0.9 s / 0%</td><td>1.4 <span class="tex">s / 4.06\times 10^{-4}</span>%</td><td>8.2 s / 0% (setting 7)</td></tr>
+<tr><td>II</td><td><code>∫(√X<span class="t-op">,</span> <span class="t-num">1</span><span class="t-op">,</span> <span class="t-num">2</span></code> <kbd>EXE</kbd></td><td>1.1 s / 0%</td><td>1.3 <span class="tex">s / 1.16\times 10^{-4}</span>%</td><td>9.9 <span class="tex">s / 4.01\times 10^{-8}</span>% (setting 7)</td></tr>
+<tr><td>III</td><td><code>∫(log X<span class="t-op">,</span> <span class="t-num">1</span><span class="t-op">,</span> <span class="t-num">2</span></code> <kbd>EXE</kbd></td><td>2.4 s / 0%</td><td>2.8 <span class="tex">s / 5.09\times 10^{-5}</span>%</td><td>34 <span class="tex">s / 1.49\times 10^{-8}</span>% (setting 8)</td></tr>
+</tbody>
+</table></div>
+
+
+<p>The old SUPER-FX models (3650P, 3950P) differ greatly from the new series and have many faults; see the older article <a href="fx50FHVsFx3650P.html">fx-50FH vs fx-3650P</a> or the next section.</p>
+
+
+<h2>(D) SUPER-FX vs SUPER-FX PLUS</h2>
+
+
+<p>New series: fx-50FH II, fx-3650P II, fx-50FH; old series: fx-3650P, fx-3950P.</p>
+
+
+<details class="fold"><summary>1. Order of calculation</summary><div class="fold-body">
+<ul>
+<li>Functions open a bracket automatically: <code>sin(</code>, so the argument is just what is inside it.</li>
+<li>No bracket on the old models: <code>sin <span class="t-num">60</span><span class="t-op">÷</span><span class="t-num">2</span></code> finds sin 60 then divides by 2, while <code>sin <span class="t-num">60</span><span class="t-op">┘</span><span class="t-num">2</span></code> works out 60┘2 = 30 first and then sin 30 - alike at a glance, different in result.</li>
+<li>Fewer priority levels, far less confusion.</li>
+<li>fx-50FH: implied multiplication and × share one priority, so <code><span class="t-num">12</span><span class="t-op">÷</span><span class="t-num">2</span>A</code> and <code><span class="t-num">12</span><span class="t-op">÷</span><span class="t-num">2</span><span class="t-op">×</span>A</code> both give 18 (A=3); the 3650P gives 2 and 18; the II models restore two priorities but insert brackets automatically.</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>2. Number memories</summary><div class="fold-body">
+<ul>
+<li>7 memories (A, B, C, D, X, Y, M) in every mode; the old models have only 4 (A, B, C, M) in CMPLX.</li>
+<li>REG: old models share statistics variables with number memories, so the two can overwrite each other.</li>
+<li>Storing an Ans expression goes wrong: after 3 <kbd>EXE</kbd>, 5 <kbd>Ans</kbd> <kbd>EXE</kbd>, pressing <kbd>SHIFT</kbd> <kbd>STO</kbd> <kbd>A</kbd> stores 75, not 15; the new models run Ans→A.</li>
+<li><kbd>RCL</kbd> does not update Ans on old models: with A=9, 1+2 <kbd>EXE</kbd>, <kbd>RCL</kbd> <kbd>A</kbd>, then +3 <kbd>EXE</kbd> gives 6, not 12; the new models give 12 (as does the Sharp EL-506V).</li>
+<li><code>Mem clear</code> leaves Ans alone; <code><span class="t-cmd">ClrMemory</span></code> clears it.</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>3. Fractions</summary><div class="fold-body">
+<ul>
+<li>Complex numerators and denominators: <code>(<span class="t-num">2</span> <span class="t-op">+</span> <span class="t-num">3</span>i)<span class="t-op">┘</span><span class="t-num">3</span></code> works, where the old models raise Math ERROR.</li>
+<li>Faster arithmetic, e.g. <code>(<span class="t-num">1</span><span class="t-op">┘</span><span class="t-num">2</span>)<span class="t-op">^</span>(<span class="t-num">1</span><span class="t-op">┘</span><span class="t-num">2</span>)</code>.</li>
+<li>More functions return fractions: 4 <kbd>ˣ√</kbd> (1┘16 <kbd>EXE</kbd> gives 1/2 (0.5 on the old models).</li>
+<li>With improper-fraction display on the 3650P (<kbd>MODE</kbd> six times, 2), a mixed number raises Math ERROR; the new models accept it either way.</li>
+<li>The new <a href="../built-in-functions/N1DecimalToFractionBuiltIn.html">decimal-to-fraction</a> function converts recurring decimals; the 3650P cannot.</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>4. Built-in programs and constants</summary><div class="fold-body">
+<p>The 23 built-in programs come from the fx-50F. The fx-50F PLUS also has LOOK to show formulas, so it is not approved, while the 50FH / 50FH II are. There are also 40 handy scientific constants; the 3650P / 3950P have neither.</p>
+<p>The 23 programs: quadratic equations, cosine rule, Heron's formula, normal P(X) / Q(X), Coulomb's law, conductor resistance, magnetic force, RC terminal voltage, voltage gain, series / parallel LRC impedance, oscillation frequency, falling distance, simple and spring pendulum, Doppler effect, ideal gas, centrifugal force, elastic energy, Bernoulli's law, stadia height / distance.</p>
+</div></details>
+
+
+<details class="fold"><summary>5. Operation</summary><div class="fold-body">
+<ul>
+<li><kbd>↑</kbd> / <kbd>↓</kbd> jump to the start or end of an expression; the old models step through it.</li>
+<li>16 characters on the first line in a slightly smaller font; adjustable contrast (absent on the old models).</li>
+<li>Menus cycle both ways; the 3650P is one-way (estimated x in REG needs → → →, against ← on the 50FH).</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>6. Statistics</summary><div class="fold-body">
+<ul>
+<li>New AB exponential regression, making 7 kinds.</li>
+<li>Frequency can be on or off; data limits below.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr><th>Mode</th><th>PLUS FreqOn</th><th>PLUS FreqOff</th><th>Old, freq≠1</th><th>Old, freq=1</th></tr>
+</thead>
+<tbody>
+<tr><td>SD</td><td>40</td><td>80</td><td>16 / 40</td><td>32 / 80</td></tr>
+<tr><td>REG</td><td>26</td><td>40</td><td>10 / 26</td><td>16 / 40</td></tr>
+</tbody>
+</table></div>
+<p>For the old models, the first figure keeps program memory free and the second uses all of it.</p>
+<ul>
+<li>New maxX and minX, plus maxY and minY in regression (absent on the 3650P).</li>
+<li>Switch REG mode with <kbd>SHIFT</kbd> <kbd>S-VAR</kbd> 3 and the data survives; <kbd>MODE</kbd> on the old models clears it.</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>7. Accuracy</summary><div class="fold-body">
+<ul>
+<li>15 digits internally (3650P: 12): <code><span class="t-num">100</span><span class="t-op">÷</span><span class="t-num">3</span> <span class="t-op">-</span> <span class="t-num">33</span></code> <kbd>EXE</kbd> gives 0.333333333, which converts to 1/3 on the new models only.</li>
+<li>15-digit input accepted; the 3650P takes 10 and drops the rest.</li>
+<li>Complex division: with integer parts on both sides, the new models work and display in fractions; the 3650P shows decimals only.</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>8. Programming</summary><div class="fold-body">
+<ul>
+<li>680 / 390 bytes against 360, enough for four longer programs.</li>
+<li>New <code>While~WhileEnd</code>, <code>If~Then~Else~IfEnd</code>, <code>For~To~Step~Next</code>, <code><span class="t-cmd">Break</span></code>, <code><span class="t-op">&lt;</span></code> and <code><span class="t-op">≦</span></code>.</li>
+<li><kbd>↑</kbd> / <kbd>↓</kbd> jump to the start or end; a mode menu appears when you pick a new program area (the 3650P has none, so a wrong mode wastes the work).</li>
+<li>Conditional jump <code><span class="t-cmd">=&gt;</span></code>: no complex arguments (<code><span class="t-num">2</span> <span class="t-op">+</span> <span class="t-num">3</span>i <span class="t-cmd">=&gt;</span> <span class="t-num">2</span><span class="t-io">◢</span> <span class="t-num">3</span></code> raises Math ERROR); a closing bracket may be omitted (<code>(<span class="t-num">2</span> <span class="t-op">+</span> <span class="t-num">3</span> <span class="t-cmd">=&gt;</span> <span class="t-num">2</span><span class="t-io">◢</span> <span class="t-num">3</span></code>); no input containing <code><span class="t-io">→</span></code> (<code><span class="t-num">1</span><span class="t-io">→</span>A <span class="t-cmd">=&gt;</span> <span class="t-num">2</span> <span class="t-op">+</span> <span class="t-num">3</span></code> raises Math ERROR, but <code>A <span class="t-op">&gt;</span> <span class="t-num">0</span> <span class="t-cmd">=&gt;</span> B <span class="t-op">&gt;</span> M <span class="t-cmd">=&gt;</span> <span class="t-num">2</span> <span class="t-op">+</span> A<span class="t-io">→</span>A</code> runs); the second output may be omitted (<code>A <span class="t-op">&gt;</span> <span class="t-num">0</span> <span class="t-cmd">=&gt;</span> <span class="t-num">1</span></code>).</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>9. Other functions</summary><div class="fold-body">
+<ul>
+<li><code>Abs</code> in every mode except BASE (the 3650P limits it to CMPLX).</li>
+<li>Log with any base: <code>log(<span class="t-num">2</span><span class="t-op">,</span> <span class="t-num">3</span>)</code> (not on the 3650P).</li>
+<li><code><span class="t-op">%</span></code> means only divide by 100; on the old models <code><span class="t-num">100</span><span class="t-op">×</span><span class="t-num">30</span><span class="t-op">%</span> <span class="t-op">+</span></code> means <code><span class="t-num">100</span><span class="t-op">×</span>(<span class="t-num">1</span> <span class="t-op">+</span> <span class="t-num">30</span><span class="t-op">%</span>)</code>.</li>
+<li><code>Pol(</code> and <code>Rec(</code> work in REG mode (not on the 3650P).</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>10. Faults of the 3650P / 3950P</summary><div class="fold-body">
+<ul>
+<li>(A) Programs vanish by themselves.</li>
+<li>(B) Wrong fraction sign: <code><span class="t-num">1</span><span class="t-op">┘</span>(<span class="t-op">-</span><span class="t-num">123456789</span>)</code> <kbd>EXE</kbd> gives a positive <span class="tex">8.1\times 10^{-9}</span>.</li>
+<li>(C) Abnormal improper-fraction display in programs, sometimes Math ERROR.</li>
+<li>(D) <code>(<span class="t-num">2</span><span class="t-io">→</span>X</code> raises Syntax ERROR (other memories are fine).</li>
+<li>(E) Polar limit <span class="tex">1\times 10^{50}</span>; the new models allow <span class="tex">9.999999999\times 10^{99}</span>, so <code>Pol(<span class="t-num">1</span>E<span class="t-num">75</span><span class="t-op">,</span> <span class="t-num">0</span></code> is correct.</li>
+<li>(F) <code>Pol(<span class="t-num">1</span>E<span class="t-num">-50</span><span class="t-op">,</span> <span class="t-num">0</span></code> wrongly gives 0.</li>
+<li>(G) Complex <code>Abs <span class="t-num">1</span>E<span class="t-num">-50</span></code> wrongly gives 0; <code><span class="t-io">→</span>r<span class="t-op">∠</span>θ</code> is fine.</li>
+<li>(H) <code><span class="t-op">-</span><span class="t-num">2</span><span class="t-op">×</span><span class="t-num">1</span><span class="t-op">∠</span><span class="t-num">30</span></code> raises Math ERROR where other models answer.</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>11. Weak points of SUPER-FX PLUS</summary><div class="fold-body">
+<ul>
+<li>(A) No calculus on the 50FH / 50FH II, though the 3650P can still check answers.</li>
+<li>(B) 50FH only: <code>Pol(<span class="t-num">3</span><span class="t-op">,</span> A</code> or <code>Rec(<span class="t-num">3</span><span class="t-op">,</span> A</code> raises Syntax ERROR; use <code><span class="t-num">0</span> <span class="t-op">+</span> A</code>, <code><span class="t-num">2</span>A</code>, <code><span class="t-num">1</span>A</code> or a closing bracket. Fixed on the II models.</li>
+<li>(C) 50FH only: <code>log(<span class="t-num">2</span><span class="t-op">,</span> A</code> silently uses base 10 (0.301029995 for A=2); the same fixes apply. Fixed on the II models.</li>
+<li>(D) FreqOff raises Math ERROR on frequency data; the old models size memory by whether the frequency is 1.</li>
+<li>(E) No EditOFF, so nothing can be entered after Data Full; but FreqOn holds 40 SD sets and 26 REG sets, enough for HKCEE and HKALE.</li>
+</ul>
+</div></details>
+
+
+<details class="fold"><summary>12. Speed</summary><div class="fold-body">
+<p>The two II models are fastest, then the 50FH, with the 3650P slowest; individual units and battery voltage matter, so treat the figures as a guide.</p>
+<p>Test loop: <code><span class="t-cmd">ClrMemory</span><span class="t-sep">:</span> <span class="t-num">1000</span><span class="t-io">→</span>A<span class="t-sep">:</span> <span class="t-cmd">Lbl</span> <span class="t-num">0</span><span class="t-sep">:</span> <span class="t-num">1</span><span class="c-red">M+</span><span class="t-sep">:</span> operation<span class="t-sep">:</span> A <span class="t-op">&gt;</span> M <span class="c-red">=&gt;</span> <span class="t-cmd">Goto</span> <span class="t-num">0</span><span class="t-sep">:</span> M</code>; the 3650P starts with <code>Mem clear</code> and omits the brackets after <code>sin</code>, <code>log</code> and <code><span class="t-op">^</span></code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr><th>No.</th><th>Operation</th><th>50FH II</th><th>3650P II</th><th>50FH</th><th>3650P</th></tr>
+</thead>
+<tbody>
+<tr><td>I</td><td><code><span class="t-num">1</span>M <span class="t-op">+</span></code></td><td>21 s</td><td>21 s</td><td>25 s</td><td>62 s</td></tr>
+<tr><td>II</td><td><code><span class="t-num">1</span>M <span class="t-op">+</span><span class="t-sep">:</span> M<span class="t-num">²</span></code></td><td>31 s</td><td>31 s</td><td>36 s</td><td>82 s</td></tr>
+<tr><td>III</td><td><code><span class="t-num">1</span>M <span class="t-op">+</span><span class="t-sep">:</span> log M</code></td><td>128 s</td><td>127 s</td><td>146 s</td><td>173 s</td></tr>
+<tr><td>IV</td><td><code><span class="t-num">1</span>M <span class="t-op">+</span><span class="t-sep">:</span> M<span class="t-op">^</span><span class="t-num">5</span></code></td><td>237 s</td><td>235 s</td><td>271 s</td><td>222 s</td></tr>
+<tr><td>V</td><td><code><span class="t-num">1</span>M <span class="t-op">+</span><span class="t-sep">:</span> sin M</code></td><td>176 s</td><td>175 s</td><td>208 s</td><td>232 s</td></tr>
+<tr><td>VI</td><td><code>B <span class="t-op">+</span> <span class="t-num">1</span><span class="t-io">→</span>B</code></td><td>31 s</td><td>31 s</td><td>36 s</td><td>93 s</td></tr>
+</tbody>
+</table></div>
+<p>Battery voltage affects the 3650P most, with a clear slowdown on old cells, then the 50FH; the SC-185 varies little but uses a lot of power. Run IV is the one case where the 50FH is slower than the 3650P; everywhere else the II models win.</p>
+<p>Overall the fx-50FH II, fx-3650P II and fx-50FH all suit the HKDSE and are clearly more reliable than the old fx-3650P.</p>
+</div></details>
+
+
+<details class="fold"><summary>Related programs</summary><div class="fold-body">
+<ul class="links">
+<li><a href="superFXPlusSelfTestIndex.html">fx-50FH II / fx-3650P II self-test index</a></li>
+<li><a href="fx50FHControlStructures.html">fx-50FH II / fx-3650P II control structures</a></li>
+<li><a href="fx50FHFAQ.html">fx-50FH II / fx-3650P II FAQ</a></li>
+</ul>
+</div></details>
+</div>
+</article>
+</main>
+<footer class="site-foot">
+<span>WebCal · CASIO fx-50FH / fx-50FH II / fx-3650P II Quick Reference</span>
+<nav class="foot-nav"><a href="../index.html">Overview</a><a href="fx50FHFourModelsOverview.html">About</a><a href="fx50FHUsageTips.html">Tips</a><a href="fx50FHFAQ.html">FAQ</a></nav>
+</footer>
+</div>
+</div>
+</body>
+</html>

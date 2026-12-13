@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>E5 分界點、距離、斜率及 y 截距 · WebCal</title>
+<meta name="description" content="輸入兩點坐標及分界比率，求分界點坐標、距離、斜率及 y 截距。">
+<link rel="alternate" hreflang="zh-Hant-HK" href="E5DivisionPointDistanceSlopeIntercept.html">
+<link rel="alternate" hreflang="en" href="../en/coordinate-geometry/E5DivisionPointDistanceSlopeIntercept.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<script>{let theme=null;try{theme=localStorage.getItem("webcal_theme");}catch{}if(theme!=="light"&&theme!=="dark"){theme="light";if(matchMedia("(prefers-color-scheme: dark)").matches){theme="dark";}}document.documentElement.dataset.theme=theme;try{if(localStorage.getItem("webcal_sidebar")==="collapsed"){document.documentElement.dataset.sidebar="collapsed";}const w=Number(localStorage.getItem("webcal_sidebar_w"));if(w>=200&&w<=480){document.documentElement.style.setProperty("--sidebar-w",w+"px");}}catch{}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&amp;family=Google+Sans+Code:wght@400..700&amp;family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&amp;family=Noto+Sans+HK:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=20261213-prog-v6">
+<script src="../assets/search-index.js?v=de8943891f124d7f" defer></script>
+<script src="../assets/site.js?v=20261214-guides-v1" defer></script>
+</head>
+<body data-lang="zh" data-root="../" id="top" data-page="coordinate-geometry/E5DivisionPointDistanceSlopeIntercept" data-page="coordinate-geometry/sectionFormula">
+<a class="skip-link" href="#main">跳到內容</a>
+<header class="topbar">
+<button class="menu-btn" id="menu-btn" type="button" aria-label="選單" aria-expanded="false" aria-controls="sidebar">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+<a class="brand" href="../index.html">
+<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="#121821" stroke="#0B57D0" stroke-width="1.5"/><rect x="6" y="5.5" width="20" height="7" rx="1.8" fill="#CFE0CD"/><circle cx="8.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="23.5" cy="17" r="1.7" fill="#6EA8FE"/><circle cx="8.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="22.5" r="1.7" fill="#E8EDF4"/><rect x="21.8" y="20.8" width="3.4" height="3.4" rx="1" fill="#F5B942"/></svg>
+<span>WebCal</span><span class="brand-model">fx-50FH</span>
+</a>
+<div class="search-wrap" role="search">
+<svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<input class="search-input" id="global-search" type="search" placeholder="搜尋程式或指南…" aria-label="搜尋程式或指南…" autocomplete="off">
+<span class="search-kbd">/</span>
+<div class="search-results" id="search-results" hidden></div>
+</div>
+<div class="topbar-tools">
+<a class="lang-switch" href="../en/coordinate-geometry/E5DivisionPointDistanceSlopeIntercept.html" hreflang="en" aria-label="English">EN</a>
+<button class="icon-btn" id="theme-toggle" type="button" aria-label="切換深淺色模式" title="切換深淺色模式">
+<svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
+</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar" aria-label="程式分類">
+<ul class="side-list">
+<li><a class="side-link" href="../index.html"><span>總覽</span></a></li>
+<li><a class="side-link" href="../index.html#guides"><span>入門與指南</span><span class="side-count">26</span></a></li>
+</ul>
+<div class="side-group">
+<div class="side-group-title">程式分類</div>
+<ul class="side-list">
+<li><a class="side-link" href="../index.html#cat-A"><span class="side-label"><span class="side-cat-code">A</span><span>方程</span></span><span class="side-count">49</span></a></li><li><a class="side-link" href="../index.html#cat-B"><span class="side-label"><span class="side-cat-code">B</span><span>代數</span></span><span class="side-count">53</span></a></li><li><a class="side-link" href="../index.html#cat-C"><span class="side-label"><span class="side-cat-code">C</span><span>矩陣及向量</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-D"><span class="side-label"><span class="side-cat-code">D</span><span>幾何</span></span><span class="side-count">19</span></a></li><li><a class="side-link" href="../index.html#cat-E" aria-current="page"><span class="side-label"><span class="side-cat-code">E</span><span>坐標幾何</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-F"><span class="side-label"><span class="side-cat-code">F</span><span>數值方法</span></span><span class="side-count">51</span></a></li><li><a class="side-link" href="../index.html#cat-G"><span class="side-label"><span class="side-cat-code">G</span><span>統計</span></span><span class="side-count">38</span></a></li><li><a class="side-link" href="../index.html#cat-H"><span class="side-label"><span class="side-cat-code">H</span><span>財務</span></span><span class="side-count">21</span></a></li><li><a class="side-link" href="../index.html#cat-I"><span class="side-label"><span class="side-cat-code">I</span><span>科學及工程</span></span><span class="side-count">27</span></a></li><li><a class="side-link" href="../index.html#cat-J"><span class="side-label"><span class="side-cat-code">J</span><span>數論</span></span><span class="side-count">24</span></a></li><li><a class="side-link" href="../index.html#cat-K"><span class="side-label"><span class="side-cat-code">K</span><span>日期及時間</span></span><span class="side-count">7</span></a></li><li><a class="side-link" href="../index.html#cat-L"><span class="side-label"><span class="side-cat-code">L</span><span>遊戲</span></span><span class="side-count">23</span></a></li><li><a class="side-link" href="../index.html#cat-M"><span class="side-label"><span class="side-cat-code">M</span><span>其他</span></span><span class="side-count">17</span></a></li><li><a class="side-link" href="../index.html#cat-N"><span class="side-label"><span class="side-cat-code">N</span><span>內置功能</span></span><span class="side-count">25</span></a></li><li><a class="side-link" href="../index.html#cat-O"><span class="side-label"><span class="side-cat-code">O</span><span>內置程式庫</span></span><span class="side-count">23</span></a></li>
+</ul>
+</div>
+</aside>
+<div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+<div class="stage-wrap">
+<main class="stage" id="main" tabindex="-1">
+<article class="doc">
+<nav class="crumbs"><a href="../index.html">總覽</a><span>/</span><a href="../index.html#cat-E">坐標幾何</a><span>/</span><span class="crumb-no">E5</span></nav>
+<header class="doc-head"><h1><span class="doc-no">E5</span>分界點、距離、斜率及 y 截距</h1><p class="doc-summary">輸入兩點坐標及分界比率，求分界點坐標、距離、斜率及 y 截距。</p>
+<div class="meta-pills"><span class="pill"><span class="pill-k">長度</span><span class="pill-v">60 / 68、62 / 72、54 / 58 bytes</span></span><span class="pill"><span class="pill-k">更新</span><span class="pill-v">2015-03-24</span></span></div>
+</header>
+<div class="prose">
+<h2>程式</h2>
+
+
+<h3>程式一：用 Pol(</h3>
+
+
+<figure class="program" id="program-1">
+<div class="program-head"><figcaption>60 / 68 bytes</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">C</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">D</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">A</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">B</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">C</span> <span class="tok-op">-</span> <span class="tok-var">A</span> <span class="tok-io">→</span> <span class="tok-var">C</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">D</span> <span class="tok-op">-</span> <span class="tok-var">B</span> <span class="tok-io">→</span> <span class="tok-var">D</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">M</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-num">1</span> <span class="c-red">M+</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">A</span> <span class="tok-op">+</span> <span class="tok-var">C</span> <span class="tok-op">÷</span> <span class="tok-var">M</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">A</span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-var">B</span> <span class="tok-op">+</span> <span class="tok-var">D</span> <span class="tok-op">÷</span> <span class="tok-var">M</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">B</span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="c-red">Pol(</span><span class="tok-var">C</span><span class="tok-sep">,</span> <span class="tok-var">D</span><span class="tok-paren">)</span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-fn">tan</span><span class="tok-paren">(</span><span class="tok-var">Y</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">M</span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-var">B</span> <span class="tok-op">-</span> <span class="tok-const">Ans</span><span class="tok-var">A</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">C</span></span></div>
+</div>
+<div class="program-legend"><span class="c-green">把分界點、距離、斜率和 y 截距存入記憶 A、B、M、C；不需要記存答案時可以不輸入，程式減至 60 bytes</span></div>
+</figure>
+
+
+<h3>程式二：免 Pol(、tan(（分數距離／斜率）</h3>
+
+
+<figure class="program" id="program-2">
+<div class="program-head"><figcaption>62 / 72 bytes</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">C</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">D</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">A</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">B</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">C</span> <span class="tok-op">-</span> <span class="tok-var">A</span> <span class="tok-io">→</span> <span class="tok-var">C</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">D</span> <span class="tok-op">-</span> <span class="tok-var">B</span> <span class="tok-io">→</span> <span class="tok-var">D</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">M</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-num">1</span> <span class="c-red">M+</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">A</span> <span class="tok-op">+</span> <span class="tok-var">C</span> <span class="tok-op">÷</span> <span class="tok-var">M</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">A</span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-var">B</span> <span class="tok-op">+</span> <span class="tok-var">D</span> <span class="tok-op">÷</span> <span class="tok-var">M</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">B</span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-fn">√</span><span class="tok-paren">(</span><span class="tok-var">C</span><span class="tok-num">²</span> <span class="tok-op">+</span> <span class="tok-var">D</span><span class="tok-num">²</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">X</span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-var">D</span> <span class="tok-op">÷</span> <span class="tok-var">C</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">M</span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-var">B</span> <span class="tok-op">-</span> <span class="tok-const">Ans</span><span class="tok-var">A</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">C</span></span></div>
+</div>
+<div class="program-legend"><span class="c-green">把分界點、距離、斜率和 y 截距存入記憶 A、B、M、C；不需要記存答案時可以不輸入，程式減至 62 bytes</span></div>
+</figure>
+
+
+<div class="note">
+<ul>
+<li>輸入：A(x, y)、B(x, y)、比率 P（外分加負號，可輸算式）。</li>
+<li>分數：設假分數（<kbd>SHIFT</kbd> <kbd>SETUP</kbd> → → 2）；P2 不用 <code>Pol(</code>、<code>tan(</code>，距離、斜率及截距亦可出分數。</li>
+<li>記憶（綠碼 68/72 bytes，省則 60/62）：<kbd>RCL</kbd> <kbd>A</kbd>/<kbd>B</kbd> 分點，<kbd>RCL</kbd> <kbd>X</kbd> 距，<kbd>RCL</kbd> <kbd>M</kbd> 斜率，<kbd>RCL</kbd> <kbd>Y</kbd> 傾角，<kbd>RCL</kbd> <kbd>C</kbd> y 截。</li>
+</ul>
+</div>
+
+
+<figure class="figure">
+<svg class="diagram" viewBox="0 0 316.4 373.6" role="img" aria-label="分界點、斜率及距離的示意圖" style="--diagram-w: 320px"><line class="axis" x1="28.4" y1="142.8" x2="288" y2="142.8"/><line class="axis" x1="191.2" y1="345.2" x2="191.2" y2="28.4"/><path class="axis-head" d="M294,142.8 l-8,-3.5 v7 z"/><path class="axis-head" d="M191.2,22.4 l-3.5,8 h7 z"/><text class="muted" x="292" y="154.8" text-anchor="middle" dominant-baseline="central">x</text><text class="muted" x="203.2" y="26.4" text-anchor="middle" dominant-baseline="central">y</text><text class="muted" x="182.2" y="152.8" text-anchor="middle" dominant-baseline="central">O</text><line class="aux" x1="59.2" y1="54.8" x2="257.2" y2="54.8"/><line class="aux" x1="257.2" y1="54.8" x2="257.2" y2="318.8"/><line class="line-strong" x1="59.2" y1="54.8" x2="257.2" y2="318.8"/><text class="small" x="158.2" y="43.8" text-anchor="middle" dominant-baseline="central">Δx = 9</text><text class="small" x="267.2" y="186.8" text-anchor="start" dominant-baseline="central">Δy = −12</text><text class="upright small" x="81.2" y="90.8" text-anchor="middle" dominant-baseline="central">1</text><text class="upright small" x="180.2" y="222.8" text-anchor="middle" dominant-baseline="central">2</text><text class="small" x="211.6" y="169.2" text-anchor="start" dominant-baseline="central">AB = 15</text><circle class="dot" cx="59.2" cy="54.8" r="3.2"/><text class="small" x="53.2" y="40.8" text-anchor="middle" dominant-baseline="central">A(−6, 4)</text><circle class="dot-accent" cx="125.2" cy="142.8" r="3.2"/><text class="small" x="91.2" y="152.8" text-anchor="middle" dominant-baseline="central">P(−3, 0)</text><circle class="dot" cx="257.2" cy="318.8" r="3.2"/><text class="small" x="223.2" y="326.8" text-anchor="middle" dominant-baseline="central">B(3, −8)</text></svg>
+</figure>
+
+
+<h2>例題</h2>
+
+
+<div class="example">
+<h3>1：內分 1:2，A(−6, 4)、B(3, −8)</h3>
+<table class="keys">
+<tbody>
+<tr><td><kbd>Prog</kbd> 1 <kbd>(-)</kbd> 6 <kbd>EXE</kbd> 4 <kbd>EXE</kbd> 3 <kbd>EXE</kbd> <kbd>(-)</kbd> 8 <kbd>EXE</kbd> 1 <kbd>a b/c</kbd> 2 <kbd>EXE</kbd></td><td>x=<samp>-3</samp></td></tr>
+<tr><td><kbd>EXE</kbd> ×4</td><td>y=<samp>0</samp>, 距 <samp>15</samp>, 斜 <samp>-4/3</samp>, y 截 <samp>-4</samp></td></tr>
+</tbody>
+</table>
+<p class="answer">P=(−3, 0)</p>
+</div>
+
+
+<div class="example">
+<h3>2：外分 AP:BP=3:2，A(−6, 4)、B(−3, 0)</h3>
+<table class="keys">
+<tbody>
+<tr><td><kbd>Prog</kbd> 1 <kbd>(-)</kbd> 6 <kbd>EXE</kbd> 4 <kbd>EXE</kbd> <kbd>(-)</kbd> 3 <kbd>EXE</kbd> 0 <kbd>EXE</kbd> <kbd>(-)</kbd> 3 <kbd>a b/c</kbd> 2 <kbd>EXE</kbd></td><td>−3:2 → x=<samp>3</samp></td></tr>
+<tr><td><kbd>EXE</kbd> ×4</td><td>y=<samp>-8</samp>, 距 <samp>5</samp>, 斜 <samp>-4/3</samp>, y 截 <samp>-4</samp></td></tr>
+</tbody>
+</table>
+<p class="answer">P=(3, −8)，y=−4x/3−4</p>
+</div>
+
+
+<details class="fold"><summary>附錄程式（REG Lin · 54/58 bytes）</summary><div class="fold-body">
+
+<p>選位按 5 1；輸入同 P1，直示坐標均值；綠碼存 M、C（省則 54 bytes）。</p>
+<figure class="program" id="program-3">
+<div class="program-head"><figcaption>程式 · 54 / 58 bytes</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-cmd">FreqOn</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">A</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">B</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">C</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">D</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">X</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">A</span><span class="tok-sep">,</span> <span class="tok-var">B</span> <span class="c-red">DT</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">C</span><span class="tok-sep">,</span> <span class="tok-var">D</span><span class="c-red">;</span> <span class="tok-var">X</span> <span class="c-red">DT</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="overline"><span class="c-blue"><span class="tok-var">x</span></span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="overline"><span class="c-blue"><span class="tok-var">y</span></span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-fn">Pol</span><span class="tok-paren">(</span><span class="tok-var">A</span> <span class="tok-op">-</span> <span class="tok-var">C</span><span class="tok-sep">,</span> <span class="tok-var">B</span> <span class="tok-op">-</span> <span class="tok-var">D</span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-fn">tan</span><span class="tok-paren">(</span><span class="tok-var">Y</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">M</span></span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-var">B</span> <span class="tok-op">-</span> <span class="tok-const">Ans</span><span class="tok-var">A</span> <span class="c-green"><span class="tok-io">→</span> <span class="tok-var">C</span></span></div>
+</div>
+<div class="program-legend"><span class="c-green">把斜率和 y 截距存入記憶 M、C；不需要記存答案時可以不輸入，程式減至 54 bytes</span></div>
+</figure>
+</div></details>
+</div>
+</article>
+</main>
+<footer class="site-foot">
+<span>WebCal · CASIO fx-50FH / fx-50FH II / fx-3650P II 速查手冊</span>
+<nav class="foot-nav"><a href="../index.html">總覽</a><a href="../guides/fx50FHFourModelsOverview.html">簡介</a><a href="../guides/fx50FHUsageTips.html">貼士</a><a href="../guides/fx50FHFAQ.html">FAQ</a></nav>
+</footer>
+</div>
+</div>
+</body>
+</html>

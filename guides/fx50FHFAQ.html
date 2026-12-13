@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>5 fx-50FH II／fx-3650P II 常見問題 · WebCal</title>
+<meta name="description" content="解答運算次序、模式切換、統計及程式輸入等 18 條常見問題。">
+<link rel="alternate" hreflang="zh-Hant-HK" href="fx50FHFAQ.html">
+<link rel="alternate" hreflang="en" href="../en/guides/fx50FHFAQ.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<script>{let theme=null;try{theme=localStorage.getItem("webcal_theme");}catch{}if(theme!=="light"&&theme!=="dark"){theme="light";if(matchMedia("(prefers-color-scheme: dark)").matches){theme="dark";}}document.documentElement.dataset.theme=theme;try{if(localStorage.getItem("webcal_sidebar")==="collapsed"){document.documentElement.dataset.sidebar="collapsed";}const w=Number(localStorage.getItem("webcal_sidebar_w"));if(w>=200&&w<=480){document.documentElement.style.setProperty("--sidebar-w",w+"px");}}catch{}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&amp;family=Google+Sans+Code:wght@400..700&amp;family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&amp;family=Noto+Sans+HK:wght@400..700&amp;display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha256-AOCwlBcbB/WEIgdfRptP6sKy97zhruyUPAjaTWl/Tc8=" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/site.css?v=20261213-prog-v6">
+<script src="../assets/search-index.js?v=de8943891f124d7f" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha256-+hQEmLjPyDAsvl58sb28H5Urw4s/oljt4J5z7b+adLw=" crossorigin="anonymous" defer></script>
+<script src="../assets/site.js?v=20261214-guides-v1" defer></script>
+</head>
+<body data-lang="zh" data-root="../" id="top" data-page="guides/fx50FHFAQ">
+<a class="skip-link" href="#main">跳到內容</a>
+<header class="topbar">
+<button class="menu-btn" id="menu-btn" type="button" aria-label="選單" aria-expanded="false" aria-controls="sidebar">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+<a class="brand" href="../index.html">
+<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="#121821" stroke="#0B57D0" stroke-width="1.5"/><rect x="6" y="5.5" width="20" height="7" rx="1.8" fill="#CFE0CD"/><circle cx="8.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="23.5" cy="17" r="1.7" fill="#6EA8FE"/><circle cx="8.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="22.5" r="1.7" fill="#E8EDF4"/><rect x="21.8" y="20.8" width="3.4" height="3.4" rx="1" fill="#F5B942"/></svg>
+<span>WebCal</span><span class="brand-model">fx-50FH</span>
+</a>
+<div class="search-wrap" role="search">
+<svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<input class="search-input" id="global-search" type="search" placeholder="搜尋程式或指南…" aria-label="搜尋程式或指南…" autocomplete="off">
+<span class="search-kbd">/</span>
+<div class="search-results" id="search-results" hidden></div>
+</div>
+<div class="topbar-tools">
+<a class="lang-switch" href="../en/guides/fx50FHFAQ.html" hreflang="en" aria-label="English">EN</a>
+<button class="icon-btn" id="theme-toggle" type="button" aria-label="切換深淺色模式" title="切換深淺色模式">
+<svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
+</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar" aria-label="程式分類">
+<ul class="side-list">
+<li><a class="side-link" href="../index.html"><span>總覽</span></a></li>
+<li><a class="side-link" href="../index.html#guides" aria-current="page"><span>入門與指南</span><span class="side-count">26</span></a></li>
+</ul>
+<div class="side-group">
+<div class="side-group-title">程式分類</div>
+<ul class="side-list">
+<li><a class="side-link" href="../index.html#cat-A"><span class="side-label"><span class="side-cat-code">A</span><span>方程</span></span><span class="side-count">49</span></a></li><li><a class="side-link" href="../index.html#cat-B"><span class="side-label"><span class="side-cat-code">B</span><span>代數</span></span><span class="side-count">53</span></a></li><li><a class="side-link" href="../index.html#cat-C"><span class="side-label"><span class="side-cat-code">C</span><span>矩陣及向量</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-D"><span class="side-label"><span class="side-cat-code">D</span><span>幾何</span></span><span class="side-count">19</span></a></li><li><a class="side-link" href="../index.html#cat-E"><span class="side-label"><span class="side-cat-code">E</span><span>坐標幾何</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-F"><span class="side-label"><span class="side-cat-code">F</span><span>數值方法</span></span><span class="side-count">51</span></a></li><li><a class="side-link" href="../index.html#cat-G"><span class="side-label"><span class="side-cat-code">G</span><span>統計</span></span><span class="side-count">38</span></a></li><li><a class="side-link" href="../index.html#cat-H"><span class="side-label"><span class="side-cat-code">H</span><span>財務</span></span><span class="side-count">21</span></a></li><li><a class="side-link" href="../index.html#cat-I"><span class="side-label"><span class="side-cat-code">I</span><span>科學及工程</span></span><span class="side-count">27</span></a></li><li><a class="side-link" href="../index.html#cat-J"><span class="side-label"><span class="side-cat-code">J</span><span>數論</span></span><span class="side-count">24</span></a></li><li><a class="side-link" href="../index.html#cat-K"><span class="side-label"><span class="side-cat-code">K</span><span>日期及時間</span></span><span class="side-count">7</span></a></li><li><a class="side-link" href="../index.html#cat-L"><span class="side-label"><span class="side-cat-code">L</span><span>遊戲</span></span><span class="side-count">23</span></a></li><li><a class="side-link" href="../index.html#cat-M"><span class="side-label"><span class="side-cat-code">M</span><span>其他</span></span><span class="side-count">17</span></a></li><li><a class="side-link" href="../index.html#cat-N"><span class="side-label"><span class="side-cat-code">N</span><span>內置功能</span></span><span class="side-count">25</span></a></li><li><a class="side-link" href="../index.html#cat-O"><span class="side-label"><span class="side-cat-code">O</span><span>內置程式庫</span></span><span class="side-count">23</span></a></li>
+</ul>
+</div>
+</aside>
+<div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+<div class="stage-wrap">
+<main class="stage" id="main" tabindex="-1">
+<article class="doc">
+<nav class="crumbs"><a href="../index.html">總覽</a><span>/</span><a href="../index.html#guides">入門與指南</a><span>/</span><span class="crumb-no">5</span></nav>
+<header class="doc-head"><h1><span class="doc-no">5</span>fx-50FH II／fx-3650P II 常見問題</h1><p class="doc-summary">解答運算次序、模式切換、統計及程式輸入等 18 條常見問題。</p>
+<div class="meta-pills"><span class="pill"><span class="pill-k">問題</span><span class="pill-v">18 條</span></span><span class="pill"><span class="pill-k">內置公式</span><span class="pill-v">23 個（fx-50FH II／fx-50FH）</span></span><span class="pill"><span class="pill-k">物理常數</span><span class="pill-v">40 個（fx-50FH II／fx-50FH）</span></span><span class="pill"><span class="pill-k">程式容量</span><span class="pill-v">680 bytes（fx-3650P II 390）</span></span><span class="pill"><span class="pill-k">內置公式模式</span><span class="pill-v">COMP</span></span></div>
+</header>
+<div class="prose">
+<p>按問題展開答案；<kbd>→</kbd>／<kbd>←</kbd> 指 REPLAY 右／左鍵。</p>
+
+
+<details class="qa"><summary>1. fx-50FH 與 fx-3650P 的計算功能有何分別？</summary><div class="fold-body">
+
+<p>無微積分；新增 23 內置公式、40 物理常數、680 bytes 程式空間及新指令，見 <a href="fx50FHVsFx3650P.html">功能比較</a>。</p>
+</div></details>
+
+
+<details class="qa"><summary>2. fx-50FH 可否計算微積分？</summary><div class="fold-body">
+
+<p>fx-3650P II 內置微分及積分；fx-50FH II／fx-50FH 無內置功能，可自行編程：<a href="../numerical-methods/F7DiffAndSimpsonIntegrationStandard.html">微分及定積分程式</a>，或 <a href="../index.html">程式集</a> 內其他同類程式。</p>
+</div></details>
+
+
+<details class="qa"><summary>3. A = 5 時，10÷2A 為何 3650P 得 1、fx-50FH 得 25？</summary><div class="fold-body">
+
+<p>2A 即 2×A，兩機隱乘次序不同。3650P 隱乘優先：10÷2A = 10÷10 = 1；fx-50FH 與 × 同級：10÷2×A = 5A = 25。（註：fx-50FH II 與 fx-3650P II 已恢復隱乘優先，10÷2A 得 1，且除號後會自動加括號。）</p>
+</div></details>
+
+
+<details class="qa"><summary>4. 閂括號何時可以省略？</summary><div class="fold-body">
+
+<p><kbd>EXE</kbd> 前、末尾的閂括號可省（可連續多個）：<code><span class="t-num">2</span>(<span class="t-num">3</span> <span class="t-op">+</span> (<span class="t-num">4</span> <span class="t-op">+</span> <span class="t-num">5</span><span class="c-red">))</span></code> 可按 <code><span class="t-num">2</span>(<span class="t-num">3</span> <span class="t-op">+</span> (<span class="t-num">4</span> <span class="t-op">+</span> <span class="t-num">5</span></code> <kbd>EXE</kbd>。</p>
+<div class="warn"><p><code>Rec(</code>、<code>Pol(</code>、<code>log(</code> 有兩個參數時，若第二個只是字母記憶、無其他運算又無閂括號，會算錯：A = 2 按 <code>log(<span class="t-num">2</span><span class="t-op">,</span> A</code> <kbd>EXE</kbd> 得 <samp>0.301029995</samp>（即 <span class="tex">\log _{10} 2</span>），正確 <span class="tex">\log _{2} 2 = 1</span>。此三函數務必補閂括號；CASIO 回覆建議所有帶開括號的函數都補。（fx-50FH II、fx-3650P II 已修正此錯誤。）</p></div>
+</div></details>
+
+
+<details class="qa"><summary>5. 如何計算 <span class="tex">2^{10}</span> 及 <span class="tex">\sqrt[5]{32}</span>？</summary><div class="fold-body">
+
+<ul>
+<li><span class="tex">2^{10}</span>：2 <kbd>^</kbd> 10 <kbd>EXE</kbd> → <samp>1024</samp>。</li>
+<li><span class="tex">\sqrt[5]{32}</span>：5 <kbd>SHIFT</kbd> <kbd>ˣ√</kbd> 32 <kbd>EXE</kbd> → <samp>2</samp>。</li>
+</ul>
+</div></details>
+
+
+<details class="qa"><summary>6. 如何設定及取消小數位、有效數字？</summary><div class="fold-body">
+
+<ul>
+<li>小數位：<kbd>SHIFT</kbd> <kbd>MODE</kbd> <kbd>→</kbd> 1，再按 0–9。</li>
+<li>有效數字：<kbd>SHIFT</kbd> <kbd>MODE</kbd> <kbd>→</kbd> 2，再按 0–9。</li>
+<li>取消：<kbd>SHIFT</kbd> <kbd>MODE</kbd> <kbd>→</kbd> 3，再按 1 或 2。</li>
+</ul>
+<p>Norm 1：超過 10 位整數、多於 2 位小數轉指數記法；Norm 2：超過 10 位整數、多於 9 位小數。</p>
+</div></details>
+
+
+<details class="qa"><summary>7. 如何設定操作模式？</summary><div class="fold-body">
+
+<ul>
+<li>一般 <kbd>MODE</kbd> 1；複數 2（CMPLX）；基數 3（H／o／d／b）；統計 4（SD）。</li>
+<li>REG：5 1 線性、5 2 對數、5 3 指數、5 4 冪次、5 <kbd>→</kbd> 1 倒數、5 <kbd>→</kbd> 2 二次、5 <kbd>→</kbd> 3 AB 指數。</li>
+</ul>
+</div></details>
+
+
+<details class="qa"><summary>8. 如何設定角度單位？</summary><div class="fold-body">
+
+<p>度 <kbd>SHIFT</kbd> <kbd>MODE</kbd> 1；弧度 2；百分度 3。</p>
+</div></details>
+
+
+<details class="qa"><summary>9. 如何把結果儲存在計算機中？</summary><div class="fold-body">
+
+<p>A、B、C、D、X、Y、M：<kbd>SHIFT</kbd> <kbd>STO</kbd> A 存入、<kbd>RCL</kbd> A 讀取、<kbd>ALPHA</kbd> A 入算式。</p>
+</div></details>
+
+
+<details class="qa"><summary>10. 為何平均數和標準差總是容易出錯？</summary><div class="fold-body">
+
+<ol>
+<li>先清統計記憶：<kbd>SHIFT</kbd> <kbd>CLR</kbd> 1（<kbd>SHIFT</kbd> 9 1）；轉模式或 FreqOn／FreqOff 亦會清。</li>
+<li>核對數據總數，或 <kbd>SHIFT</kbd> 1 3 顯示 n 核對。</li>
+</ol>
+</div></details>
+
+
+<details class="qa"><summary>11. 輸入頻數時出現 Math ERROR？</summary><div class="fold-body">
+
+<p>頻數功能被關閉（FreqOff）：<kbd>SHIFT</kbd> <kbd>MODE</kbd> <kbd>←</kbd> <kbd>←</kbd> 1 開啟。</p>
+</div></details>
+
+
+<details class="qa"><summary>12. 如何輸入 <span class="tex">2.1\times 10^{11}</span>？</summary><div class="fold-body">
+
+<p>按 2.1 <kbd>EXP</kbd> 11。</p>
+</div></details>
+
+
+<details class="qa"><summary>13. 如何計算非 10 底的對數？</summary><div class="fold-body">
+
+<p><code>log(<span class="t-num">2</span><span class="t-op">,</span> <span class="t-num">3</span></code> <kbd>EXE</kbd> 得 <span class="tex">\log _{2} 3</span>；<code>log(<span class="t-num">3</span></code> <kbd>EXE</kbd> 即以 10 為底。</p>
+</div></details>
+
+
+<details class="qa"><summary>14. 如何插入或覆蓋字元？</summary><div class="fold-body">
+
+<p>直立游標＝插入、橫底線＝覆蓋；<kbd>SHIFT</kbd> <kbd>INS</kbd>（<kbd>SHIFT</kbd> <kbd>DEL</kbd>）切換。</p>
+</div></details>
+
+
+<details class="qa"><summary>15. 計算時出現 ERROR 怎麼辦？</summary><div class="fold-body">
+
+<p>按 <kbd>→</kbd> 或 <kbd>←</kbd> 叫出算式，游標停在出錯處，改正後再執行。</p>
+<ul>
+<li>Syntax ERROR：語法有錯。</li>
+<li>Math ERROR：結果或輸入超範圍，或除零等非法運算。</li>
+</ul>
+</div></details>
+
+
+<details class="qa"><summary>16. 特別指令（如 For）如何輸入？</summary><div class="fold-body">
+
+<p>先按 <kbd>SHIFT 3</kbd>（或 <kbd>Prog</kbd>）；<kbd>→</kbd>／<kbd>←</kbd> 為 REPLAY 鍵。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>指令</th><th>按法</th><th>指令</th><th>按法</th></tr></thead>
+<tbody>
+<tr><td><code><span class="t-io">?</span></code>／<code><span class="t-sep">:</span></code></td><td>1／3</td><td><code><span class="t-io">→</span></code>／<code><span class="t-io">◢</span></code></td><td>2／4</td></tr>
+<tr><td><code><span class="t-cmd">=&gt;</span></code>／<code><span class="t-op">=</span></code>／<code><span class="t-op">≠</span></code></td><td><kbd>→</kbd> 1–3</td><td><code><span class="t-op">&gt;</span></code>／<code><span class="t-op">&lt;</span></code>／<code><span class="t-op">≧</span></code>／<code><span class="t-op">≦</span></code></td><td><kbd>→</kbd> <kbd>→</kbd> 1–4</td></tr>
+<tr><td>Goto／Lbl</td><td><kbd>→</kbd> <kbd>→</kbd> <kbd>→</kbd> 1／2</td><td>While／WhileEnd</td><td><kbd>→</kbd> <kbd>→</kbd> <kbd>→</kbd> <kbd>→</kbd> 1／2</td></tr>
+<tr><td>If／Then</td><td><kbd>←</kbd> 1／2</td><td>Else／IfEnd</td><td><kbd>←</kbd> <kbd>←</kbd> 1／2</td></tr>
+<tr><td>For／To／Step</td><td><kbd>←</kbd> <kbd>←</kbd> <kbd>←</kbd> 1–3</td><td>Next／Break</td><td><kbd>←</kbd> <kbd>←</kbd> <kbd>←</kbd> <kbd>←</kbd> 1／2</td></tr>
+<tr><td><code><span class="t-cmd">ClrMemory</span></code>／<code><span class="t-cmd">ClrStat</span></code></td><td><kbd>SHIFT 9 1</kbd></td><td><code><span class="t-cmd">Fix</span></code>／<code><span class="t-cmd">Sci</span></code>／<code><span class="t-cmd">Norm</span></code></td><td><kbd>SHIFT MODE</kbd> <kbd>→</kbd> 1–3</td></tr>
+<tr><td><code><span class="t-cmd">Deg</span></code>／<code><span class="t-cmd">Rad</span></code>／<code><span class="t-cmd">Gra</span></code></td><td><kbd>SHIFT MODE</kbd> 1–3</td><td><code><span class="t-cmd">FreqOn</span></code>／<code><span class="t-cmd">FreqOff</span></code></td><td><kbd>SHIFT MODE</kbd> <kbd>←</kbd> <kbd>←</kbd> 1／2</td></tr>
+<tr><td><code><span class="t-op">┘</span></code>／<code><span class="t-op">;</span></code></td><td><kbd>a b/c</kbd>／<kbd>SHIFT ,</kbd></td><td><code><span class="t-cmd">DT</span></code>／<code>E</code></td><td><kbd>M+</kbd>／<kbd>EXP</kbd></td></tr>
+<tr><td><code><span class="t-num">10</span><span class="t-op">^</span>(</code>／<code>Rnd(</code></td><td><kbd>SHIFT log</kbd>／<kbd>SHIFT 0</kbd></td><td><code>Abs(</code>／<code>arg(</code>／<code>Conjg(</code></td><td><kbd>SHIFT</kbd> <kbd>)</kbd>／<kbd>(</kbd>／<kbd>,</kbd></td></tr>
+<tr><td><code>i</code>／<code><span class="t-op">∠</span></code></td><td><kbd>ENG</kbd>／<kbd>SHIFT (-)</kbd></td><td><code>Pol(</code>／<code>Rec(</code></td><td><kbd>SHIFT +</kbd>／<kbd>SHIFT -</kbd></td></tr>
+<tr><td><code>Σx<span class="t-num">²</span></code>／<code>Σx</code>／<code>n</code></td><td><kbd>SHIFT 1</kbd> 1–3</td><td><code>Σy</code>／<code>Σxy</code></td><td><kbd>SHIFT 1</kbd> <kbd>→</kbd> 2／3</td></tr>
+<tr><td><span class="overline">x</span>／xσn／xσn−1</td><td><kbd>SHIFT 2 1</kbd> 1–3</td><td><span class="overline">y</span>／yσn／yσn−1</td><td><kbd>SHIFT 2 1</kbd> <kbd>→</kbd> 1–3</td></tr>
+<tr><td><code>a</code>／<code>b</code>／<code>r</code></td><td><kbd>SHIFT 2 1</kbd> <kbd>→</kbd> <kbd>→</kbd> 1–3</td><td>x̂／ŷ</td><td><kbd>SHIFT 2 1</kbd> <kbd>←</kbd> 1／2</td></tr>
+<tr><td><code>minX</code>／<code>maxX</code></td><td><kbd>SHIFT 2 2</kbd> 1／2</td><td><code>minY</code>／<code>maxY</code></td><td><kbd>SHIFT 2 2</kbd> <kbd>→</kbd> 1／2</td></tr>
+<tr><td><code>Σy<span class="t-num">²</span></code>／<code>Σx<span class="t-num">²</span>y</code></td><td><kbd>SHIFT 1</kbd> <kbd>→</kbd> 1／<kbd>→</kbd> <kbd>→</kbd> 1</td><td><code>Σx<span class="t-num">³</span></code>／<code>Σx<span class="t-num">⁴</span></code></td><td><kbd>SHIFT 1</kbd> <kbd>→</kbd> <kbd>→</kbd> 2／3</td></tr>
+<tr><td><code><span class="t-op">&gt;</span> r<span class="t-op">∠</span>θ</code>／<code><span class="t-op">&gt;</span> a <span class="t-op">+</span> bi</code></td><td><kbd>SHIFT +</kbd>／<kbd>SHIFT -</kbd></td><td><code>πʳ</code></td><td><kbd>SHIFT EXP</kbd> <kbd>SHIFT Ans</kbd> 2</td></tr>
+<tr><td>A／B／C／D／X／Y／M</td><td><kbd>ALPHA</kbd> (-)／°′″／hyp／sin／)／,／M+</td><td></td><td></td></tr>
+</tbody>
+</table></div>
+</div></details>
+
+
+<details class="qa"><summary>17. 如何輸入或修改程式？</summary><div class="fold-body">
+
+<ol>
+<li><kbd>MODE</kbd> 6：首行 <samp>EDIT Program</samp>、次行 <samp>P-1234</samp> 及剩餘容量；上方細字 P1–P4 表示已用。</li>
+<li>選未用位置（無 P1 細字則按 1），再按 1 COMP、2 CMPLX、3 BASE、4 SD、5 1–4、5 <kbd>→</kbd> 1–3 選執行模式。</li>
+<li>核對所佔空間是否相符，不符多為輸入有誤。</li>
+<li><kbd>MODE</kbd> 6 2 或 <kbd>ON</kbd> 返回 RUN。</li>
+</ol>
+<p>修改：<kbd>MODE</kbd> 6 再按位置號（P4 按 4）；出錯可按 <kbd>←</kbd>／<kbd>→</kbd> 直接入編輯，游標停在出錯處。刪除：<kbd>MODE</kbd> 6 3，見 <samp>DELETE Program</samp> 按位置號。</p>
+</div></details>
+
+
+<details class="qa"><summary>18. 為何用不到內置公式？</summary><div class="fold-body">
+
+<p>只在 COMP 模式（<kbd>MODE</kbd> 1）執行：按 <kbd>FMLA</kbd> 再按兩位數編號。（僅 fx-50FH II／fx-50FH 配備，fx-3650P II 無內置公式。）</p>
+</div></details>
+
+
+<p>錯誤或問題請聯絡 David Cheuk：kl_cheuk@yahoo.com.hk</p>
+</div>
+</article>
+</main>
+<footer class="site-foot">
+<span>WebCal · CASIO fx-50FH / fx-50FH II / fx-3650P II 速查手冊</span>
+<nav class="foot-nav"><a href="../index.html">總覽</a><a href="fx50FHFourModelsOverview.html">簡介</a><a href="fx50FHUsageTips.html">貼士</a><a href="fx50FHFAQ.html">FAQ</a></nav>
+</footer>
+</div>
+</div>
+</body>
+</html>

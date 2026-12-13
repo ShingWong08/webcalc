@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>F49 四點拉格朗日插值多項式（REG Quad 版） · WebCal</title>
+<meta name="description" content="利用內置二次回歸（REG Quad）求四點或三點拉格朗日插值多項式係數。">
+<link rel="alternate" hreflang="zh-Hant-HK" href="F49Lagrange4PointsREGQuad.html">
+<link rel="alternate" hreflang="en" href="../en/numerical-methods/F49Lagrange4PointsREGQuad.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<script>{let theme=null;try{theme=localStorage.getItem("webcal_theme");}catch{}if(theme!=="light"&&theme!=="dark"){theme="light";if(matchMedia("(prefers-color-scheme: dark)").matches){theme="dark";}}document.documentElement.dataset.theme=theme;try{if(localStorage.getItem("webcal_sidebar")==="collapsed"){document.documentElement.dataset.sidebar="collapsed";}const w=Number(localStorage.getItem("webcal_sidebar_w"));if(w>=200&&w<=480){document.documentElement.style.setProperty("--sidebar-w",w+"px");}}catch{}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&amp;family=Google+Sans+Code:wght@400..700&amp;family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&amp;family=Noto+Sans+HK:wght@400..700&amp;display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha256-AOCwlBcbB/WEIgdfRptP6sKy97zhruyUPAjaTWl/Tc8=" crossorigin="anonymous">
+<link rel="stylesheet" href="../assets/site.css?v=20261213-prog-v6">
+<script src="../assets/search-index.js?v=de8943891f124d7f" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha256-+hQEmLjPyDAsvl58sb28H5Urw4s/oljt4J5z7b+adLw=" crossorigin="anonymous" defer></script>
+<script src="../assets/site.js?v=20261214-guides-v1" defer></script>
+</head>
+<body data-lang="zh" data-root="../" id="top" data-page="numerical-methods/F49Lagrange4PointsREGQuad" data-page="numerical-methods/Lagrange_4">
+<a class="skip-link" href="#main">跳到內容</a>
+<header class="topbar">
+<button class="menu-btn" id="menu-btn" type="button" aria-label="選單" aria-expanded="false" aria-controls="sidebar">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+<a class="brand" href="../index.html">
+<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="#121821" stroke="#0B57D0" stroke-width="1.5"/><rect x="6" y="5.5" width="20" height="7" rx="1.8" fill="#CFE0CD"/><circle cx="8.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="23.5" cy="17" r="1.7" fill="#6EA8FE"/><circle cx="8.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="22.5" r="1.7" fill="#E8EDF4"/><rect x="21.8" y="20.8" width="3.4" height="3.4" rx="1" fill="#F5B942"/></svg>
+<span>WebCal</span><span class="brand-model">fx-50FH</span>
+</a>
+<div class="search-wrap" role="search">
+<svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<input class="search-input" id="global-search" type="search" placeholder="搜尋程式或指南…" aria-label="搜尋程式或指南…" autocomplete="off">
+<span class="search-kbd">/</span>
+<div class="search-results" id="search-results" hidden></div>
+</div>
+<div class="topbar-tools">
+<a class="lang-switch" href="../en/numerical-methods/F49Lagrange4PointsREGQuad.html" hreflang="en" aria-label="English">EN</a>
+<button class="icon-btn" id="theme-toggle" type="button" aria-label="切換深淺色模式" title="切換深淺色模式">
+<svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
+</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar" aria-label="程式分類">
+<ul class="side-list">
+<li><a class="side-link" href="../index.html"><span>總覽</span></a></li>
+<li><a class="side-link" href="../index.html#guides"><span>入門與指南</span><span class="side-count">26</span></a></li>
+</ul>
+<div class="side-group">
+<div class="side-group-title">程式分類</div>
+<ul class="side-list">
+<li><a class="side-link" href="../index.html#cat-A"><span class="side-label"><span class="side-cat-code">A</span><span>方程</span></span><span class="side-count">49</span></a></li><li><a class="side-link" href="../index.html#cat-B"><span class="side-label"><span class="side-cat-code">B</span><span>代數</span></span><span class="side-count">53</span></a></li><li><a class="side-link" href="../index.html#cat-C"><span class="side-label"><span class="side-cat-code">C</span><span>矩陣及向量</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-D"><span class="side-label"><span class="side-cat-code">D</span><span>幾何</span></span><span class="side-count">19</span></a></li><li><a class="side-link" href="../index.html#cat-E"><span class="side-label"><span class="side-cat-code">E</span><span>坐標幾何</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-F" aria-current="page"><span class="side-label"><span class="side-cat-code">F</span><span>數值方法</span></span><span class="side-count">51</span></a></li><li><a class="side-link" href="../index.html#cat-G"><span class="side-label"><span class="side-cat-code">G</span><span>統計</span></span><span class="side-count">38</span></a></li><li><a class="side-link" href="../index.html#cat-H"><span class="side-label"><span class="side-cat-code">H</span><span>財務</span></span><span class="side-count">21</span></a></li><li><a class="side-link" href="../index.html#cat-I"><span class="side-label"><span class="side-cat-code">I</span><span>科學及工程</span></span><span class="side-count">27</span></a></li><li><a class="side-link" href="../index.html#cat-J"><span class="side-label"><span class="side-cat-code">J</span><span>數論</span></span><span class="side-count">24</span></a></li><li><a class="side-link" href="../index.html#cat-K"><span class="side-label"><span class="side-cat-code">K</span><span>日期及時間</span></span><span class="side-count">7</span></a></li><li><a class="side-link" href="../index.html#cat-L"><span class="side-label"><span class="side-cat-code">L</span><span>遊戲</span></span><span class="side-count">23</span></a></li><li><a class="side-link" href="../index.html#cat-M"><span class="side-label"><span class="side-cat-code">M</span><span>其他</span></span><span class="side-count">17</span></a></li><li><a class="side-link" href="../index.html#cat-N"><span class="side-label"><span class="side-cat-code">N</span><span>內置功能</span></span><span class="side-count">25</span></a></li><li><a class="side-link" href="../index.html#cat-O"><span class="side-label"><span class="side-cat-code">O</span><span>內置程式庫</span></span><span class="side-count">23</span></a></li>
+</ul>
+</div>
+</aside>
+<div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+<div class="stage-wrap">
+<main class="stage" id="main" tabindex="-1">
+<article class="doc">
+<nav class="crumbs"><a href="../index.html">總覽</a><span>/</span><a href="../index.html#cat-F">數值方法</a><span>/</span><span class="crumb-no">F49</span></nav>
+<header class="doc-head"><h1><span class="doc-no">F49</span>四點拉格朗日插值多項式（REG Quad 版）</h1><p class="doc-summary">利用內置二次回歸（REG Quad）求四點或三點拉格朗日插值多項式係數。</p>
+<div class="meta-pills"><span class="pill"><span class="pill-k">長度</span><span class="pill-v">65 / 82 bytes</span></span><span class="pill"><span class="pill-k">模式</span><span class="pill-v">REG Quad</span></span><span class="pill"><span class="pill-k">作者</span><span class="pill-v">roviury</span></span><span class="pill"><span class="pill-k">更新</span><span class="pill-v">2012-05-11</span></span></div>
+</header>
+<div class="prose">
+<h2>程式</h2>
+
+
+<h3>程式一（四點）</h3>
+
+
+<figure class="program" id="program-1">
+<div class="program-head"><figcaption>65 bytes</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">A</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">B</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-cmd">ClrStat</span><span class="tok-sep">:</span></div>
+<div class="program-line label"><span class="tok-ctrl">Lbl</span> <span class="tok-num">1</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">C</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">D</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="tok-var">C</span> <span class="tok-op">-</span> <span class="tok-var">A</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="tok-const">Ans</span><span class="tok-sep">,</span> <span class="tok-const">Ans</span><span class="tok-num">⁻¹</span><span class="tok-paren">(</span><span class="tok-var">D</span> <span class="tok-op">-</span> <span class="tok-var">B</span> <span class="c-red">DT</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="c-blue"><span class="tok-var">n</span></span> <span class="tok-op">&lt;</span> <span class="tok-num">3</span> <span class="c-red">=&gt;</span> <span class="tok-ctrl">Goto</span> <span class="tok-num">1</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="c-blue"><span class="tok-var">c</span></span> <span class="tok-disp">◢</span> <span class="c-blue"><span class="tok-var">b</span></span> <span class="tok-op">-</span> <span class="tok-num">3</span><span class="tok-const">Ans</span><span class="tok-var">A</span> <span class="tok-disp">◢</span></div>
+<div class="program-line" style="--level: 1"><span class="c-blue"><span class="tok-var">a</span></span> <span class="tok-op">-</span> <span class="c-blue"><span class="tok-var">b</span></span><span class="tok-var">A</span> <span class="tok-op">+</span> <span class="tok-const">Ans</span><span class="tok-var">A</span> <span class="tok-disp">◢</span> <span class="tok-var">B</span> <span class="tok-op">-</span> <span class="tok-var">A</span><span class="tok-paren">(</span><span class="tok-op">-</span><span class="tok-var">A</span><span class="c-blue"><span class="tok-stat">ŷ</span></span></div>
+</div>
+</figure>
+
+
+<h3>程式二（兼算三點）</h3>
+
+
+<figure class="program" id="program-2">
+<div class="program-head"><figcaption>82 bytes</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">A</span><span class="tok-sep">:</span> <span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">B</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-num">1</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-cmd">ClrStat</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">While</span> <span class="tok-const">Ans</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">C</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="tok-var">C</span> <span class="tok-op">-</span> <span class="tok-var">A</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="tok-ctrl">If</span> <span class="tok-const">Ans</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="tok-ctrl">Then</span></div>
+<div class="program-line" style="--level: 2"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">D</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 2"><span class="tok-const">Ans</span><span class="tok-sep">,</span> <span class="tok-const">Ans</span><span class="tok-num">⁻¹</span><span class="tok-paren">(</span><span class="tok-var">D</span> <span class="tok-op">-</span> <span class="tok-var">B</span> <span class="c-red">DT</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 2"><span class="tok-var">A</span> <span class="tok-io">→</span> <span class="tok-var">C</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="tok-ctrl">Else</span></div>
+<div class="program-line" style="--level: 2"><span class="overline"><span class="c-blue"><span class="tok-var">x</span></span></span><span class="tok-sep">,</span> <span class="overline"><span class="c-blue"><span class="tok-var">y</span></span></span> <span class="c-red">DT</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="tok-ctrl">IfEnd</span><span class="tok-sep">:</span></div>
+<div class="program-line" style="--level: 1"><span class="c-blue"><span class="tok-var">n</span></span> <span class="tok-op">&lt;</span> <span class="tok-num">3</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">WhileEnd</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="c-blue"><span class="tok-var">c</span></span> <span class="tok-disp">◢</span> <span class="c-blue"><span class="tok-var">b</span></span> <span class="tok-op">-</span> <span class="tok-num">3</span><span class="tok-const">Ans</span><span class="tok-var">A</span> <span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="c-blue"><span class="tok-var">a</span></span> <span class="tok-op">-</span> <span class="c-blue"><span class="tok-var">b</span></span><span class="tok-var">A</span> <span class="tok-op">+</span> <span class="tok-const">Ans</span><span class="tok-var">A</span> <span class="tok-disp">◢</span> <span class="tok-var">B</span> <span class="tok-op">-</span> <span class="tok-var">A</span><span class="tok-paren">(</span><span class="tok-op">-</span><span class="tok-var">A</span><span class="c-blue"><span class="tok-stat">ŷ</span></span></div>
+</div>
+</figure>
+
+
+<div class="note">
+<ul>
+<li>模式：<code>REG Quad</code>（選位後按 <kbd>MODE</kbd> 5 → 2）；完畢按 <kbd>MODE</kbd> 1 退出。</li>
+<li>流程：P1 輸滿三點（首點後計）即計；P2 第三點後按 <kbd>EXE</kbd> 留空計三點，否則續輸第四點及之後各點。</li>
+<li>統計變數：<span class="c-blue">n</span> = <kbd>SHIFT</kbd> 1 3、<span class="overline"><span class="c-blue">x</span></span> = <kbd>SHIFT</kbd> 2 1 1、<span class="overline"><span class="c-blue">y</span></span> = <kbd>SHIFT</kbd> 2 1 → 1、<span class="c-blue">a</span>/<span class="c-blue">b</span>/<span class="c-blue">c</span> = <kbd>SHIFT</kbd> 2 1 → → 1/2/3、<span class="c-blue">ŷ</span> = <kbd>SHIFT</kbd> 2 1 ← 2。</li>
+</ul>
+</div>
+
+
+<div class="warn">
+<p>任意兩點同 x 出 <code>Math ERROR</code>；P2 若 <span class="tex">x_{3} = x_{4}</span> 自動視作三點，不能輸 <span class="tex">y_{4}</span>。</p>
+</div>
+
+
+<h2>例題</h2>
+
+
+<div class="example">
+<h3>1：四點 (0, −4)、(1, −4)、(2, 2)、(3, 26)</h3>
+<table class="keys">
+<thead><tr><th>鍵</th><th>示</th></tr></thead>
+<tbody>
+<tr><td><kbd>Prog</kbd> 1 0 <kbd>EXE</kbd> <kbd>(-)</kbd> 4 <kbd>EXE</kbd> 1 <kbd>EXE</kbd> <kbd>(-)</kbd> 4 <kbd>EXE</kbd></td><td>第 1、2 點</td></tr>
+<tr><td>2 <kbd>EXE</kbd> 2 <kbd>EXE</kbd> 3 <kbd>EXE</kbd> 26 <kbd>EXE</kbd></td><td>第 3、4 點；x³ <samp>2</samp></td></tr>
+<tr><td><kbd>EXE</kbd> ×3</td><td><samp>-3</samp>, <samp>1</samp>, <samp>-4</samp>（<kbd>MODE</kbd> 1 退）</td></tr>
+</tbody>
+</table>
+<p class="answer">2x³ − 3x² + x − 4</p>
+</div>
+
+
+<div class="example">
+<h3>2（限 P2）：三點 (0, 5)、(1, 4)、(−1, 10)</h3>
+<table class="keys">
+<thead><tr><th>鍵</th><th>示</th></tr></thead>
+<tbody>
+<tr><td><kbd>Prog</kbd> 1 0 <kbd>EXE</kbd> 5 <kbd>EXE</kbd> 1 <kbd>EXE</kbd> 4 <kbd>EXE</kbd> <kbd>(-)</kbd> 1 <kbd>EXE</kbd> 10 <kbd>EXE</kbd></td><td>首三點</td></tr>
+<tr><td><kbd>EXE</kbd></td><td>留空示三點；x³ <samp>0</samp></td></tr>
+<tr><td><kbd>EXE</kbd> ×3</td><td><samp>2</samp>, <samp>-3</samp>, <samp>5</samp>（<kbd>MODE</kbd> 1 退）</td></tr>
+</tbody>
+</table>
+<p class="answer">2x² − 3x + 5</p>
+</div>
+
+
+<details class="fold"><summary>原理（<span class="c-blue">roviury</span> 原創）</summary><div class="fold-body">
+
+<figure class="figure derivation">
+<p>設 <span class="tex">f(x) = ax^3 + bx^2 + cx + d</span>，再設 <span class="tex">g(x) = f(x + x_0) - y_0</span>，使 <span class="tex">g(0) = f(0 + x_0) - y_0 = 0</span>，即 <span class="tex">g(x) = px^3 + qx^2 + rx</span>。</p>
+<p>設</p>
+<span class="tex tex-block">h(x) = \frac{g(x)}{x} = \frac{f(x + x_0) - y_0}{x}</span>
+<p>這是二次函數，形如 <span class="tex">Ax^2 + Bx + C</span>。</p>
+<p><strong>四點插值</strong>：<span class="tex">f(x_1) = y_1</span>，<span class="tex">f(x_2) = y_2</span>，<span class="tex">f(x_3) = y_3</span>，即</p>
+<span class="tex tex-block">h(x_k - x_0) = \frac{y_k - y_0}{x_k - x_0}, \quad k = 1, 2, 3</span>
+<p>用內置功能計出 <span class="tex">A</span>、<span class="tex">B</span>、<span class="tex">C</span>。</p>
+<p><strong>三點插值</strong>：<span class="tex">f(x_1) = y_1</span>，<span class="tex">f(x_2) = y_2</span>，即</p>
+<span class="tex tex-block">h(x_k - x_0) = \frac{y_k - y_0}{x_k - x_0}, \quad k = 1, 2</span>
+<p>要用內置二次函數做線性回歸，需要數據 <span class="tex">(\bar x, \bar y)</span>（注意 <span class="tex">\bar x \ne x_1 - x_0 \ne x_2 - x_0</span>），再用內置功能計出 <span class="tex">A</span>、<span class="tex">B</span>、<span class="tex">C</span>（<span class="tex">A = 0</span>）。</p>
+<p>最後由 <span class="tex">h(x)</span> 還原 <span class="tex">f(x)</span>：</p>
+<span class="tex tex-block">\begin{aligned} Ax^2 + Bx + C &amp;= \frac{f(x + x_0) - y_0}{x} \\ f(x + x_0) &amp;= Ax^3 + Bx^2 + Cx + y_0 \end{aligned}</span>
+<p>以 <span class="tex">x - x_0</span> 代 <span class="tex">x</span>：</p>
+<span class="tex tex-block">f(x) = A(x - x_0)^3 + B(x - x_0)^2 + C(x - x_0) + y_0</span>
+</figure>
+</div></details>
+</div>
+</article>
+</main>
+<footer class="site-foot">
+<span>WebCal · CASIO fx-50FH / fx-50FH II / fx-3650P II 速查手冊</span>
+<nav class="foot-nav"><a href="../index.html">總覽</a><a href="../guides/fx50FHFourModelsOverview.html">簡介</a><a href="../guides/fx50FHUsageTips.html">貼士</a><a href="../guides/fx50FHFAQ.html">FAQ</a></nav>
+</footer>
+</div>
+</div>
+</body>
+</html>

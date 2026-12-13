@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>CASIO fx-50FH II 程式速查手冊 · WebCal</title>
+<meta name="description" content="fx-50FH / fx-50FH II / fx-3650P II 程式集與使用指南">
+<link rel="alternate" hreflang="zh-Hant-HK" href="index.html">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<script>{let theme=null;try{theme=localStorage.getItem("webcal_theme");}catch{}if(theme!=="light"&&theme!=="dark"){theme="light";if(matchMedia("(prefers-color-scheme: dark)").matches){theme="dark";}}document.documentElement.dataset.theme=theme;try{if(localStorage.getItem("webcal_sidebar")==="collapsed"){document.documentElement.dataset.sidebar="collapsed";}const w=Number(localStorage.getItem("webcal_sidebar_w"));if(w>=200&&w<=480){document.documentElement.style.setProperty("--sidebar-w",w+"px");}}catch{}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&amp;family=Google+Sans+Code:wght@400..700&amp;family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&amp;family=Noto+Sans+HK:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css?v=20261213-prog-v6">
+<script src="assets/search-index.js?v=de8943891f124d7f" defer></script>
+<script src="assets/site.js?v=20261214-guides-v1" defer></script>
+</head>
+<body data-lang="zh" data-root="" id="top">
+<a class="skip-link" href="#main">跳到內容</a>
+<header class="topbar">
+<button class="menu-btn" id="menu-btn" type="button" aria-label="選單" aria-expanded="false" aria-controls="sidebar">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+<a class="brand" href="index.html">
+<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="#121821" stroke="#0B57D0" stroke-width="1.5"/><rect x="6" y="5.5" width="20" height="7" rx="1.8" fill="#CFE0CD"/><circle cx="8.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="23.5" cy="17" r="1.7" fill="#6EA8FE"/><circle cx="8.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="22.5" r="1.7" fill="#E8EDF4"/><rect x="21.8" y="20.8" width="3.4" height="3.4" rx="1" fill="#F5B942"/></svg>
+<span>WebCal</span><span class="brand-model">fx-50FH</span>
+</a>
+<div class="search-wrap" role="search">
+<svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<input class="search-input" id="global-search" type="search" placeholder="搜尋程式或指南…" aria-label="搜尋程式或指南…" autocomplete="off">
+<span class="search-kbd">/</span>
+<div class="search-results" id="search-results" hidden></div>
+</div>
+<div class="topbar-tools">
+<a class="lang-switch" href="en/index.html" hreflang="en" aria-label="English">EN</a>
+<button class="icon-btn" id="theme-toggle" type="button" aria-label="切換深淺色模式" title="切換深淺色模式">
+<svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
+</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar" aria-label="程式分類">
+<ul class="side-list">
+<li><a class="side-link is-active" href="#top"><span>總覽</span></a></li>
+<li><a class="side-link" href="#guides"><span>入門與指南</span><span class="side-count">26</span></a></li>
+</ul>
+<div class="side-group">
+<div class="side-group-title">程式分類</div>
+<ul class="side-list">
+<li><a class="side-link" href="#cat-A"><span class="side-label"><span class="side-cat-code">A</span><span>方程</span></span><span class="side-count">49</span></a></li><li><a class="side-link" href="#cat-B"><span class="side-label"><span class="side-cat-code">B</span><span>代數</span></span><span class="side-count">53</span></a></li><li><a class="side-link" href="#cat-C"><span class="side-label"><span class="side-cat-code">C</span><span>矩陣及向量</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="#cat-D"><span class="side-label"><span class="side-cat-code">D</span><span>幾何</span></span><span class="side-count">19</span></a></li><li><a class="side-link" href="#cat-E"><span class="side-label"><span class="side-cat-code">E</span><span>坐標幾何</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="#cat-F"><span class="side-label"><span class="side-cat-code">F</span><span>數值方法</span></span><span class="side-count">51</span></a></li><li><a class="side-link" href="#cat-G"><span class="side-label"><span class="side-cat-code">G</span><span>統計</span></span><span class="side-count">38</span></a></li><li><a class="side-link" href="#cat-H"><span class="side-label"><span class="side-cat-code">H</span><span>財務</span></span><span class="side-count">21</span></a></li><li><a class="side-link" href="#cat-I"><span class="side-label"><span class="side-cat-code">I</span><span>科學及工程</span></span><span class="side-count">27</span></a></li><li><a class="side-link" href="#cat-J"><span class="side-label"><span class="side-cat-code">J</span><span>數論</span></span><span class="side-count">24</span></a></li><li><a class="side-link" href="#cat-K"><span class="side-label"><span class="side-cat-code">K</span><span>日期及時間</span></span><span class="side-count">7</span></a></li><li><a class="side-link" href="#cat-L"><span class="side-label"><span class="side-cat-code">L</span><span>遊戲</span></span><span class="side-count">23</span></a></li><li><a class="side-link" href="#cat-M"><span class="side-label"><span class="side-cat-code">M</span><span>其他</span></span><span class="side-count">17</span></a></li><li><a class="side-link" href="#cat-N"><span class="side-label"><span class="side-cat-code">N</span><span>內置功能</span></span><span class="side-count">25</span></a></li><li><a class="side-link" href="#cat-O"><span class="side-label"><span class="side-cat-code">O</span><span>內置程式庫</span></span><span class="side-count">23</span></a></li>
+</ul>
+</div>
+</aside>
+<div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+<div class="stage-wrap">
+<main class="stage" id="main" tabindex="-1">
+<header class="home-head"><h1>CASIO fx-50FH II 程式速查手冊</h1><p class="home-stats">439 個程式頁面 · 26 篇指南 · 15 個分類</p></header>
+<div class="cheat-bar"><span><span class="c-green">綠字</span>：可省略部分（見程式下方說明）</span><span>負號不確定時按減號 <kbd>−</kbd></span></div>
+<div class="dir-grid" id="dir-grid">
+<div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#guides">入門與指南</a><span class="dir-card-count">26</span></div><ul class="dir-card-links"><li><a href="guides/fx50FHFourModelsOverview.html">1 fx-50FH II／fx-3650P II 系列四機簡介</a></li><li><a href="guides/fx50FHIIVsOlderModels.html">2 fx-50FH II、fx-3650P II 與舊型號比較</a></li><li><a href="guides/fx50FHDSEGuide.html">3 fx-50FH II／fx-3650P II 文憑試攻略</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-A">方程</a><span class="dir-card-count">49</span></div><ul class="dir-card-links"><li><a href="equations/A1QuadraticStandard.html">A1 一元二次方程（標準版）</a></li><li><a href="equations/A2QuadraticCompact.html">A2 一元二次方程（簡短版）</a></li><li><a href="equations/A3QuadraticTwoMemories.html">A3 一元二次方程（少記憶版）</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-B">代數</a><span class="dir-card-count">53</span></div><ul class="dir-card-links"><li><a href="algebra/B1PolynomialMultiplicationQuadraticCubic.html">B1 多項式乘法（二次／三次）</a></li><li><a href="algebra/B2PolynomialMultiplicationDegreeN.html">B2 多項式乘法（一次／二次乘 n 次）</a></li><li><a href="algebra/B3PolynomialDivisionQuarticByLinear.html">B3 多項式除法（四次除以一次）</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-C">矩陣及向量</a><span class="dir-card-count">31</span></div><ul class="dir-card-links"><li><a href="matrices-vectors/C1Matrix3x3Determinant.html">C1 三階矩陣行列式</a></li><li><a href="matrices-vectors/C2Matrix4x4Determinant.html">C2 四階矩陣行列式</a></li><li><a href="matrices-vectors/C3Matrix5x5Determinant.html">C3 五階矩陣行列式</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-D">幾何</a><span class="dir-card-count">19</span></div><ul class="dir-card-links"><li><a href="geometry/D1TriangleArea.html">D1 三角形面積</a></li><li><a href="geometry/D2CyclicQuadrilateralAreaHeron.html">D2 圓內接四邊形面積（含希羅公式）</a></li><li><a href="geometry/D3QuadrilateralArea4Sides2Angles.html">D3 四邊形面積（四邊及兩對角）</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-E">坐標幾何</a><span class="dir-card-count">31</span></div><ul class="dir-card-links"><li><a href="coordinate-geometry/E1TriangleAreaThreePoints.html">E1 三點求三角形面積</a></li><li><a href="coordinate-geometry/E2PolygonAreaAutoClose.html">E2 多點求多邊形面積（自動閉合版）</a></li><li><a href="coordinate-geometry/E3PolygonAreaCompact.html">E3 多點求多邊形面積（首尾重疊短碼版）</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-F">數值方法</a><span class="dir-card-count">51</span></div><ul class="dir-card-links"><li><a href="numerical-methods/F1NumericalDifferentiation1stAnd2nd.html">F1 數值微分（一及二階導數）</a></li><li><a href="numerical-methods/F2NumericalDifferentiation1stTo4th.html">F2 數值微分（一至四階導數）</a></li><li><a href="numerical-methods/F3DefiniteIntegralMidPointRule.html">F3 中點法則定積分</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-G">統計</a><span class="dir-card-count">38</span></div><ul class="dir-card-links"><li><a href="statistics/G1PoissonDistributionSingleRange.html">G1 泊松分佈（單項及區間總和）</a></li><li><a href="statistics/G2PoissonDistributionStepByStep.html">G2 泊松分佈（逐項顯示及總和）</a></li><li><a href="statistics/G3BinomialDistributionSingleRange.html">G3 二項分佈（單項及區間總和）</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-H">財務</a><span class="dir-card-count">21</span></div><ul class="dir-card-links"><li><a href="finance/H1CompoundInterestLumpSum.html">H1 複利率計算（單筆本利互求）</a></li><li><a href="finance/H2CompoundInterestSavingsMortgage.html">H2 複利率計算（含零存整付及按揭）</a></li><li><a href="finance/H3TargetSavingsCalculations.html">H3 零存整付計算</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-I">科學及工程</a><span class="dir-card-count">27</span></div><ul class="dir-card-links"><li><a href="science-engineering/I1EquationsOfMotionSUVAT.html">I1 勻加速運動公式</a></li><li><a href="science-engineering/I2ElasticCollision.html">I2 完全彈性碰撞</a></li><li><a href="science-engineering/I3LensAndMirrorFormula.html">I3 透鏡及面鏡公式</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-J">數論</a><span class="dir-card-count">24</span></div><ul class="dir-card-links"><li><a href="number-theory/J1QuotientAndRemainderCOMP.html">J1 商及餘數（COMP 模式）</a></li><li><a href="number-theory/J2QuotientAndRemainderBASE.html">J2 商及餘數（BASE 模式）</a></li><li><a href="number-theory/J3PowerModRemainderBASE.html">J3 正整數冪餘數（BASE 模式）</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-K">日期及時間</a><span class="dir-card-count">7</span></div><ul class="dir-card-links"><li><a href="dates-time/K1DaysBetweenTwoDates.html">K1 兩日期間的日數</a></li><li><a href="dates-time/K2DayOfTheWeek.html">K2 星期幾計算</a></li><li><a href="dates-time/K3JulianDayNumber.html">K3 儒略日計算</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-L">遊戲</a><span class="dir-card-count">23</span></div><ul class="dir-card-links"><li><a href="games/L1Arithmetic24Digits.html">L1 合 24 遊戲（四位數字版）</a></li><li><a href="games/L2Arithmetic24Cards.html">L2 合 24 遊戲（撲克 1–13 版）</a></li><li><a href="games/L3Arithmetic24SolverSingle.html">L3 合 24 求解器（單解版）</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-M">其他</a><span class="dir-card-count">17</span></div><ul class="dir-card-links"><li><a href="others/M1GammaFunctionReal.html">M1 伽瑪函數 Γ(x)（實數版）</a></li><li><a href="others/M2GammaFunctionComplex.html">M2 伽瑪函數 Γ(z)（複數版）</a></li><li><a href="others/M3LowerIncompleteGamma.html">M3 低階不完全伽瑪函數 γ(a, x)</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-N">內置功能</a><span class="dir-card-count">25</span></div><ul class="dir-card-links"><li><a href="built-in-functions/N1DecimalToFractionBuiltIn.html">N1 小數轉分數（內置功能）</a></li><li><a href="built-in-functions/N2HCFAndLCMFractionReduction.html">N2 最大公因數及最小公倍數（約簡分數法）</a></li><li><a href="built-in-functions/N3SuccessiveFunctionEvaluation.html">N3 函數連續求值</a></li></ul></div><div class="dir-card"><div class="dir-card-head"><a class="dir-card-title" href="#cat-O">內置程式庫</a><span class="dir-card-count">23</span></div><ul class="dir-card-links"><li><a href="built-in-formulas/O1FMLA01Quadratic.html">O1 內置一元二次方程（FMLA 01）</a></li><li><a href="built-in-formulas/O2FMLA02CosineLaw.html">O2 內置餘弦定律（FMLA 02）</a></li><li><a href="built-in-formulas/O3FMLA03HeronFormula.html">O3 希羅公式（FMLA 03）</a></li></ul></div>
+</div>
+<section class="cat-section" id="guides">
+<div class="cat-section-head"><h2>入門與指南</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">1</td><td><a class="ref-name" href="guides/fx50FHFourModelsOverview.html">fx-50FH II／fx-3650P II 系列四機簡介</a></td><td class="ref-tag">50FH II、3650P II、50FH 及不准用機型一覽</td></tr>
+<tr><td class="ref-no">2</td><td><a class="ref-name" href="guides/fx50FHIIVsOlderModels.html">fx-50FH II、fx-3650P II 與舊型號比較</a></td><td class="ref-tag">新款 II 代與舊機功能、速度與錯誤比較</td></tr>
+<tr><td class="ref-no">3</td><td><a class="ref-name" href="guides/fx50FHDSEGuide.html">fx-50FH II／fx-3650P II 文憑試攻略</a></td><td class="ref-tag">DSE 核心、M1 與 M2 程式精選</td></tr>
+<tr><td class="ref-no">4</td><td><a class="ref-name" href="guides/fx50FHUsageTips.html">fx-50FH II／fx-3650P II 使用小貼士</a></td><td class="ref-tag">運算次序、程式空間與除錯</td></tr>
+<tr><td class="ref-no">5</td><td><a class="ref-name" href="guides/fx50FHFAQ.html">fx-50FH II／fx-3650P II 常見問題</a></td><td class="ref-tag">18 條操作與程式常見問題速查</td></tr>
+<tr><td class="ref-no">6</td><td><a class="ref-name" href="guides/fx50FHControlStructures.html">fx-50FH II／fx-3650P II 結構控制指令</a></td><td class="ref-tag">If、While、For 與 Break 語法</td></tr>
+<tr><td class="ref-no">7</td><td><a class="ref-name" href="guides/specialProgramCommandsAndSymbols.html">程式特別指令及符號按法</a></td><td class="ref-tag">指令、統計變數與模式按鍵表</td></tr>
+<tr><td class="ref-no">8</td><td><a class="ref-name" href="guides/combiningProgramsIntoOne.html">程式的整合方法</a></td><td class="ref-tag">多程式合併為一（n 合一）</td></tr>
+<tr><td class="ref-no">9</td><td><a class="ref-name" href="guides/superFXPlusSelfTestIndex.html">fx-50FH II／fx-3650P II 自我檢測索引</a></td><td class="ref-tag">各型號自我檢測方法索引（含舊型號）</td></tr>
+<tr><td class="ref-no">10</td><td><a class="ref-name" href="guides/fx50FHIISelfTest.html">fx-50FH II 自我檢測</a></td><td class="ref-tag">顯示、對比度與鍵盤測試</td></tr>
+<tr><td class="ref-no">11</td><td><a class="ref-name" href="guides/fx3650PIISelfTest.html">fx-3650P II 自我檢測</a></td><td class="ref-tag">顯示、對比度與鍵盤測試</td></tr>
+<tr><td class="ref-no">12</td><td><a class="ref-name" href="guides/programmingTechniquesIndex.html">程式編寫小技巧</a></td><td class="ref-tag">十二篇程式編寫技巧目錄</td></tr>
+<tr><td class="ref-no">13</td><td><a class="ref-name" href="guides/tip01GoodProgramFactors.html">程式技巧 1：程式好壞的因素</a></td><td class="ref-tag">長度、速度與準確度的取捨</td></tr>
+<tr><td class="ref-no">14</td><td><a class="ref-name" href="guides/tip02ErrorsInPrograms.html">程式技巧 2：程式的誤差問題</a></td><td class="ref-tag">運算捨入誤差與自動修正</td></tr>
+<tr><td class="ref-no">15</td><td><a class="ref-name" href="guides/tip03JumpInstructionsGoto.html">程式技巧 3：轉移指令（Goto）</a></td><td class="ref-tag">Goto 迴圈與條件分支結構</td></tr>
+<tr><td class="ref-no">16</td><td><a class="ref-name" href="guides/tip04RelationalOperators.html">程式技巧 4：關係運算子函數</a></td><td class="ref-tag">關係運算子回傳 1 或 0</td></tr>
+<tr><td class="ref-no">17</td><td><a class="ref-name" href="guides/tip06OneOrTwoExtraMemories.html">程式技巧 6：一至兩個額外數字記憶</a></td><td class="ref-tag">SD／REG 借記憶與存 0 處理</td></tr>
+<tr><td class="ref-no">18</td><td><a class="ref-name" href="guides/tip07CompanionPrograms.html">程式技巧 7：附屬程式的運用</a></td><td class="ref-tag">共用程式碼段落節省空間</td></tr>
+<tr><td class="ref-no">19</td><td><a class="ref-name" href="guides/tip08StatisticsModeInternals.html">程式技巧 8：進一步了解統計模式</a></td><td class="ref-tag">獨立變數與衍生變數原理</td></tr>
+<tr><td class="ref-no">20</td><td><a class="ref-name" href="guides/tip10ThreeExtraMemories.html">程式技巧 10：三個額外數字記憶</a></td><td class="ref-tag">SD／REG Lin 借用統計記憶</td></tr>
+<tr><td class="ref-no">21</td><td><a class="ref-name" href="guides/tip11HiddenMemories.html">程式技巧 11：隱形記憶的使用</a></td><td class="ref-tag">統計與 For 迴圈隱形記憶</td></tr>
+<tr><td class="ref-no">22</td><td><a class="ref-name" href="guides/tip12StoringFormulasInProgram.html">程式技巧 12：程式儲存數學公式</a></td><td class="ref-tag">程式空間存公式與按鍵法</td></tr>
+<tr><td class="ref-no">23</td><td><a class="ref-name" href="guides/tip13FourToNineExtraMemories.html">程式技巧 13：多於三個額外數字記憶</a></td><td class="ref-tag">四至九個額外記憶與複數法</td></tr>
+<tr><td class="ref-no">24</td><td><a class="ref-name" href="guides/fx50FHLogFunctionBug.html">fx-50FH 對數功能的錯誤</a></td><td class="ref-tag">舊款 fx-50FH 缺陷與避法（II 代已修正）</td></tr>
+<tr><td class="ref-no">25</td><td><a class="ref-name" href="guides/fx50FHVsFx3650P.html">fx-50FH 與 fx-3650P 對比</a></td><td class="ref-tag">舊款 fx-50FH 與 fx-3650P 比較</td></tr>
+<tr><td class="ref-no">26</td><td><a class="ref-name" href="guides/fx50FHSelfTest.html">fx-50FH 及 fx-50F PLUS 自我檢測</a></td><td class="ref-tag">舊款 fx-50FH 及不准用 50F PLUS 檢測</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-A">
+<div class="cat-section-head"><h2>方程</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">A1</td><td><a class="ref-name" href="equations/A1QuadraticStandard.html">一元二次方程（標準版）</a></td><td class="ref-tag">解實／複數根並存頂點坐標</td></tr>
+<tr><td class="ref-no">A2</td><td><a class="ref-name" href="equations/A2QuadraticCompact.html">一元二次方程（簡短版）</a></td><td class="ref-tag">32–34 bytes 極簡求根程式</td></tr>
+<tr><td class="ref-no">A3</td><td><a class="ref-name" href="equations/A3QuadraticTwoMemories.html">一元二次方程（少記憶版）</a></td><td class="ref-tag">僅用 A、B 兩記憶解實／複根</td></tr>
+<tr><td class="ref-no">A4</td><td><a class="ref-name" href="equations/A4QuadraticDiscriminantVertex.html">一元二次方程（判別式與頂點版）</a></td><td class="ref-tag">求判別式、實／複數根及頂點</td></tr>
+<tr><td class="ref-no">A5</td><td><a class="ref-name" href="equations/A5QuadraticHighPrecisionDecimals.html">一元二次方程（小數高精度版）</a></td><td class="ref-tag">減少小數係數捨入誤差</td></tr>
+<tr><td class="ref-no">A6</td><td><a class="ref-name" href="equations/A6QuadraticStepByStep.html">一元二次方程（顯示步驟版）</a></td><td class="ref-tag">依序顯示判別式與公式步驟</td></tr>
+<tr><td class="ref-no">A7</td><td><a class="ref-name" href="equations/A7QuadraticCompactVariants.html">一元二次方程（精簡變體合集）</a></td><td class="ref-tag">五款精簡變體（分數／小數／根式）</td></tr>
+<tr><td class="ref-no">A8</td><td><a class="ref-name" href="equations/A8QuadraticUnsimplifiedSurds.html">一元二次方程（未簡化根式版）</a></td><td class="ref-tag">求實／複數根、頂點及未簡化根式</td></tr>
+<tr><td class="ref-no">A9</td><td><a class="ref-name" href="equations/A9QuadraticSimplifiedSurdsRealVertex.html">一元二次方程（簡化根式・實數含頂點）</a></td><td class="ref-tag">COMP 解實根、頂點及簡化根式</td></tr>
+<tr><td class="ref-no">A10</td><td><a class="ref-name" href="equations/A10QuadraticSimplifiedSurdsComplexVertex.html">一元二次方程（簡化根式・複數含頂點）</a></td><td class="ref-tag">CMPLX 解實／複根、頂點及根式</td></tr>
+<tr><td class="ref-no">A11</td><td><a class="ref-name" href="equations/A11QuadraticSimplifiedSurdsReal.html">一元二次方程（簡化根式・實數版）</a></td><td class="ref-tag">COMP 解實根及簡化根式（無頂點）</td></tr>
+<tr><td class="ref-no">A12</td><td><a class="ref-name" href="equations/A12QuadraticSimplifiedSurdsComplex.html">一元二次方程（簡化根式・複數版）</a></td><td class="ref-tag">CMPLX 解實／複根及簡化根式</td></tr>
+<tr><td class="ref-no">A13</td><td><a class="ref-name" href="equations/A13QuadraticComplexCoefficients.html">一元二次方程（複數係數版）</a></td><td class="ref-tag">支援複數係數求解兩個根</td></tr>
+<tr><td class="ref-no">A14</td><td><a class="ref-name" href="equations/A14QuadraticSumProductRootsComplex.html">二次方程兩根之和與積（複數版）</a></td><td class="ref-tag">求複數兩根存 A、B 驗算和與積</td></tr>
+<tr><td class="ref-no">A15</td><td><a class="ref-name" href="equations/A15CompletingTheSquareFromVertex.html">配方法算式（由頂點反推）</a></td><td class="ref-tag">由頂點 (h, k) 直接寫出配方法</td></tr>
+<tr><td class="ref-no">A16</td><td><a class="ref-name" href="equations/A16FactorisingQuadraticFromRoots.html">二次式因式分解（由分數根反推）</a></td><td class="ref-tag">由分數根反推二次式一次因式</td></tr>
+<tr><td class="ref-no">A17</td><td><a class="ref-name" href="equations/A17QuadraticFactorisationAndRoots.html">二次函數因式分解及求根</a></td><td class="ref-tag">有理因式分解與二次方程求根</td></tr>
+<tr><td class="ref-no">A18</td><td><a class="ref-name" href="equations/A18QuadraticInequalitiesAndEquations.html">一元二次不等式及方程</a></td><td class="ref-tag">求臨界值並以 M 標示解集類型</td></tr>
+<tr><td class="ref-no">A19</td><td><a class="ref-name" href="equations/A19QuadraticAndLinear2UnknownsReal.html">二次方程及聯立二元一次方程（實數二合一）</a></td><td class="ref-tag">COMP 二合一：二次與聯立一次</td></tr>
+<tr><td class="ref-no">A20</td><td><a class="ref-name" href="equations/A20QuadraticAndLinear2UnknownsComplex.html">二次方程及聯立二元一次方程（複數少記憶版）</a></td><td class="ref-tag">CMPLX 二合一：僅用四記憶</td></tr>
+<tr><td class="ref-no">A21</td><td><a class="ref-name" href="equations/A21CubicFractionFriendly.html">一元三次方程（分數優先版）</a></td><td class="ref-tag">求三根（多版本・較易出分數）</td></tr>
+<tr><td class="ref-no">A22</td><td><a class="ref-name" href="equations/A22CubicDescendingRealOrComplex.html">一元三次方程（實根降序／複數版）</a></td><td class="ref-tag">三實根由大至小排列或求複數根</td></tr>
+<tr><td class="ref-no">A23</td><td><a class="ref-name" href="equations/A23CubicComplexCoefficients.html">一元三次方程（複數係數版）</a></td><td class="ref-tag">支援複數係數的三次方程求根</td></tr>
+<tr><td class="ref-no">A24</td><td><a class="ref-name" href="equations/A24CubicHighAccuracy.html">一元三次方程（高準確度實／複係數）</a></td><td class="ref-tag">高準確度循環顯示實／複數三根</td></tr>
+<tr><td class="ref-no">A25</td><td><a class="ref-name" href="equations/A25CubicFactorisation.html">三次多項式因式分解</a></td><td class="ref-tag">整數係數三次式因式分解</td></tr>
+<tr><td class="ref-no">A26</td><td><a class="ref-name" href="equations/A26QuarticStandard.html">一元四次方程（標準版・實／複係數）</a></td><td class="ref-tag">求四次方程四個實／複數根</td></tr>
+<tr><td class="ref-no">A27</td><td><a class="ref-name" href="equations/A27QuarticCompact.html">一元四次方程（精簡版・實／複係數）</a></td><td class="ref-tag">較短版四次方程求實／複數根</td></tr>
+<tr><td class="ref-no">A28</td><td><a class="ref-name" href="equations/A28QuinticNewtonMethod.html">一元五次方程（牛頓法・實／複根）</a></td><td class="ref-tag">牛頓法求五次方程五個實／複根</td></tr>
+<tr><td class="ref-no">A29</td><td><a class="ref-name" href="equations/A29Simultaneous2UnknownsStandard.html">聯立二元一次方程（標準版・實／複係數）</a></td><td class="ref-tag">解二元一次方程（支援複係數）</td></tr>
+<tr><td class="ref-no">A30</td><td><a class="ref-name" href="equations/A30Simultaneous2UnknownsFractions.html">聯立二元一次方程（分數輸出版）</a></td><td class="ref-tag">二元一次方程求解（分數答案）</td></tr>
+<tr><td class="ref-no">A31</td><td><a class="ref-name" href="equations/A31Simultaneous2UnknownsLowMemoryComplex.html">聯立二元一次方程（少記憶複數版）</a></td><td class="ref-tag">省記憶聯立二元一次（含複數）</td></tr>
+<tr><td class="ref-no">A32</td><td><a class="ref-name" href="equations/A32Simultaneous2UnknownsREGLin.html">聯立二元一次方程（線性回歸極短版）</a></td><td class="ref-tag">REG Lin 極短 35–36 bytes 版</td></tr>
+<tr><td class="ref-no">A33</td><td><a class="ref-name" href="equations/A33Simultaneous2UnknownsPartialVariation.html">聯立二元一次方程及部分變</a></td><td class="ref-tag">解二元聯立及求部分變常數</td></tr>
+<tr><td class="ref-no">A34</td><td><a class="ref-name" href="equations/A34SimultaneousLinearQuadraticStandard.html">聯立二元一次及二次方程（標準版）</a></td><td class="ref-tag">求一次與二次（或兩一次）交點</td></tr>
+<tr><td class="ref-no">A35</td><td><a class="ref-name" href="equations/A35SimultaneousLinearQuadraticZeroSafe.html">聯立二元一次及二次方程（無零係數限制）</a></td><td class="ref-tag">無零係數限制（支援垂直線）</td></tr>
+<tr><td class="ref-no">A36</td><td><a class="ref-name" href="equations/A36LinearQuadraticAndCircleTangents.html">聯立一次二次方程及外點至圓切線</a></td><td class="ref-tag">解一次二次聯立及外點圓切線</td></tr>
+<tr><td class="ref-no">A37</td><td><a class="ref-name" href="equations/A37Simultaneous3UnknownsDetFractions.html">聯立三元一次方程及三階行列式（分數版）</a></td><td class="ref-tag">三元方程與三階行列式（分數）</td></tr>
+<tr><td class="ref-no">A38</td><td><a class="ref-name" href="equations/A38Simultaneous3UnknownsDetDecimals.html">聯立三元一次方程及三階行列式（小數版）</a></td><td class="ref-tag">三元方程與三階行列式（小數）</td></tr>
+<tr><td class="ref-no">A39</td><td><a class="ref-name" href="equations/A39Simultaneous3UnknownsUnrestrictedCramer.html">聯立三元一次方程及三階行列式（無限制克萊瑪法）</a></td><td class="ref-tag">全克萊瑪法無輸入限制三元方程</td></tr>
+<tr><td class="ref-no">A40</td><td><a class="ref-name" href="equations/A40Simultaneous2Or3UnknownsFractions.html">聯立二／三元一次方程及行列式（分數版）</a></td><td class="ref-tag">二／三元方程與行列式（分數）</td></tr>
+<tr><td class="ref-no">A41</td><td><a class="ref-name" href="equations/A41Simultaneous2Or3UnknownsDecimals.html">聯立二／三元一次方程及行列式（小數版）</a></td><td class="ref-tag">二／三元方程與行列式（小數）</td></tr>
+<tr><td class="ref-no">A42</td><td><a class="ref-name" href="equations/A42Simultaneous2Or3UnknownsGeneralFractions.html">聯立二／三元一次方程及通解（分數版）</a></td><td class="ref-tag">二／三元方程、行列式及通解</td></tr>
+<tr><td class="ref-no">A43</td><td><a class="ref-name" href="equations/A43Simultaneous2Or3UnknownsGeneralDecimals.html">聯立二／三元一次方程及通解（小數版）</a></td><td class="ref-tag">二／三元方程通解及行列式（小數）</td></tr>
+<tr><td class="ref-no">A44</td><td><a class="ref-name" href="equations/A44Simultaneous2Or3UnknownsZEqualsT.html">聯立二／三元一次方程及習慣通解（z = t）</a></td><td class="ref-tag">二／三元方程及 z = t 形式通解</td></tr>
+<tr><td class="ref-no">A45</td><td><a class="ref-name" href="equations/A45Simultaneous3UnknownsGaussianElimination.html">聯立三元一次方程（高斯消去法）</a></td><td class="ref-tag">化簡 3×4 增廣矩陣判別解類型</td></tr>
+<tr><td class="ref-no">A46</td><td><a class="ref-name" href="equations/A46Simultaneous3UnknownsComplex.html">聯立三元一次方程（複係數基本版）</a></td><td class="ref-tag">解三元一次方程（支援複係數）</td></tr>
+<tr><td class="ref-no">A47</td><td><a class="ref-name" href="equations/A47Simultaneous3UnknownsComplexGeneral.html">聯立三元一次方程（複係數・含通解及無解）</a></td><td class="ref-tag">複係數三元方程（含通解／無解）</td></tr>
+<tr><td class="ref-no">A48</td><td><a class="ref-name" href="equations/A48Simultaneous4UnknownsFractions.html">聯立四元一次方程（分數版）</a></td><td class="ref-tag">解四元一次方程（支援分數答案）</td></tr>
+<tr><td class="ref-no">A49</td><td><a class="ref-name" href="equations/A49SimpleTrigonometricEquations.html">簡單三角方程（sin／cos／tan）</a></td><td class="ref-tag">解指定範圍內基本三角方程</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-B">
+<div class="cat-section-head"><h2>代數</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">B1</td><td><a class="ref-name" href="algebra/B1PolynomialMultiplicationQuadraticCubic.html">多項式乘法（二次／三次）</a></td><td class="ref-tag">展開兩個二次或三次多項式乘積</td></tr>
+<tr><td class="ref-no">B2</td><td><a class="ref-name" href="algebra/B2PolynomialMultiplicationDegreeN.html">多項式乘法（一次／二次乘 n 次）</a></td><td class="ref-tag">一次或二次乘 n 次多項式展開</td></tr>
+<tr><td class="ref-no">B3</td><td><a class="ref-name" href="algebra/B3PolynomialDivisionQuarticByLinear.html">多項式除法（四次除以一次）</a></td><td class="ref-tag">四次多項式除以一次式求商及餘</td></tr>
+<tr><td class="ref-no">B4</td><td><a class="ref-name" href="algebra/B4PolynomialDivisionByLinear.html">多項式除法（n 次除以一次）</a></td><td class="ref-tag">n 次多項式除以一次式求商及餘</td></tr>
+<tr><td class="ref-no">B5</td><td><a class="ref-name" href="algebra/B5PolynomialDivisionByQuadratic.html">多項式除法（n 次除以二次）</a></td><td class="ref-tag">n 次多項式除以二次式求商及餘</td></tr>
+<tr><td class="ref-no">B6</td><td><a class="ref-name" href="algebra/B6PolynomialDivisionLinearOrQuadratic.html">多項式除法（一次或二次除式通用）</a></td><td class="ref-tag">通用除以一次或二次多項式</td></tr>
+<tr><td class="ref-no">B7</td><td><a class="ref-name" href="algebra/B7SyntheticDivision.html">綜合除法</a></td><td class="ref-tag">綜合除法求商式係數及餘數</td></tr>
+<tr><td class="ref-no">B8</td><td><a class="ref-name" href="algebra/B8FactorTheoremCubic.html">因式定理（三次多項式）</a></td><td class="ref-tag">因式定理分解三次多項式</td></tr>
+<tr><td class="ref-no">B9</td><td><a class="ref-name" href="algebra/B9FactorTheoremUpToDegree4.html">因式定理（四次或以下多項式）</a></td><td class="ref-tag">因式定理分解四次或以下多項式</td></tr>
+<tr><td class="ref-no">B10</td><td><a class="ref-name" href="algebra/B10BinomialTheoremFullExpansion.html">正整數冪二項式定理（全展開）</a></td><td class="ref-tag">正整數冪二項展開各項係數</td></tr>
+<tr><td class="ref-no">B11</td><td><a class="ref-name" href="algebra/B11BinomialTheoremFromStartTerm.html">正整數冪二項式定理（指定起始項）</a></td><td class="ref-tag">指定起始項求二項展開係數</td></tr>
+<tr><td class="ref-no">B12</td><td><a class="ref-name" href="algebra/B12BinomialTermCoefficient.html">正整數冪二項式係數（指定項）</a></td><td class="ref-tag">求二項展開指定冪次項係數</td></tr>
+<tr><td class="ref-no">B13</td><td><a class="ref-name" href="algebra/B13BinomialExpansionGeneralPower.html">二項式展開（任意實數冪）</a></td><td class="ref-tag">負數及分數冪二項展開係數</td></tr>
+<tr><td class="ref-no">B14</td><td><a class="ref-name" href="algebra/B14TrinomialExpansionFull.html">正整數冪三項式展開（全展開）</a></td><td class="ref-tag">三項式正整數冪展開各項係數</td></tr>
+<tr><td class="ref-no">B15</td><td><a class="ref-name" href="algebra/B15TrinomialTermCoefficient.html">正整數冪三項式展開（指定項）</a></td><td class="ref-tag">REG Lin 求三項式指定項係數</td></tr>
+<tr><td class="ref-no">B16</td><td><a class="ref-name" href="algebra/B16ArithmeticAndGeometricSequences.html">等差及等比數列</a></td><td class="ref-tag">等差與等比第 n 項及總和</td></tr>
+<tr><td class="ref-no">B17</td><td><a class="ref-name" href="algebra/B17PartialVariation.html">部分變</a></td><td class="ref-tag">求部分變方程的兩個常數</td></tr>
+<tr><td class="ref-no">B18</td><td><a class="ref-name" href="algebra/B18PercentageAndCompoundInterest.html">百分率與複利互求</a></td><td class="ref-tag">知三求一百分率變化及複利</td></tr>
+<tr><td class="ref-no">B19</td><td><a class="ref-name" href="algebra/B19SequenceSumAndProduct.html">數列的總和及乘積</a></td><td class="ref-tag">數列第 X 至 Y 項和與積</td></tr>
+<tr><td class="ref-no">B20</td><td><a class="ref-name" href="algebra/B20PolygonalNumbers.html">多邊形數</a></td><td class="ref-tag">求第 n 個多邊形數及首 n 項和</td></tr>
+<tr><td class="ref-no">B21</td><td><a class="ref-name" href="algebra/B21SimplifySquareRootIntegers.html">平方根化簡（整數版）</a></td><td class="ref-tag">化簡整數平方根 √a = b√c</td></tr>
+<tr><td class="ref-no">B22</td><td><a class="ref-name" href="algebra/B22SimplifySquareRootFractions.html">平方根化簡（分數版）</a></td><td class="ref-tag">化簡分數平方根 √(a/b) = (c/d)√e</td></tr>
+<tr><td class="ref-no">B23</td><td><a class="ref-name" href="algebra/B23SimplifyNthRootIntegers.html">N 次方根化簡（整數版）</a></td><td class="ref-tag">化簡整數 n 次方根為 b ⁿ√c</td></tr>
+<tr><td class="ref-no">B24</td><td><a class="ref-name" href="algebra/B24SimplifyNthRootFractions.html">N 次方根化簡（分數版）</a></td><td class="ref-tag">化簡分數 n 次方根為 (c/d) ⁿ√e</td></tr>
+<tr><td class="ref-no">B25</td><td><a class="ref-name" href="algebra/B25DecimalToSquareRoot.html">小數轉換平方根</a></td><td class="ref-tag">把 Ans 小數轉為 (a/b)√c</td></tr>
+<tr><td class="ref-no">B26</td><td><a class="ref-name" href="algebra/B26DecimalToFraction.html">小數轉換分數（有限及循環）</a></td><td class="ref-tag">小數及循環小數轉化為分數</td></tr>
+<tr><td class="ref-no">B27</td><td><a class="ref-name" href="algebra/B27DecimalToFractionOrNthRoot.html">小數轉換分數及 N 次方根</a></td><td class="ref-tag">Ans 小數轉分數或 (a/b) ⁿ√c</td></tr>
+<tr><td class="ref-no">B28</td><td><a class="ref-name" href="algebra/B28PossibleFractionsForDecimal.html">小數近似值轉可能分數</a></td><td class="ref-tag">小數近似值反推誤差內分數</td></tr>
+<tr><td class="ref-no">B29</td><td><a class="ref-name" href="algebra/B29ComplexRealPowerAndNthRoots.html">複數的實數冪及 N 次方根</a></td><td class="ref-tag">複數實數次冪及 N 次方根</td></tr>
+<tr><td class="ref-no">B30</td><td><a class="ref-name" href="algebra/B30ComplexNthRoots.html">複數的 N 次方根</a></td><td class="ref-tag">複數 N 次方根及倒數實數冪</td></tr>
+<tr><td class="ref-no">B31</td><td><a class="ref-name" href="algebra/B31ComplexPowerOfComplex.html">複數的複數冪</a></td><td class="ref-tag">計算複數底數的複數次冪</td></tr>
+<tr><td class="ref-no">B32</td><td><a class="ref-name" href="algebra/B32ComplexResidue.html">複函數殘數</a></td><td class="ref-tag">梯形法則估算複函數奇點殘數</td></tr>
+<tr><td class="ref-no">B33</td><td><a class="ref-name" href="algebra/B33ComplexFunctionsMenu.html">複數函數（編號選算版）</a></td><td class="ref-tag">編號 0–7 選算複數對數與三角雙曲</td></tr>
+<tr><td class="ref-no">B34</td><td><a class="ref-name" href="algebra/B34ComplexFunctionsAns.html">複數函數（Ans 接續版）</a></td><td class="ref-tag">先輸複數再套函數算對數三角</td></tr>
+<tr><td class="ref-no">B35</td><td><a class="ref-name" href="algebra/B35PartialFractionsLinearOverQuadratic.html">部分分式（一次分子／二次分母）</a></td><td class="ref-tag">一次分子配二次分母拆部分分式</td></tr>
+<tr><td class="ref-no">B36</td><td><a class="ref-name" href="algebra/B36PartialFractionsAndQuadraticSolver.html">部分分式及一元二次方程</a></td><td class="ref-tag">拆部分分式兼解二次方程及極值</td></tr>
+<tr><td class="ref-no">B37</td><td><a class="ref-name" href="algebra/B37PartialFractionsMonicCubic.html">部分分式（二次分子／三次首一分母）</a></td><td class="ref-tag">二次分子、三次首一分母拆部分分式</td></tr>
+<tr><td class="ref-no">B38</td><td><a class="ref-name" href="algebra/B38PartialFractionsGeneralCubic.html">部分分式（三次任意係數分母）</a></td><td class="ref-tag">任意係數三次分母拆部分分式</td></tr>
+<tr><td class="ref-no">B39</td><td><a class="ref-name" href="algebra/B39Base2To9And10ConversionCOMP.html">n（2–9）進與 10 進數轉換（COMP）</a></td><td class="ref-tag">COMP 模式 n（2–9）進與十進互轉</td></tr>
+<tr><td class="ref-no">B40</td><td><a class="ref-name" href="algebra/B40Base2To16And10ConversionBASE.html">n（2–16）進與 10 進數轉換（BASE）</a></td><td class="ref-tag">BASE 模式 n（2–16）進與十進互轉</td></tr>
+<tr><td class="ref-no">B41</td><td><a class="ref-name" href="algebra/B41Base2To15AndHexConversion.html">n（2–15）進與 16 進數轉換</a></td><td class="ref-tag">BASE 模式 n（2–15）與 16 進互轉</td></tr>
+<tr><td class="ref-no">B42</td><td><a class="ref-name" href="algebra/B42BaseNComplementAndBase10.html">n 進數補數與 10 進數轉換</a></td><td class="ref-tag">n（2–10）進補數與十進互轉</td></tr>
+<tr><td class="ref-no">B43</td><td><a class="ref-name" href="algebra/B43Base2To16ConversionBASE.html">2 至 16 進數轉換（BASE 模式）</a></td><td class="ref-tag">BASE 模式 2 至 16 進數互轉</td></tr>
+<tr><td class="ref-no">B44</td><td><a class="ref-name" href="algebra/B44ArbitraryBaseConversionCOMP.html">任意 N 進數轉換（COMP 模式）</a></td><td class="ref-tag">任意正整數進制互轉</td></tr>
+<tr><td class="ref-no">B45</td><td><a class="ref-name" href="algebra/B45DecimalAndBase2To9Conversion.html">十進小數與 n（2–9）進轉換</a></td><td class="ref-tag">十進小數與 n（2–9）進互轉</td></tr>
+<tr><td class="ref-no">B46</td><td><a class="ref-name" href="algebra/B46RecurringDecimalToFraction.html">循環小數轉換分數</a></td><td class="ref-tag">把循環小數轉化為精確分數</td></tr>
+<tr><td class="ref-no">B47</td><td><a class="ref-name" href="algebra/B47ContinuedFraction.html">連續分式</a></td><td class="ref-tag">正數及無理數轉連續分式</td></tr>
+<tr><td class="ref-no">B48</td><td><a class="ref-name" href="algebra/B48ContinuedFractionSquareRoot.html">平方根連續分式</a></td><td class="ref-tag">(√x + y) ÷ z 無誤差及循環連續分式</td></tr>
+<tr><td class="ref-no">B49</td><td><a class="ref-name" href="algebra/B49FibonacciSequence.html">斐波那契數列</a></td><td class="ref-tag">比內公式求斐波那契第 n 項</td></tr>
+<tr><td class="ref-no">B50</td><td><a class="ref-name" href="algebra/B50LucasAndFibonacciSequences.html">盧卡斯數列及斐波那契數列</a></td><td class="ref-tag">同時求盧卡斯數及斐波那契數</td></tr>
+<tr><td class="ref-no">B51</td><td><a class="ref-name" href="algebra/B51SimplifyNestedRadical.html">巢狀平方根數化簡</a></td><td class="ref-tag">化簡 √(a ± b√c) 巢狀根式</td></tr>
+<tr><td class="ref-no">B52</td><td><a class="ref-name" href="algebra/B52SimplifyCubicPolynomial.html">三次多項式化簡</a></td><td class="ref-tag">修改函數式展開化簡三次多項式</td></tr>
+<tr><td class="ref-no">B53</td><td><a class="ref-name" href="algebra/B53QuarticPolynomialExpansion.html">四次多項式化簡</a></td><td class="ref-tag">展開 (x − a) 形式的四次多項式</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-C">
+<div class="cat-section-head"><h2>矩陣及向量</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">C1</td><td><a class="ref-name" href="matrices-vectors/C1Matrix3x3Determinant.html">三階矩陣行列式</a></td><td class="ref-tag">三階實數與複數行列式</td></tr>
+<tr><td class="ref-no">C2</td><td><a class="ref-name" href="matrices-vectors/C2Matrix4x4Determinant.html">四階矩陣行列式</a></td><td class="ref-tag">四階行列式及三元一次方程</td></tr>
+<tr><td class="ref-no">C3</td><td><a class="ref-name" href="matrices-vectors/C3Matrix5x5Determinant.html">五階矩陣行列式</a></td><td class="ref-tag">計算 5×5 行列式（整數／小數版）</td></tr>
+<tr><td class="ref-no">C4</td><td><a class="ref-name" href="matrices-vectors/C4Matrix2x2DetInverseAdjoint.html">二階矩陣行列式、逆及伴隨矩陣</a></td><td class="ref-tag">求 2×2 行列式、逆矩陣及伴隨矩陣</td></tr>
+<tr><td class="ref-no">C5</td><td><a class="ref-name" href="matrices-vectors/C5Matrix2x2CharPolyAndProduct.html">二階矩陣特徵多項式及乘法</a></td><td class="ref-tag">2×2 特徵多項式及乘 2×n 矩陣</td></tr>
+<tr><td class="ref-no">C6</td><td><a class="ref-name" href="matrices-vectors/C6Matrix2x2IntegerPowerIterative.html">二階矩陣整數冪（循環連乘版）</a></td><td class="ref-tag">2×2 矩陣正整數冪及逆矩陣</td></tr>
+<tr><td class="ref-no">C7</td><td><a class="ref-name" href="matrices-vectors/C7Matrix2x2IntegerPowerFast.html">二階矩陣整數冪（快速冪版）</a></td><td class="ref-tag">快速冪求 2×2 矩陣 m 次方</td></tr>
+<tr><td class="ref-no">C8</td><td><a class="ref-name" href="matrices-vectors/C8Matrix2x2RealPower.html">二階矩陣任意實數冪</a></td><td class="ref-tag">2×2 矩陣任意實數次冪</td></tr>
+<tr><td class="ref-no">C9</td><td><a class="ref-name" href="matrices-vectors/C9Matrix3x3AdjointFirst.html">三階伴隨矩陣及行列式（先示伴隨）</a></td><td class="ref-tag">先逐格顯示伴隨矩陣後示行列式</td></tr>
+<tr><td class="ref-no">C10</td><td><a class="ref-name" href="matrices-vectors/C10Matrix3x3DetFirstAdjoint.html">三階伴隨矩陣及行列式（先示行列式）</a></td><td class="ref-tag">先示行列式再逐格顯示伴隨矩陣</td></tr>
+<tr><td class="ref-no">C11</td><td><a class="ref-name" href="matrices-vectors/C11Matrix3x3DetInverseOrAdjoint.html">三階伴隨、逆矩陣及行列式（可選輸出）</a></td><td class="ref-tag">先示行列式再選逆或伴隨矩陣</td></tr>
+<tr><td class="ref-no">C12</td><td><a class="ref-name" href="matrices-vectors/C12Matrix3x3InverseAndDet.html">三階逆矩陣及行列式</a></td><td class="ref-tag">三階行列式及逆矩陣（分數／小數）</td></tr>
+<tr><td class="ref-no">C13</td><td><a class="ref-name" href="matrices-vectors/C13Matrix3x3InverseViaLinearSolver.html">聯立三元方程程式求伴隨及逆矩陣</a></td><td class="ref-tag">借聯立方程程式計 3×3 逆與伴隨</td></tr>
+<tr><td class="ref-no">C14</td><td><a class="ref-name" href="matrices-vectors/C14Matrix3x3Multiplication.html">三階矩陣乘法</a></td><td class="ref-tag">3×3 乘 3×n 矩陣（精簡／準確版）</td></tr>
+<tr><td class="ref-no">C15</td><td><a class="ref-name" href="matrices-vectors/C15Matrix4x4Multiplication.html">四階矩陣乘法</a></td><td class="ref-tag">4×4 乘 4×n 矩陣乘法</td></tr>
+<tr><td class="ref-no">C16</td><td><a class="ref-name" href="matrices-vectors/C16Matrix5x5Multiplication.html">五階矩陣乘法</a></td><td class="ref-tag">5×5 乘 5×n 矩陣乘法（n ≤ 12）</td></tr>
+<tr><td class="ref-no">C17</td><td><a class="ref-name" href="matrices-vectors/C17Matrix3x3ProductInverseDet.html">三階伴隨、逆矩陣、行列式及乘法</a></td><td class="ref-tag">一式兼算 3×3 乘法及逆矩陣</td></tr>
+<tr><td class="ref-no">C18</td><td><a class="ref-name" href="matrices-vectors/C18Matrix3x3InverseProductSystems.html">三階逆矩陣乘法、聯立方程及行列式</a></td><td class="ref-tag">3×3 行列式、聯立方程及逆乘積</td></tr>
+<tr><td class="ref-no">C19</td><td><a class="ref-name" href="matrices-vectors/C19Matrix3x3AllInOneOperations.html">三階矩陣乘法、逆乘、方程及行列式</a></td><td class="ref-tag">三階乘法、逆矩陣、伴隨及方程</td></tr>
+<tr><td class="ref-no">C20</td><td><a class="ref-name" href="matrices-vectors/C20Matrix2x2CharPolyEigenvalues.html">二階矩陣特徵多項式及特徵值</a></td><td class="ref-tag">二階特徵多項式及兩個特徵值</td></tr>
+<tr><td class="ref-no">C21</td><td><a class="ref-name" href="matrices-vectors/C21Matrix3x3CharPoly.html">三階矩陣特徵多項式</a></td><td class="ref-tag">三階矩陣特徵多項式係數</td></tr>
+<tr><td class="ref-no">C22</td><td><a class="ref-name" href="matrices-vectors/C22Matrix3x3CharPolyEigenvalues.html">三階矩陣特徵多項式及特徵值</a></td><td class="ref-tag">三階特徵多項式及三個特徵值</td></tr>
+<tr><td class="ref-no">C23</td><td><a class="ref-name" href="matrices-vectors/C23Matrix2x2LUDecomposition.html">二階矩陣 LU 分解</a></td><td class="ref-tag">二階矩陣 LU 三角分解</td></tr>
+<tr><td class="ref-no">C24</td><td><a class="ref-name" href="matrices-vectors/C24Matrix3x3LUDecomposition.html">三階矩陣 LU 分解</a></td><td class="ref-tag">三階矩陣 LU 三角分解</td></tr>
+<tr><td class="ref-no">C25</td><td><a class="ref-name" href="matrices-vectors/C25Matrix3x3IntegerPowerCMPLX.html">三階矩陣整數冪（正／零／負整數冪）</a></td><td class="ref-tag">計算 3×3 矩陣正、零及負整數冪</td></tr>
+<tr><td class="ref-no">C26</td><td><a class="ref-name" href="matrices-vectors/C26Matrix3x3PositivePowerREGLin.html">三階矩陣正整數冪（REG Lin 版）</a></td><td class="ref-tag">REG Lin 計 3×3 矩陣正整數次冪</td></tr>
+<tr><td class="ref-no">C27</td><td><a class="ref-name" href="matrices-vectors/C27Matrix4x4AdjointInverseDet.html">四階伴隨矩陣、逆矩陣及行列式</a></td><td class="ref-tag">REG Lin 求 4×4 行列式及伴隨</td></tr>
+<tr><td class="ref-no">C28</td><td><a class="ref-name" href="matrices-vectors/C28Matrix4x4Square.html">四階矩陣平方</a></td><td class="ref-tag">逐行輸入 4×4 矩陣求平方</td></tr>
+<tr><td class="ref-no">C29</td><td><a class="ref-name" href="matrices-vectors/C29Matrix5x5Square.html">五階矩陣平方</a></td><td class="ref-tag">計算 5×5 整數矩陣平方</td></tr>
+<tr><td class="ref-no">C30</td><td><a class="ref-name" href="matrices-vectors/C30MatrixNxNElementWiseProduct.html">N 階矩陣乘法（逐元計算）</a></td><td class="ref-tag">任意 N 階矩陣（n &lt; 10）逐元乘法</td></tr>
+<tr><td class="ref-no">C31</td><td><a class="ref-name" href="matrices-vectors/C31VectorProductMultiPurpose.html">向量積（多功能）</a></td><td class="ref-tag">向量積、三重積、行列式及聯立方程</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-D">
+<div class="cat-section-head"><h2>幾何</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">D1</td><td><a class="ref-name" href="geometry/D1TriangleArea.html">三角形面積</a></td><td class="ref-tag">兩邊夾角或三邊求三角形面積</td></tr>
+<tr><td class="ref-no">D2</td><td><a class="ref-name" href="geometry/D2CyclicQuadrilateralAreaHeron.html">圓內接四邊形面積（含希羅公式）</a></td><td class="ref-tag">四邊求圓內接四邊形或三角形面積</td></tr>
+<tr><td class="ref-no">D3</td><td><a class="ref-name" href="geometry/D3QuadrilateralArea4Sides2Angles.html">四邊形面積（四邊及兩對角）</a></td><td class="ref-tag">四邊及兩對角求任意四邊形面積</td></tr>
+<tr><td class="ref-no">D4</td><td><a class="ref-name" href="geometry/D4PolygonAreaSidesAngles.html">多邊形面積（邊及夾角）</a></td><td class="ref-tag">依序輸入邊長與內角求多邊形面積</td></tr>
+<tr><td class="ref-no">D5</td><td><a class="ref-name" href="geometry/D5SineAndCosineRules.html">正弦及餘弦定律（四類全解）</a></td><td class="ref-tag">正餘弦定律全解四類三角形</td></tr>
+<tr><td class="ref-no">D6</td><td><a class="ref-name" href="geometry/D6SineCosineLawsAndTriangleArea.html">正弦、餘弦定律及三角形面積（含兩解）</a></td><td class="ref-tag">四種條件解三角形、兩解及面積</td></tr>
+<tr><td class="ref-no">D7</td><td><a class="ref-name" href="geometry/D7CosineLaw.html">餘弦定律</a></td><td class="ref-tag">兩邊夾角求邊或三邊求角</td></tr>
+<tr><td class="ref-no">D8</td><td><a class="ref-name" href="geometry/D8CosineRuleAndAreaSingleTarget.html">餘弦定律及三角形面積（求單角／邊）</a></td><td class="ref-tag">餘弦定律求第三邊或對角及面積</td></tr>
+<tr><td class="ref-no">D9</td><td><a class="ref-name" href="geometry/D9CosineLawAndAreaFullSolve.html">餘弦定律及三角形面積（全解三角）</a></td><td class="ref-tag">餘弦定律全解三邊三角及面積</td></tr>
+<tr><td class="ref-no">D10</td><td><a class="ref-name" href="geometry/D10SineRuleOppositeTarget.html">正弦定律（求對邊或對角）</a></td><td class="ref-tag">正弦定律求對應邊或角（含兩解）</td></tr>
+<tr><td class="ref-no">D11</td><td><a class="ref-name" href="geometry/D11SineRuleFullSolve.html">正弦定律（全解邊角及兩解）</a></td><td class="ref-tag">正弦定律全解其餘角邊及第二解</td></tr>
+<tr><td class="ref-no">D12</td><td><a class="ref-name" href="geometry/D12SineRuleAndTriangleArea.html">正弦定律及三角形面積</a></td><td class="ref-tag">正弦定律解三角形及面積（含兩解）</td></tr>
+<tr><td class="ref-no">D13</td><td><a class="ref-name" href="geometry/D13SolveTriangle6SlotInput.html">解三角形（三邊對角補齊版）</a></td><td class="ref-tag">依三邊對角補齊未知邊角及面積</td></tr>
+<tr><td class="ref-no">D14</td><td><a class="ref-name" href="geometry/D14SolveTriangleCyclicOrder.html">解三角形（環繞次序版）</a></td><td class="ref-tag">按順／逆時針邊角次序解三角形</td></tr>
+<tr><td class="ref-no">D15</td><td><a class="ref-name" href="geometry/D15SolveTriangleFastSignedRule.html">解三角形（指定正負次序高效版）</a></td><td class="ref-tag">指定邊角正負規則高效解三角形</td></tr>
+<tr><td class="ref-no">D16</td><td><a class="ref-name" href="geometry/D16TrueAndCompassBearings.html">真方位角與羅盤方位角轉換</a></td><td class="ref-tag">真方位角與羅盤方位角互轉</td></tr>
+<tr><td class="ref-no">D17</td><td><a class="ref-name" href="geometry/D17SectorCalculation.html">扇形計算</a></td><td class="ref-tag">知扇形任意兩量求其餘兩量</td></tr>
+<tr><td class="ref-no">D18</td><td><a class="ref-name" href="geometry/D18PythagorasTheoremAndAngles.html">畢氏定律及角度計算</a></td><td class="ref-tag">直角三角形兩邊求第三邊及兩角</td></tr>
+<tr><td class="ref-no">D19</td><td><a class="ref-name" href="geometry/D19SphereCalculation.html">球體計算</a></td><td class="ref-tag">已知一項求球體半徑面積體積</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-E">
+<div class="cat-section-head"><h2>坐標幾何</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">E1</td><td><a class="ref-name" href="coordinate-geometry/E1TriangleAreaThreePoints.html">三點求三角形面積</a></td><td class="ref-tag">三頂點坐標求三角形面積</td></tr>
+<tr><td class="ref-no">E2</td><td><a class="ref-name" href="coordinate-geometry/E2PolygonAreaAutoClose.html">多點求多邊形面積（自動閉合版）</a></td><td class="ref-tag">多點依序求多邊形面積</td></tr>
+<tr><td class="ref-no">E3</td><td><a class="ref-name" href="coordinate-geometry/E3PolygonAreaCompact.html">多點求多邊形面積（首尾重疊短碼版）</a></td><td class="ref-tag">34 bytes 首尾重疊求多邊形面積</td></tr>
+<tr><td class="ref-no">E4</td><td><a class="ref-name" href="coordinate-geometry/E4DistanceSlopeAndYIntercept.html">兩點距離、斜率及 y 截距</a></td><td class="ref-tag">輸入兩點求距離、斜率與截距</td></tr>
+<tr><td class="ref-no">E5</td><td><a class="ref-name" href="coordinate-geometry/E5DivisionPointDistanceSlopeIntercept.html">分界點、距離、斜率及 y 截距</a></td><td class="ref-tag">分點坐標、距離、斜率及截距</td></tr>
+<tr><td class="ref-no">E6</td><td><a class="ref-name" href="coordinate-geometry/E6EquationOfStraightLine.html">直線方程</a></td><td class="ref-tag">直線方程、中點及垂直平分線</td></tr>
+<tr><td class="ref-no">E7</td><td><a class="ref-name" href="coordinate-geometry/E7LineGeneralToNormalForm.html">直線一般式轉法線式</a></td><td class="ref-tag">直線一般式轉法線式參數</td></tr>
+<tr><td class="ref-no">E8</td><td><a class="ref-name" href="coordinate-geometry/E8CircleCentreAndRadius.html">圓形的圓心及半徑</a></td><td class="ref-tag">圓一般式求圓心坐標及半徑</td></tr>
+<tr><td class="ref-no">E9</td><td><a class="ref-name" href="coordinate-geometry/E9CircleLineIntersection.html">圓形與直線的交點（一般／斜截式）</a></td><td class="ref-tag">直線一般式或斜截式求圓交點</td></tr>
+<tr><td class="ref-no">E10</td><td><a class="ref-name" href="coordinate-geometry/E10CircleLineIntersectionCentreRadius.html">圓形與直線的交點（含圓心及半徑）</a></td><td class="ref-tag">求圓與直線交點並存圓心半徑</td></tr>
+<tr><td class="ref-no">E11</td><td><a class="ref-name" href="coordinate-geometry/E11CircleFrom3PointsReal.html">三點求圓（實數坐標版）</a></td><td class="ref-tag">實數三點求圓心、半徑及方程</td></tr>
+<tr><td class="ref-no">E12</td><td><a class="ref-name" href="coordinate-geometry/E12CircleFrom3PointsCMPLX.html">三點求圓（CMPLX 複數版）</a></td><td class="ref-tag">複數三點求圓心、半徑及方程</td></tr>
+<tr><td class="ref-no">E13</td><td><a class="ref-name" href="coordinate-geometry/E13CircleTangentsBySlope.html">已知斜率求圓的切線</a></td><td class="ref-tag">已知斜率求圓兩切線 y 截距</td></tr>
+<tr><td class="ref-no">E14</td><td><a class="ref-name" href="coordinate-geometry/E14CircleTangentsAnd3PointCircle.html">已知斜率求圓切線及三點求圓</a></td><td class="ref-tag">斜率切線及三點求圓二合一</td></tr>
+<tr><td class="ref-no">E15</td><td><a class="ref-name" href="coordinate-geometry/E15CircleTangentsFromExternalPoint.html">外點至圓的切線</a></td><td class="ref-tag">外點至圓切線斜率及 y 截距</td></tr>
+<tr><td class="ref-no">E16</td><td><a class="ref-name" href="coordinate-geometry/E16FamilyOfCircles.html">圓族</a></td><td class="ref-tag">過兩圓交點的圓方程</td></tr>
+<tr><td class="ref-no">E17</td><td><a class="ref-name" href="coordinate-geometry/E17QuadraticCurveTangentsByGradient.html">已知斜率求二次曲線的切線</a></td><td class="ref-tag">已知斜率求二次曲線切線截距</td></tr>
+<tr><td class="ref-no">E18</td><td><a class="ref-name" href="coordinate-geometry/E18QuadraticCurveTangentsFromPoint.html">外點至二次曲線的切線</a></td><td class="ref-tag">外點引至二次曲線的切線</td></tr>
+<tr><td class="ref-no">E19</td><td><a class="ref-name" href="coordinate-geometry/E19CoordinateRotation.html">坐標變換：旋轉</a></td><td class="ref-tag">繞原點旋轉後的新坐標</td></tr>
+<tr><td class="ref-no">E20</td><td><a class="ref-name" href="coordinate-geometry/E20PointToLineDistanceAndReflection.html">點與直線的距離及反射</a></td><td class="ref-tag">點線距離及反射點坐標</td></tr>
+<tr><td class="ref-no">E21</td><td><a class="ref-name" href="coordinate-geometry/E21LocusByDistanceRatio.html">兩定點距離比軌跡方程</a></td><td class="ref-tag">兩定點距離比圓／線軌跡方程</td></tr>
+<tr><td class="ref-no">E22</td><td><a class="ref-name" href="coordinate-geometry/E22TriangleOrthocentre.html">三角形垂心</a></td><td class="ref-tag">求三角形垂心坐標（分數／複數）</td></tr>
+<tr><td class="ref-no">E23</td><td><a class="ref-name" href="coordinate-geometry/E23TriangleIncentre.html">三角形內心</a></td><td class="ref-tag">求三角形內心坐標（統計／複數）</td></tr>
+<tr><td class="ref-no">E24</td><td><a class="ref-name" href="coordinate-geometry/E24TriangleFourCentresREGLin.html">三角形重心、垂心、外心及內心（REG Lin 版）</a></td><td class="ref-tag">REG Lin 求三角形四心坐標</td></tr>
+<tr><td class="ref-no">E25</td><td><a class="ref-name" href="coordinate-geometry/E25TriangleFourCentresCMPLX.html">三角形重心、垂心、外心及內心（CMPLX 版）</a></td><td class="ref-tag">CMPLX 複數求三角形四心坐標</td></tr>
+<tr><td class="ref-no">E26</td><td><a class="ref-name" href="coordinate-geometry/E26TriangleFiveCentres.html">三角形重心、垂心、外心、九點心及內心</a></td><td class="ref-tag">求三角形五心坐標</td></tr>
+<tr><td class="ref-no">E27</td><td><a class="ref-name" href="coordinate-geometry/E27TriangleFourCentresCircumcircle.html">三角形四心、外心圓半徑及圓方程</a></td><td class="ref-tag">三角形四心及外心圓方程</td></tr>
+<tr><td class="ref-no">E28</td><td><a class="ref-name" href="coordinate-geometry/E28NinePointCircle.html">九點圓</a></td><td class="ref-tag">三角形九點圓的九個關鍵點</td></tr>
+<tr><td class="ref-no">E29</td><td><a class="ref-name" href="coordinate-geometry/E29AsymptotesVerticalAndOblique.html">漸近線（驗垂直及求斜漸近線）</a></td><td class="ref-tag">驗垂直漸近線及求斜漸近線</td></tr>
+<tr><td class="ref-no">E30</td><td><a class="ref-name" href="coordinate-geometry/E30AsymptotesDirectionalOblique.html">漸近線（選方向斜／水平漸近線）</a></td><td class="ref-tag">選方向求斜及水平漸近線</td></tr>
+<tr><td class="ref-no">E31</td><td><a class="ref-name" href="coordinate-geometry/E31FunctionTangentAndNormal.html">函數的切線及法線方程</a></td><td class="ref-tag">函數切線與法線斜率及 y 截距</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-F">
+<div class="cat-section-head"><h2>數值方法</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">F1</td><td><a class="ref-name" href="numerical-methods/F1NumericalDifferentiation1stAnd2nd.html">數值微分（一及二階導數）</a></td><td class="ref-tag">求函數值及一、二階導數</td></tr>
+<tr><td class="ref-no">F2</td><td><a class="ref-name" href="numerical-methods/F2NumericalDifferentiation1stTo4th.html">數值微分（一至四階導數）</a></td><td class="ref-tag">求函數值及一至四階導數</td></tr>
+<tr><td class="ref-no">F3</td><td><a class="ref-name" href="numerical-methods/F3DefiniteIntegralMidPointRule.html">中點法則定積分</a></td><td class="ref-tag">中點法則求數值定積分</td></tr>
+<tr><td class="ref-no">F4</td><td><a class="ref-name" href="numerical-methods/F4DefiniteIntegralTrapezoidalRule.html">梯形法則定積分</a></td><td class="ref-tag">梯形法則求數值定積分</td></tr>
+<tr><td class="ref-no">F5</td><td><a class="ref-name" href="numerical-methods/F5DefiniteIntegralSimpsonRule.html">辛卜生（森遜）法則定積分</a></td><td class="ref-tag">辛卜生法則求數值定積分</td></tr>
+<tr><td class="ref-no">F6</td><td><a class="ref-name" href="numerical-methods/F6TrapezoidalAndSimpsonIntegration.html">梯形及辛卜生法則定積分</a></td><td class="ref-tag">二合一：梯形與辛卜生定積分</td></tr>
+<tr><td class="ref-no">F7</td><td><a class="ref-name" href="numerical-methods/F7DiffAndSimpsonIntegrationStandard.html">數值微分及辛卜生定積分（標準版）</a></td><td class="ref-tag">微分及辛卜生積分（標準位置）</td></tr>
+<tr><td class="ref-no">F8</td><td><a class="ref-name" href="numerical-methods/F8DiffAndSimpsonIntegrationEndFx.html">數值微分及辛卜生定積分（底部改函數版）</a></td><td class="ref-tag">微分及辛卜生積分（函數在底部）</td></tr>
+<tr><td class="ref-no">F9</td><td><a class="ref-name" href="numerical-methods/F9DiffAndTrapezoidalStandard.html">數值微分及梯形定積分（標準版）</a></td><td class="ref-tag">微分及梯形積分（標準位置）</td></tr>
+<tr><td class="ref-no">F10</td><td><a class="ref-name" href="numerical-methods/F10DiffAndTrapezoidalEndFx.html">數值微分及梯形定積分（底部改函數版）</a></td><td class="ref-tag">微分及梯形積分（函數在底部）</td></tr>
+<tr><td class="ref-no">F11</td><td><a class="ref-name" href="numerical-methods/F11DefiniteIntegralSimpson38Rule.html">辛卜生第二法則（3/8）定積分</a></td><td class="ref-tag">辛卜生 3/8 法則計算定積分</td></tr>
+<tr><td class="ref-no">F12</td><td><a class="ref-name" href="numerical-methods/F12DefiniteIntegralBooleRule.html">保爾法則定積分</a></td><td class="ref-tag">保爾法則求定積分近似值</td></tr>
+<tr><td class="ref-no">F13</td><td><a class="ref-name" href="numerical-methods/F13DefiniteIntegralWeddleRule.html">Weddle's rule 定積分</a></td><td class="ref-tag">Weddle 法則求數值定積分</td></tr>
+<tr><td class="ref-no">F14</td><td><a class="ref-name" href="numerical-methods/F14DefiniteIntegralHardyRule.html">Hardy's rule 定積分</a></td><td class="ref-tag">Hardy 法則求數值定積分</td></tr>
+<tr><td class="ref-no">F15</td><td><a class="ref-name" href="numerical-methods/F15GaussLegendreIndex.html">高斯－勒讓德定積分（總覽）</a></td><td class="ref-tag">2 至 21 點高斯－勒讓德程式集</td></tr>
+<tr><td class="ref-no">F16</td><td><a class="ref-name" href="numerical-methods/F16GaussLegendre2PointSubdivided.html">高斯－勒讓德 2 點定積分（分區版）</a></td><td class="ref-tag">2 點高斯－勒讓德分區積分</td></tr>
+<tr><td class="ref-no">F17</td><td><a class="ref-name" href="numerical-methods/F17GaussLegendre3PointSubdivided.html">高斯－勒讓德 3 點定積分（分區版）</a></td><td class="ref-tag">3 點高斯－勒讓德分區積分</td></tr>
+<tr><td class="ref-no">F18</td><td><a class="ref-name" href="numerical-methods/F18GaussLegendre7PointSingle.html">高斯－勒讓德 7 點定積分（單區間）</a></td><td class="ref-tag">7 點高斯－勒讓德單區間積分</td></tr>
+<tr><td class="ref-no">F19</td><td><a class="ref-name" href="numerical-methods/F19GaussLegendre7PointSubdivided.html">高斯－勒讓德 7 點定積分（分區版）</a></td><td class="ref-tag">7 點高斯－勒讓德分區積分</td></tr>
+<tr><td class="ref-no">F20</td><td><a class="ref-name" href="numerical-methods/F20GaussLegendre14PointSingle.html">高斯－勒讓德 14 點定積分（單區間）</a></td><td class="ref-tag">14 點高斯－勒讓德單區間積分</td></tr>
+<tr><td class="ref-no">F21</td><td><a class="ref-name" href="numerical-methods/F21GaussLegendre14PointSubdivided.html">高斯－勒讓德 14 點定積分（分區版）</a></td><td class="ref-tag">14 點高斯－勒讓德分區積分</td></tr>
+<tr><td class="ref-no">F22</td><td><a class="ref-name" href="numerical-methods/F22GaussLegendre21PointSingle.html">高斯－勒讓德 21 點定積分（單區間）</a></td><td class="ref-tag">21 點高斯－勒讓德單區間積分</td></tr>
+<tr><td class="ref-no">F23</td><td><a class="ref-name" href="numerical-methods/F23GaussLegendre21PointSubdivided.html">高斯－勒讓德 21 點定積分（分區版）</a></td><td class="ref-tag">21 點高斯－勒讓德分區積分</td></tr>
+<tr><td class="ref-no">F24</td><td><a class="ref-name" href="numerical-methods/F24GaussKronrodIndex.html">高斯－克朗羅德定積分（總覽）</a></td><td class="ref-tag">11／15 點與誤差估算程式集</td></tr>
+<tr><td class="ref-no">F25</td><td><a class="ref-name" href="numerical-methods/F25GaussKronrod11PointSingle.html">高斯－克朗羅德 11 點定積分（單區間）</a></td><td class="ref-tag">11 點高斯－克朗羅德單區間積分</td></tr>
+<tr><td class="ref-no">F26</td><td><a class="ref-name" href="numerical-methods/F26GaussKronrod11PointSubdivided.html">高斯－克朗羅德 11 點定積分（分區版）</a></td><td class="ref-tag">11 點高斯－克朗羅德分區積分</td></tr>
+<tr><td class="ref-no">F27</td><td><a class="ref-name" href="numerical-methods/F27GaussKronrod11PointWithError.html">高斯－克朗羅德 11 點定積分（含誤差估算）</a></td><td class="ref-tag">11 點積分與最大誤差估算</td></tr>
+<tr><td class="ref-no">F28</td><td><a class="ref-name" href="numerical-methods/F28GaussKronrod15PointSingle.html">高斯－克朗羅德 15 點定積分（單區間）</a></td><td class="ref-tag">15 點高斯－克朗羅德單區間積分</td></tr>
+<tr><td class="ref-no">F29</td><td><a class="ref-name" href="numerical-methods/F29GaussKronrod15PointSubdivided.html">高斯－克朗羅德 15 點定積分（分區版）</a></td><td class="ref-tag">15 點高斯－克朗羅德分區積分</td></tr>
+<tr><td class="ref-no">F30</td><td><a class="ref-name" href="numerical-methods/F30ODESolverEulerMethod.html">歐拉法解微分方程</a></td><td class="ref-tag">歐拉法解一階常微分方程</td></tr>
+<tr><td class="ref-no">F31</td><td><a class="ref-name" href="numerical-methods/F31ODESolverImprovedEuler.html">改良歐拉法解微分方程</a></td><td class="ref-tag">改良歐拉法解一階常微分方程</td></tr>
+<tr><td class="ref-no">F32</td><td><a class="ref-name" href="numerical-methods/F32ODESolverRungeKutta2.html">二階阮奇庫塔法解微分方程</a></td><td class="ref-tag">二階阮奇庫塔法（RK2）解 ODE</td></tr>
+<tr><td class="ref-no">F33</td><td><a class="ref-name" href="numerical-methods/F33ODESolverRungeKutta4.html">四階阮奇庫塔法解微分方程</a></td><td class="ref-tag">四階阮奇庫塔法（RK4）解 ODE</td></tr>
+<tr><td class="ref-no">F34</td><td><a class="ref-name" href="numerical-methods/F34BisectionMethodStandard.html">半分法求根（標準版）</a></td><td class="ref-tag">半分法求近似根及收窄區間</td></tr>
+<tr><td class="ref-no">F35</td><td><a class="ref-name" href="numerical-methods/F35BisectionMethodCompact.html">半分法求根（精簡版）</a></td><td class="ref-tag">30–34 bytes 精簡半分法求根</td></tr>
+<tr><td class="ref-no">F36</td><td><a class="ref-name" href="numerical-methods/F36SecantMethodStandard.html">正割法求根（標準版）</a></td><td class="ref-tag">正割法逐步求方程近似根</td></tr>
+<tr><td class="ref-no">F37</td><td><a class="ref-name" href="numerical-methods/F37SecantMethodCompact.html">正割法求根（精簡版）</a></td><td class="ref-tag">33 bytes 精簡正割法（含函數值）</td></tr>
+<tr><td class="ref-no">F38</td><td><a class="ref-name" href="numerical-methods/F38FalsePositionStandard.html">試位法求根（標準版）</a></td><td class="ref-tag">試位法逐次求近似根及函數值</td></tr>
+<tr><td class="ref-no">F39</td><td><a class="ref-name" href="numerical-methods/F39FalsePositionCompact.html">試位法求根（精簡版）</a></td><td class="ref-tag">精簡版試位法求近似根</td></tr>
+<tr><td class="ref-no">F40</td><td><a class="ref-name" href="numerical-methods/F40SecantAndFalsePosition.html">正割法及試位法求根</a></td><td class="ref-tag">二合一：正割法與試位法求根</td></tr>
+<tr><td class="ref-no">F41</td><td><a class="ref-name" href="numerical-methods/F41NewtonMethodIterative.html">牛頓法求根（逐次顯示版）</a></td><td class="ref-tag">牛頓法配合數值微分逐次逼近</td></tr>
+<tr><td class="ref-no">F42</td><td><a class="ref-name" href="numerical-methods/F42NewtonMethodAutoStep.html">牛頓法求根（自動步長與收斂版）</a></td><td class="ref-tag">自動選步長與精度直接求根</td></tr>
+<tr><td class="ref-no">F43</td><td><a class="ref-name" href="numerical-methods/F43SecantFalsePositionBisection.html">正割法、試位法及半分法求根</a></td><td class="ref-tag">三合一數值求根（正割／試位／半分）</td></tr>
+<tr><td class="ref-no">F44</td><td><a class="ref-name" href="numerical-methods/F44SecantFalseBisectionNewton.html">正割、試位、半分及牛頓法求根</a></td><td class="ref-tag">四合一數值求根（含牛頓法）</td></tr>
+<tr><td class="ref-no">F45</td><td><a class="ref-name" href="numerical-methods/F45SecantFalseAndIntegration.html">正割、試位法與梯形及辛卜生積分</a></td><td class="ref-tag">四合一：兩種求根及兩種定積分</td></tr>
+<tr><td class="ref-no">F46</td><td><a class="ref-name" href="numerical-methods/F46FiveInOneRootAndIntegration.html">正割、試位、半分法與梯形及辛卜生積分</a></td><td class="ref-tag">五合一：三種求根及兩種定積分</td></tr>
+<tr><td class="ref-no">F47</td><td><a class="ref-name" href="numerical-methods/F47Lagrange3PointsREGQuad.html">3 點拉格朗日插值多項式（REG Quad）</a></td><td class="ref-tag">三點二次插值多項式係數</td></tr>
+<tr><td class="ref-no">F48</td><td><a class="ref-name" href="numerical-methods/F48Lagrange4PointsREGLin.html">四點拉格朗日插值多項式（REG Lin 版）</a></td><td class="ref-tag">REG Lin 求三／四點插值多項式</td></tr>
+<tr><td class="ref-no">F49</td><td><a class="ref-name" href="numerical-methods/F49Lagrange4PointsREGQuad.html">四點拉格朗日插值多項式（REG Quad 版）</a></td><td class="ref-tag">二次回歸精簡求四點插值多項式</td></tr>
+<tr><td class="ref-no">F50</td><td><a class="ref-name" href="numerical-methods/F50LocalMaximaAndMinima.html">相對極值</a></td><td class="ref-tag">牛頓法求相對極大與極小值點</td></tr>
+<tr><td class="ref-no">F51</td><td><a class="ref-name" href="numerical-methods/F51LeftAndRightHandLimits.html">左右極限</a></td><td class="ref-tag">微小步距逼近函數左、右極限</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-G">
+<div class="cat-section-head"><h2>統計</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">G1</td><td><a class="ref-name" href="statistics/G1PoissonDistributionSingleRange.html">泊松分佈（單項及區間總和）</a></td><td class="ref-tag">泊松分佈單項及區間概率</td></tr>
+<tr><td class="ref-no">G2</td><td><a class="ref-name" href="statistics/G2PoissonDistributionStepByStep.html">泊松分佈（逐項顯示及總和）</a></td><td class="ref-tag">泊松逐項顯示與區間總和</td></tr>
+<tr><td class="ref-no">G3</td><td><a class="ref-name" href="statistics/G3BinomialDistributionSingleRange.html">二項分佈（單項及區間總和）</a></td><td class="ref-tag">二項分佈單項與區間概率</td></tr>
+<tr><td class="ref-no">G4</td><td><a class="ref-name" href="statistics/G4BinomialDistributionStepByStep.html">二項分佈（逐項顯示及總和）</a></td><td class="ref-tag">逐項顯示二項分佈概率及總和</td></tr>
+<tr><td class="ref-no">G5</td><td><a class="ref-name" href="statistics/G5BinomialAndPoissonSingleRange.html">二項及泊松分佈（單項及區間總和）</a></td><td class="ref-tag">二項與泊松單項及區間概率</td></tr>
+<tr><td class="ref-no">G6</td><td><a class="ref-name" href="statistics/G6BinomialAndPoissonStepByStep.html">二項及泊松分佈（逐項顯示及總和）</a></td><td class="ref-tag">逐項顯示二項與泊松概率及總和</td></tr>
+<tr><td class="ref-no">G7</td><td><a class="ref-name" href="statistics/G7BinomialPoissonAndExpansion.html">二項、泊松分佈及二項式定理</a></td><td class="ref-tag">泊松、二項概率及二項式係數</td></tr>
+<tr><td class="ref-no">G8</td><td><a class="ref-name" href="statistics/G8StandardNormalSeries.html">標準常態分佈概率（高斯級數版）</a></td><td class="ref-tag">標準常態概率 P(0 ≤ Z ≤ x)</td></tr>
+<tr><td class="ref-no">G9</td><td><a class="ref-name" href="statistics/G9StandardNormalFx3650PIIIntegral.html">標準常態分佈概率（fx-3650P II 積分版）</a></td><td class="ref-tag">內置積分計標準常態（fx-3650P II）</td></tr>
+<tr><td class="ref-no">G10</td><td><a class="ref-name" href="statistics/G10InverseStandardNormal.html">反查標準常態分佈概率</a></td><td class="ref-tag">由概率 P 反查標準常態 Z 值</td></tr>
+<tr><td class="ref-no">G11</td><td><a class="ref-name" href="statistics/G11StandardNormalDSETable.html">標準常態分佈概率（DSE 查表版）</a></td><td class="ref-tag">DSE 查表標準常態概率（50FH）</td></tr>
+<tr><td class="ref-no">G12</td><td><a class="ref-name" href="statistics/G12StandardNormalDSETableFx3650PII.html">標準常態分佈概率（DSE 查表・fx-3650P II 版）</a></td><td class="ref-tag">DSE 查表常態概率（fx-3650P II）</td></tr>
+<tr><td class="ref-no">G13</td><td><a class="ref-name" href="statistics/G13InverseStandardNormalDSETable.html">反查標準常態分佈概率（DSE 查表版）</a></td><td class="ref-tag">DSE 查表反求 Z 值（50FH）</td></tr>
+<tr><td class="ref-no">G14</td><td><a class="ref-name" href="statistics/G14InverseStandardNormalDSEFx3650PII.html">反查標準常態分佈概率（DSE 查表・fx-3650P II 版）</a></td><td class="ref-tag">DSE 查表反求 Z 值（fx-3650P II）</td></tr>
+<tr><td class="ref-no">G15</td><td><a class="ref-name" href="statistics/G15StandardAndInverseNormalDSE.html">標準常態與反標準常態（DSE 查表二合一）</a></td><td class="ref-tag">DSE 順反查常態概率（50FH）</td></tr>
+<tr><td class="ref-no">G16</td><td><a class="ref-name" href="statistics/G16StandardAndInverseNormalREGLin.html">標準常態與反標準常態（DSE 查表・REG Lin 版）</a></td><td class="ref-tag">REG Lin 順反查 DSE 常態概率</td></tr>
+<tr><td class="ref-no">G17</td><td><a class="ref-name" href="statistics/G17StandardAndInverseNormalFx3650PII.html">標準常態與反標準常態（DSE 查表・fx-3650P II 版）</a></td><td class="ref-tag">DSE 順反查常態概率（fx-3650P II）</td></tr>
+<tr><td class="ref-no">G18</td><td><a class="ref-name" href="statistics/G18GeometricDistribution.html">幾何分佈</a></td><td class="ref-tag">幾何分佈單項及區間概率</td></tr>
+<tr><td class="ref-no">G19</td><td><a class="ref-name" href="statistics/G19BinomialPoissonGeometric.html">二項、泊松及幾何分佈</a></td><td class="ref-tag">三合一離散分佈單項或區間概率</td></tr>
+<tr><td class="ref-no">G20</td><td><a class="ref-name" href="statistics/G20TDistributionProbability.html">t 分佈概率</a></td><td class="ref-tag">學生 t 分佈累積概率</td></tr>
+<tr><td class="ref-no">G21</td><td><a class="ref-name" href="statistics/G21InverseTDistribution.html">反查 t 分佈</a></td><td class="ref-tag">反查學生 t 分佈臨界值</td></tr>
+<tr><td class="ref-no">G22</td><td><a class="ref-name" href="statistics/G22ChiSquareProbability.html">卡方分佈概率</a></td><td class="ref-tag">卡方分佈累積概率 P(0 ≤ χ ≤ x)</td></tr>
+<tr><td class="ref-no">G23</td><td><a class="ref-name" href="statistics/G23InverseChiSquare.html">反查卡方分佈</a></td><td class="ref-tag">由自由度與概率反求卡方 x 值</td></tr>
+<tr><td class="ref-no">G24</td><td><a class="ref-name" href="statistics/G24FDistributionProbability.html">F 分佈概率</a></td><td class="ref-tag">F 分佈累積概率 P(0 ≤ F ≤ x)</td></tr>
+<tr><td class="ref-no">G25</td><td><a class="ref-name" href="statistics/G25CombinedMeanAndSD.html">整合平均值及標準差</a></td><td class="ref-tag">多組數據整合均值與標準差</td></tr>
+<tr><td class="ref-no">G26</td><td><a class="ref-name" href="statistics/G26NormalDistributionGeneral.html">常態分佈概率（一般均值與標準差）</a></td><td class="ref-tag">一般常態分佈單邊及區間概率</td></tr>
+<tr><td class="ref-no">G27</td><td><a class="ref-name" href="statistics/G27ErrorFunction.html">誤差函數 erf(x)</a></td><td class="ref-tag">計算誤差函數 erf(x)</td></tr>
+<tr><td class="ref-no">G28</td><td><a class="ref-name" href="statistics/G28InverseErrorFunction.html">逆誤差函數 erf⁻¹(x)</a></td><td class="ref-tag">計算逆誤差函數 erf⁻¹(x)</td></tr>
+<tr><td class="ref-no">G29</td><td><a class="ref-name" href="statistics/G29MeanDeviation.html">平均偏差</a></td><td class="ref-tag">輸入數據與頻數求平均偏差</td></tr>
+<tr><td class="ref-no">G30</td><td><a class="ref-name" href="statistics/G30ProcessCapabilityIndices.html">製程能力指數</a></td><td class="ref-tag">配合 SD 求 Ca、Cp 與 Cpk</td></tr>
+<tr><td class="ref-no">G31</td><td><a class="ref-name" href="statistics/G31RandomIntegersCustomRange.html">自訂範圍隨機整數</a></td><td class="ref-tag">自訂上下限產生隨機整數</td></tr>
+<tr><td class="ref-no">G32</td><td><a class="ref-name" href="statistics/G32ReorganiseStatsSD.html">重組統計數據（SD 模式）</a></td><td class="ref-tag">SD 模式 Data Full 後重組數據</td></tr>
+<tr><td class="ref-no">G33</td><td><a class="ref-name" href="statistics/G33ReorganiseStatsREGLin.html">重組統計數據（REG Lin 線性回歸）</a></td><td class="ref-tag">REG Lin 出現 Data Full 後重組</td></tr>
+<tr><td class="ref-no">G34</td><td><a class="ref-name" href="statistics/G34OneWayANOVA.html">單因子變異分析（One-way ANOVA）</a></td><td class="ref-tag">多組數據變異數、均方及 F 值</td></tr>
+<tr><td class="ref-no">G35</td><td><a class="ref-name" href="statistics/G35TwoWayANOVA.html">雙因子變異分析（Two-way ANOVA）</a></td><td class="ref-tag">雙因子平方和、均方及 F 值</td></tr>
+<tr><td class="ref-no">G36</td><td><a class="ref-name" href="statistics/G36LinearRegressionFromSummary.html">由統計變數計算線性回歸</a></td><td class="ref-tag">輸入 Σ 變數累加求線性回歸</td></tr>
+<tr><td class="ref-no">G37</td><td><a class="ref-name" href="statistics/G37CoefficientOfDeterminationR2.html">決定係數（R²）</a></td><td class="ref-tag">回歸、殘差平方和及 R²</td></tr>
+<tr><td class="ref-no">G38</td><td><a class="ref-name" href="statistics/G38EmpiricalBayesBuhlmannStraub.html">經驗貝氏信度模型</a></td><td class="ref-tag">Bühlmann–Straub 信度因子與估計</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-H">
+<div class="cat-section-head"><h2>財務</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">H1</td><td><a class="ref-name" href="finance/H1CompoundInterestLumpSum.html">複利率計算（單筆本利互求）</a></td><td class="ref-tag">本利和、本金、利率、存款期互求</td></tr>
+<tr><td class="ref-no">H2</td><td><a class="ref-name" href="finance/H2CompoundInterestSavingsMortgage.html">複利率計算（含零存整付及按揭）</a></td><td class="ref-tag">含零存整付及按揭五項互求</td></tr>
+<tr><td class="ref-no">H3</td><td><a class="ref-name" href="finance/H3TargetSavingsCalculations.html">零存整付計算</a></td><td class="ref-tag">零存整付本利和、月存與期數</td></tr>
+<tr><td class="ref-no">H4</td><td><a class="ref-name" href="finance/H4MortgagePaymentLoanTerm.html">按揭計算（供款、貸款及期數）</a></td><td class="ref-tag">按揭供款、貸款額及期數互算</td></tr>
+<tr><td class="ref-no">H5</td><td><a class="ref-name" href="finance/H5MortgageWithBalance.html">按揭計算（含尚欠貸款餘額）</a></td><td class="ref-tag">尚欠貸款、按揭供款及利率互算</td></tr>
+<tr><td class="ref-no">H6</td><td><a class="ref-name" href="finance/H6EffectiveNominalRateConversion.html">實際年利率及年利率轉換</a></td><td class="ref-tag">實際年利率與名義年利率互轉</td></tr>
+<tr><td class="ref-no">H7</td><td><a class="ref-name" href="finance/H7AmortizationSchedule.html">攤銷進度表</a></td><td class="ref-tag">逐期計算利息、還本及尚欠餘額</td></tr>
+<tr><td class="ref-no">H8</td><td><a class="ref-name" href="finance/H8CreditCardMinimumPayment.html">信用卡最低還款</a></td><td class="ref-tag">計算最低還款期數及總利息</td></tr>
+<tr><td class="ref-no">H9</td><td><a class="ref-name" href="finance/H9HongKongStockTradeCharges.html">香港股票買賣手續費</a></td><td class="ref-tag">港股買賣手續費及淨額計算</td></tr>
+<tr><td class="ref-no">H10</td><td><a class="ref-name" href="finance/H10SalariesTaxProgressive.html">薪俸稅（累進稅率）</a></td><td class="ref-tag">逐級累進稅率計算薪俸稅</td></tr>
+<tr><td class="ref-no">H11</td><td><a class="ref-name" href="finance/H11BlackScholesByDates.html">柏力克－舒爾斯期權定價（日期版）</a></td><td class="ref-tag">輸入日期算歐式認購認沽期權</td></tr>
+<tr><td class="ref-no">H12</td><td><a class="ref-name" href="finance/H12BlackScholesDividendAndDelta.html">柏力克－舒爾斯期權定價（含股息及 Delta）</a></td><td class="ref-tag">求期權價格 C、P 及 Delta 值</td></tr>
+<tr><td class="ref-no">H13</td><td><a class="ref-name" href="finance/H13SumOfYearsDigitsDepreciation.html">年數合計折舊</a></td><td class="ref-tag">年數合計法求各年折舊費用</td></tr>
+<tr><td class="ref-no">H14</td><td><a class="ref-name" href="finance/H14DoubleDecliningDepreciation.html">雙倍餘額遞減折舊</a></td><td class="ref-tag">雙倍餘額遞減法求各年折舊</td></tr>
+<tr><td class="ref-no">H15</td><td><a class="ref-name" href="finance/H15DiscountedCashFlowUnordered.html">貼現現金流（自由輸入次序）</a></td><td class="ref-tag">自由序貼現現金流求淨現值</td></tr>
+<tr><td class="ref-no">H16</td><td><a class="ref-name" href="finance/H16DiscountedCashFlowOrdered.html">貼現現金流（按時序及頻數）</a></td><td class="ref-tag">支援頻數輸入求貼現淨現值</td></tr>
+<tr><td class="ref-no">H17</td><td><a class="ref-name" href="finance/H17DayCount30360.html">30/360 日數計算法</a></td><td class="ref-tag">30/360 PSA 計算兩日相差日數</td></tr>
+<tr><td class="ref-no">H18</td><td><a class="ref-name" href="finance/H18BondValuation30360.html">債券價值計算（30/360）</a></td><td class="ref-tag">30/360 法求債券累計利息及買價</td></tr>
+<tr><td class="ref-no">H19</td><td><a class="ref-name" href="finance/H19BondCalculation5Variable.html">債券計算（五項互求）</a></td><td class="ref-tag">債券現值、票面、息率及期數互求</td></tr>
+<tr><td class="ref-no">H20</td><td><a class="ref-name" href="finance/H20PriceArcElasticity.html">價格彈性（弧彈性）</a></td><td class="ref-tag">中點法計算需求及供應價格彈性</td></tr>
+<tr><td class="ref-no">H21</td><td><a class="ref-name" href="finance/H21GDPImplicitPriceDeflator.html">GDP 內含平減物價指數</a></td><td class="ref-tag">GDP 平減指數與名義、實際 GDP 互算</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-I">
+<div class="cat-section-head"><h2>科學及工程</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">I1</td><td><a class="ref-name" href="science-engineering/I1EquationsOfMotionSUVAT.html">勻加速運動公式</a></td><td class="ref-tag">勻加速五量知三求二（含雙解）</td></tr>
+<tr><td class="ref-no">I2</td><td><a class="ref-name" href="science-engineering/I2ElasticCollision.html">完全彈性碰撞</a></td><td class="ref-tag">完全彈性碰撞後兩物體末速度</td></tr>
+<tr><td class="ref-no">I3</td><td><a class="ref-name" href="science-engineering/I3LensAndMirrorFormula.html">透鏡及面鏡公式</a></td><td class="ref-tag">透鏡公式求像距及像高</td></tr>
+<tr><td class="ref-no">I4</td><td><a class="ref-name" href="science-engineering/I4RefractionAndCriticalAngle.html">折射定律及臨界角</a></td><td class="ref-tag">斯涅耳定律及全反射臨界角</td></tr>
+<tr><td class="ref-no">I5</td><td><a class="ref-name" href="science-engineering/I5PrismCalculation.html">稜鏡計算</a></td><td class="ref-tag">稜鏡最小偏向角及折射率</td></tr>
+<tr><td class="ref-no">I6</td><td><a class="ref-name" href="science-engineering/I6MixtureFinalTemperature.html">混合物溫度（求末溫）</a></td><td class="ref-tag">混合兩物體求熱平衡末溫</td></tr>
+<tr><td class="ref-no">I7</td><td><a class="ref-name" href="science-engineering/I7MixtureAnyUnknown.html">混合物溫度（任意未知量）</a></td><td class="ref-tag">熱平衡混合求任意單一未知量</td></tr>
+<tr><td class="ref-no">I8</td><td><a class="ref-name" href="science-engineering/I8HeatCapacityAndLatentHeat.html">熱容量及潛熱計算</a></td><td class="ref-tag">熱平衡分組求解單一未知量</td></tr>
+<tr><td class="ref-no">I9</td><td><a class="ref-name" href="science-engineering/I9OhmsLawAndElectricPower.html">歐姆定律及電功率</a></td><td class="ref-tag">V、I、R、P 已知二求二</td></tr>
+<tr><td class="ref-no">I10</td><td><a class="ref-name" href="science-engineering/I10ParallelResistorsSeriesCapacitors.html">並聯電阻／串聯電容</a></td><td class="ref-tag">並聯電阻或串聯電容接力累加</td></tr>
+<tr><td class="ref-no">I11</td><td><a class="ref-name" href="science-engineering/I11RadioactiveDecayAndHalfLife.html">放射衰變計算</a></td><td class="ref-tag">衰變四量（A、A₀、t、t₁/₂）知三求一</td></tr>
+<tr><td class="ref-no">I12</td><td><a class="ref-name" href="science-engineering/I12SuccessiveApproximationADC.html">連續趨近法 ADC</a></td><td class="ref-tag">逐步顯示 SAR ADC 逼近輸出</td></tr>
+<tr><td class="ref-no">I13</td><td><a class="ref-name" href="science-engineering/I13FFT4Point.html">四點快速傅立葉轉換（FFT）</a></td><td class="ref-tag">四點取樣離散傅立葉轉換</td></tr>
+<tr><td class="ref-no">I14</td><td><a class="ref-name" href="science-engineering/I14FFT8Point.html">八點快速傅立葉轉換（FFT）</a></td><td class="ref-tag">八點取樣離散傅立葉轉換</td></tr>
+<tr><td class="ref-no">I15</td><td><a class="ref-name" href="science-engineering/I15ArithmeticCoding.html">算術編碼</a></td><td class="ref-tag">最多六符號算術編碼碼字區間</td></tr>
+<tr><td class="ref-no">I16</td><td><a class="ref-name" href="science-engineering/I16RSAKeyGeneration.html">RSA 公鑰及私鑰生成</a></td><td class="ref-tag">由質數 p、q 生成 RSA 密鑰</td></tr>
+<tr><td class="ref-no">I17</td><td><a class="ref-name" href="science-engineering/I17RSAEncryptionDecryption.html">RSA 加密及解密</a></td><td class="ref-tag">RSA 公鑰私鑰加解密運算</td></tr>
+<tr><td class="ref-no">I18</td><td><a class="ref-name" href="science-engineering/I18FilterImpulseResponse.html">濾波器衝擊反應</a></td><td class="ref-tag">差分方程逐項求衝擊反應</td></tr>
+<tr><td class="ref-no">I19</td><td><a class="ref-name" href="science-engineering/I19DeltaStarResistanceTransform.html">Δ ↔ Y 電阻網絡變換</a></td><td class="ref-tag">Δ 與 Y 型電阻網絡互相變換</td></tr>
+<tr><td class="ref-no">I20</td><td><a class="ref-name" href="science-engineering/I20MinimumLossMatching.html">最小損失阻抗匹配</a></td><td class="ref-tag">最小損失匹配網絡電阻及衰減</td></tr>
+<tr><td class="ref-no">I21</td><td><a class="ref-name" href="science-engineering/I21ElementGroupAndPeriod.html">元素的族及周期</a></td><td class="ref-tag">原子序查周期與族（全元素）</td></tr>
+<tr><td class="ref-no">I22</td><td><a class="ref-name" href="science-engineering/I22OutermostShellElectrons.html">元素最外層電子數</a></td><td class="ref-tag">原子序查最外層電子數目</td></tr>
+<tr><td class="ref-no">I23</td><td><a class="ref-name" href="science-engineering/I23ElementGroupPeriodOuterAll.html">元素的族、周期及外層電子（全元素版）</a></td><td class="ref-tag">原子序查周期、族及最外層電子</td></tr>
+<tr><td class="ref-no">I24</td><td><a class="ref-name" href="science-engineering/I24ElementShellsGroupPeriodZ20.html">元素的族、周期及電子排佈（Z ≤ 20）</a></td><td class="ref-tag">原子序 1–20 電子排佈、族及周期</td></tr>
+<tr><td class="ref-no">I25</td><td><a class="ref-name" href="science-engineering/I25SoundIntensityAndDecibel.html">聲強及聲強級</a></td><td class="ref-tag">聲強與分貝聲強級互換及相加</td></tr>
+<tr><td class="ref-no">I26</td><td><a class="ref-name" href="science-engineering/I26DistanceIntersection.html">距離交會計算</a></td><td class="ref-tag">已知兩點及距離求交會點坐標</td></tr>
+<tr><td class="ref-no">I27</td><td><a class="ref-name" href="science-engineering/I27ReactionActivationEnergy.html">化學反應活化能</a></td><td class="ref-tag">溫度與速率常數求活化能 Ea</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-J">
+<div class="cat-section-head"><h2>數論</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">J1</td><td><a class="ref-name" href="number-theory/J1QuotientAndRemainderCOMP.html">商及餘數（COMP 模式）</a></td><td class="ref-tag">整數除法商及餘數（支援負數）</td></tr>
+<tr><td class="ref-no">J2</td><td><a class="ref-name" href="number-theory/J2QuotientAndRemainderBASE.html">商及餘數（BASE 模式）</a></td><td class="ref-tag">BASE 模式 18 bytes 求商及餘數</td></tr>
+<tr><td class="ref-no">J3</td><td><a class="ref-name" href="number-theory/J3PowerModRemainderBASE.html">正整數冪餘數（BASE 模式）</a></td><td class="ref-tag">BASE 模式計 Xᵃ mod b</td></tr>
+<tr><td class="ref-no">J4</td><td><a class="ref-name" href="number-theory/J4PowerModRemainderSigned.html">正整數冪餘數（支援負底數與負除數）</a></td><td class="ref-tag">負底數及負除數的冪餘數</td></tr>
+<tr><td class="ref-no">J5</td><td><a class="ref-name" href="number-theory/J5ChineseRemainderTheorem.html">孫子定理（中國餘數定理）</a></td><td class="ref-tag">互質除數求最小解與通解</td></tr>
+<tr><td class="ref-no">J6</td><td><a class="ref-name" href="number-theory/J6LinearCongruencesBASE.html">聯立同餘式（BASE 模式・除數免互質）</a></td><td class="ref-tag">BASE 模式聯立同餘式（免互質）</td></tr>
+<tr><td class="ref-no">J7</td><td><a class="ref-name" href="number-theory/J7LinearCongruencesSD.html">聯立同餘式（SD 模式・大除數版）</a></td><td class="ref-tag">SD 模式大除數同餘式求解</td></tr>
+<tr><td class="ref-no">J8</td><td><a class="ref-name" href="number-theory/J8PrimeFactorisationOneByOne.html">質因數分解（逐一顯示）</a></td><td class="ref-tag">逐一顯示質因數（1 表完結）</td></tr>
+<tr><td class="ref-no">J9</td><td><a class="ref-name" href="number-theory/J9PrimeFactorisationWithPowers.html">質因數分解（連同冪數）</a></td><td class="ref-tag">顯示質因數及其對應冪數</td></tr>
+<tr><td class="ref-no">J10</td><td><a class="ref-name" href="number-theory/J10PrimeFactorisationDMS.html">質因數分解（度分秒形式）</a></td><td class="ref-tag">以度分秒形式顯示質因數及冪數</td></tr>
+<tr><td class="ref-no">J11</td><td><a class="ref-name" href="number-theory/J11PrimeFactorisationFast.html">質因數分解（快速逐一顯示）</a></td><td class="ref-tag">高速逐一顯示質因數</td></tr>
+<tr><td class="ref-no">J12</td><td><a class="ref-name" href="number-theory/J12HCFOfTwoNumbers.html">兩數的最大公因數（HCF）</a></td><td class="ref-tag">求兩個正整數的 HCF</td></tr>
+<tr><td class="ref-no">J13</td><td><a class="ref-name" href="number-theory/J13HCFOfNNumbers.html">N 個數的最大公因數（HCF）</a></td><td class="ref-tag">連續輸入求 N 個數的 HCF</td></tr>
+<tr><td class="ref-no">J14</td><td><a class="ref-name" href="number-theory/J14LCMOfNNumbers.html">N 個數的最小公倍數（LCM）</a></td><td class="ref-tag">連續輸入求 N 個數的 LCM</td></tr>
+<tr><td class="ref-no">J15</td><td><a class="ref-name" href="number-theory/J15HCFAndLCMOfTwoNumbers.html">兩數的 HCF 及 LCM</a></td><td class="ref-tag">同時求兩數的 HCF 與 LCM</td></tr>
+<tr><td class="ref-no">J16</td><td><a class="ref-name" href="number-theory/J16HCFLCMReductionUpdated.html">兩數的 HCF、LCM 及約分（新版）</a></td><td class="ref-tag">求兩數 HCF、約簡分數與 LCM</td></tr>
+<tr><td class="ref-no">J17</td><td><a class="ref-name" href="number-theory/J17HCFLCMReductionLegacy.html">兩數的 HCF、LCM 及約分（舊版）</a></td><td class="ref-tag">HCF、約分與 LCM（舊版程式）</td></tr>
+<tr><td class="ref-no">J18</td><td><a class="ref-name" href="number-theory/J18HCFAndLCMOfNNumbers.html">N 個數的 HCF 及 LCM</a></td><td class="ref-tag">逐一輸入求 N 個數 HCF 與 LCM</td></tr>
+<tr><td class="ref-no">J19</td><td><a class="ref-name" href="number-theory/J19ExtendedGCDBezout.html">擴充歐幾里得演算法（貝祖等式）</a></td><td class="ref-tag">求 gcd(a, b) 與 ax + by 整數解</td></tr>
+<tr><td class="ref-no">J20</td><td><a class="ref-name" href="number-theory/J20FermatPrimalityTest.html">費馬質數檢驗</a></td><td class="ref-tag">費馬小定理檢驗合成數</td></tr>
+<tr><td class="ref-no">J21</td><td><a class="ref-name" href="number-theory/J21MillerRabinPrimalityTest.html">米勒－拉賓質數檢驗</a></td><td class="ref-tag">米勒－拉賓合數機率檢驗</td></tr>
+<tr><td class="ref-no">J22</td><td><a class="ref-name" href="number-theory/J22PrimeTestAndRangeCount.html">質數測試及區間計數</a></td><td class="ref-tag">區間質數計數與單數質數驗證</td></tr>
+<tr><td class="ref-no">J23</td><td><a class="ref-name" href="number-theory/J23SmallestNDivisibleByY.html">線性同餘最小非負解（C + nX 整除問題）</a></td><td class="ref-tag">求最小非負 n 使 Y 整除 C + nX</td></tr>
+<tr><td class="ref-no">J24</td><td><a class="ref-name" href="number-theory/J24PrimitivePythagoreanTriple.html">基本勾股數組生成</a></td><td class="ref-tag">歐幾里得公式生成互質勾股數組</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-K">
+<div class="cat-section-head"><h2>日期及時間</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">K1</td><td><a class="ref-name" href="dates-time/K1DaysBetweenTwoDates.html">兩日期間的日數</a></td><td class="ref-tag">計算兩個公曆日期間相差日數</td></tr>
+<tr><td class="ref-no">K2</td><td><a class="ref-name" href="dates-time/K2DayOfTheWeek.html">星期幾計算</a></td><td class="ref-tag">由年、月、日求該日星期幾</td></tr>
+<tr><td class="ref-no">K3</td><td><a class="ref-name" href="dates-time/K3JulianDayNumber.html">儒略日計算</a></td><td class="ref-tag">公曆年月日換算儒略日數</td></tr>
+<tr><td class="ref-no">K4</td><td><a class="ref-name" href="dates-time/K4JulianDayToGregorianDate.html">儒略日反求公曆日期</a></td><td class="ref-tag">儒略日數反推公曆年月日</td></tr>
+<tr><td class="ref-no">K5</td><td><a class="ref-name" href="dates-time/K5DateArithmetic.html">日期加減計算</a></td><td class="ref-tag">加減指定日數求前後公曆日期</td></tr>
+<tr><td class="ref-no">K6</td><td><a class="ref-name" href="dates-time/K6DateOffsetDayCountWeekday.html">日期加減、相差日數及星期三合一</a></td><td class="ref-tag">三合一：日期加減、日數及星期</td></tr>
+<tr><td class="ref-no">K7</td><td><a class="ref-name" href="dates-time/K7DateOfEaster.html">復活節日期計算</a></td><td class="ref-tag">由年份求每年復活節月與日</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-L">
+<div class="cat-section-head"><h2>遊戲</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">L1</td><td><a class="ref-name" href="games/L1Arithmetic24Digits.html">合 24 遊戲（四位數字版）</a></td><td class="ref-tag">隨機出四個 1–9 非零數字合 24</td></tr>
+<tr><td class="ref-no">L2</td><td><a class="ref-name" href="games/L2Arithmetic24Cards.html">合 24 遊戲（撲克 1–13 版）</a></td><td class="ref-tag">隨機抽四張 1–13 撲克牌合 24</td></tr>
+<tr><td class="ref-no">L3</td><td><a class="ref-name" href="games/L3Arithmetic24SolverSingle.html">合 24 求解器（單解版）</a></td><td class="ref-tag">輸入四數找出其中一組 24 算式</td></tr>
+<tr><td class="ref-no">L4</td><td><a class="ref-name" href="games/L4Arithmetic24SolverAll.html">合 24 求解器（全解搜尋版）</a></td><td class="ref-tag">窮舉所有括號形式找全部 24 解</td></tr>
+<tr><td class="ref-no">L5</td><td><a class="ref-name" href="games/L5GuessNumber0To999.html">估數字遊戲（0–999 大小提示）</a></td><td class="ref-tag">估 0–999 整數（過大／過小提示）</td></tr>
+<tr><td class="ref-no">L6</td><td><a class="ref-name" href="games/L6GuessNumber1To1000Range.html">估數字遊戲（1–1000 範圍提示）</a></td><td class="ref-tag">估 1–1000 整數（動態收窄範圍）</td></tr>
+<tr><td class="ref-no">L7</td><td><a class="ref-name" href="games/L7GuessNumberCustomBound.html">估數字遊戲（自訂上限版）</a></td><td class="ref-tag">自訂上限並統計猜測次數</td></tr>
+<tr><td class="ref-no">L8</td><td><a class="ref-name" href="games/L8LuckyNumberDrawGame.html">猜號碼抽獎遊戲</a></td><td class="ref-tag">從 1–30 選三個號碼對獎金</td></tr>
+<tr><td class="ref-no">L9</td><td><a class="ref-name" href="games/L9MastermindDistinctDigits.html">珠機妙算（不重複數字版）</a></td><td class="ref-tag">四位不重複數字猜謎（位置提示）</td></tr>
+<tr><td class="ref-no">L10</td><td><a class="ref-name" href="games/L10MastermindRepeatedDigits.html">珠機妙算（可重複數字版）</a></td><td class="ref-tag">REG Lin 四位可重複數字猜謎</td></tr>
+<tr><td class="ref-no">L11</td><td><a class="ref-name" href="games/L11MastermindSelectableRepeats.html">珠機妙算（可選是否重複）</a></td><td class="ref-tag">開局自選數字可否重複</td></tr>
+<tr><td class="ref-no">L12</td><td><a class="ref-name" href="games/L12MastermindCompact.html">珠機妙算（156 bytes 精簡版）</a></td><td class="ref-tag">156 bytes 精簡四位數字猜謎</td></tr>
+<tr><td class="ref-no">L13</td><td><a class="ref-name" href="games/L13MastermindSolver.html">珠機妙算解答器（電腦反猜）</a></td><td class="ref-tag">電腦逐步猜出你心中的四位數</td></tr>
+<tr><td class="ref-no">L14</td><td><a class="ref-name" href="games/L14SlotMachineFixedStake.html">老虎機（固定注碼版）</a></td><td class="ref-tag">拉三個數字按賠率累計現金</td></tr>
+<tr><td class="ref-no">L15</td><td><a class="ref-name" href="games/L15SlotMachineCustomBet.html">老虎機（自由投注版）</a></td><td class="ref-tag">每局自訂注碼按賠率結算</td></tr>
+<tr><td class="ref-no">L16</td><td><a class="ref-name" href="games/L16LastNumberGame.html">最後數字遊戲（搶 0 輸家）</a></td><td class="ref-tag">輪流減 1–3，使數歸零者敗</td></tr>
+<tr><td class="ref-no">L17</td><td><a class="ref-name" href="games/L17GuessAPointDistanceHints.html">估坐標位置遊戲</a></td><td class="ref-tag">隨機整數坐標（距離提示）</td></tr>
+<tr><td class="ref-no">L18</td><td><a class="ref-name" href="games/L18ArithmeticMathDrill.html">四則運算數學操練</a></td><td class="ref-tag">隨機出四則運算題並批改計分</td></tr>
+<tr><td class="ref-no">L19</td><td><a class="ref-name" href="games/L19BattleGameVsCPU.html">對戰遊戲（人機對戰版）</a></td><td class="ref-tag">1–6 出招與計數機鬥 HP／MP</td></tr>
+<tr><td class="ref-no">L20</td><td><a class="ref-name" href="games/L20BattleGameTwoPlayers.html">對戰遊戲（雙人對戰版）</a></td><td class="ref-tag">雙人輪流出招追蹤 HP／MP</td></tr>
+<tr><td class="ref-no">L21</td><td><a class="ref-name" href="games/L21MemoryNumberGameStandard.html">記憶數字遊戲（標準版）</a></td><td class="ref-tag">記憶顯示數字逐關升級</td></tr>
+<tr><td class="ref-no">L22</td><td><a class="ref-name" href="games/L22MemoryNumberGameAntiCheat.html">記憶數字遊戲（防作弊選關版）</a></td><td class="ref-tag">加入防作弊、機會次數及起始關</td></tr>
+<tr><td class="ref-no">L23</td><td><a class="ref-name" href="games/L23Buzz7Game.html">拍 7 遊戲</a></td><td class="ref-tag">遇含 7 或 7 的倍數輸入 0</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-M">
+<div class="cat-section-head"><h2>其他</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">M1</td><td><a class="ref-name" href="others/M1GammaFunctionReal.html">伽瑪函數 Γ(x)（實數版）</a></td><td class="ref-tag">Lanczos 近似求實數 Γ(x)</td></tr>
+<tr><td class="ref-no">M2</td><td><a class="ref-name" href="others/M2GammaFunctionComplex.html">伽瑪函數 Γ(z)（複數版）</a></td><td class="ref-tag">CMPLX 模式求複數 Γ(z)</td></tr>
+<tr><td class="ref-no">M3</td><td><a class="ref-name" href="others/M3LowerIncompleteGamma.html">低階不完全伽瑪函數 γ(a, x)</a></td><td class="ref-tag">計算低階不完全伽瑪 γ(a, x)</td></tr>
+<tr><td class="ref-no">M4</td><td><a class="ref-name" href="others/M4DigammaFunction.html">雙伽瑪函數 Ψ(x)</a></td><td class="ref-tag">計算雙伽瑪函數 Ψ(x)</td></tr>
+<tr><td class="ref-no">M5</td><td><a class="ref-name" href="others/M5GammaDigammaTrigamma.html">伽瑪、雙伽瑪及三伽瑪函數</a></td><td class="ref-tag">同時求 Γ(x)、Ψ(x) 及 Ψ₁(x)</td></tr>
+<tr><td class="ref-no">M6</td><td><a class="ref-name" href="others/M6LargeFactorial.html">大數階乘 n!（超內置上限）</a></td><td class="ref-tag">科學記數法計大數階乘 n!</td></tr>
+<tr><td class="ref-no">M7</td><td><a class="ref-name" href="others/M7LambertWFunction.html">朗伯 W 函數</a></td><td class="ref-tag">牛頓迭代求朗伯 W 函數 W(x)</td></tr>
+<tr><td class="ref-no">M8</td><td><a class="ref-name" href="others/M8ArithmeticGeometricMean.html">算術幾何平均（AGM）</a></td><td class="ref-tag">兩正實數的算術幾何平均</td></tr>
+<tr><td class="ref-no">M9</td><td><a class="ref-name" href="others/M9RiemannZetaFunction.html">黎曼 ζ 函數</a></td><td class="ref-tag">估算黎曼函數 ζ(s)</td></tr>
+<tr><td class="ref-no">M10</td><td><a class="ref-name" href="others/M10BetaFunctionReal.html">Beta 函數 B(x, y)（實數版）</a></td><td class="ref-tag">實數 Beta 函數 B(x, y) 與伽瑪</td></tr>
+<tr><td class="ref-no">M11</td><td><a class="ref-name" href="others/M11BetaFunctionComplex.html">Beta 函數 B(x, y)（複數版）</a></td><td class="ref-tag">支援複數的 Beta 函數 B(x, y)</td></tr>
+<tr><td class="ref-no">M12</td><td><a class="ref-name" href="others/M12BesselFunctionFirstKind.html">第一類貝塞爾函數 Jn(x)</a></td><td class="ref-tag">計算第一類貝塞爾函數 Jn(x)</td></tr>
+<tr><td class="ref-no">M13</td><td><a class="ref-name" href="others/M13CompleteEllipticIntegrals.html">第一及第二類完全橢圓積分</a></td><td class="ref-tag">計算完全橢圓積分 K(x) 與 E(x)</td></tr>
+<tr><td class="ref-no">M14</td><td><a class="ref-name" href="others/M14BodyMassIndex.html">身體質量指數（BMI）</a></td><td class="ref-tag">計算 BMI 指數及肥胖等級</td></tr>
+<tr><td class="ref-no">M15</td><td><a class="ref-name" href="others/M15TargetExerciseHeartRate.html">運動時理想心跳率</a></td><td class="ref-tag">卡氏公式求理想運動心跳區間</td></tr>
+<tr><td class="ref-no">M16</td><td><a class="ref-name" href="others/M16BasalMetabolicRate.html">基礎代謝率（BMR）</a></td><td class="ref-tag">計算男／女性每日基礎代謝率</td></tr>
+<tr><td class="ref-no">M17</td><td><a class="ref-name" href="others/M17HongKongIDCheckDigit.html">香港身份證核對數位</a></td><td class="ref-tag">計算身份證括號內的核對數位</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-N">
+<div class="cat-section-head"><h2>內置功能</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">N1</td><td><a class="ref-name" href="built-in-functions/N1DecimalToFractionBuiltIn.html">小數轉分數（內置功能）</a></td><td class="ref-tag">內置鍵將小數及循環小數化分數</td></tr>
+<tr><td class="ref-no">N2</td><td><a class="ref-name" href="built-in-functions/N2HCFAndLCMFractionReduction.html">最大公因數及最小公倍數（約簡分數法）</a></td><td class="ref-tag">以內置約簡分數求 HCF 與 LCM</td></tr>
+<tr><td class="ref-no">N3</td><td><a class="ref-name" href="built-in-functions/N3SuccessiveFunctionEvaluation.html">函數連續求值</a></td><td class="ref-tag">免寫程式連續求 f(0)、f(1)、f(2)</td></tr>
+<tr><td class="ref-no">N4</td><td><a class="ref-name" href="built-in-functions/N4CoordinateConversionPolRec.html">直角與極坐標轉換（Pol／Rec）</a></td><td class="ref-tag">內置 Pol／Rec 互換坐標</td></tr>
+<tr><td class="ref-no">N5</td><td><a class="ref-name" href="built-in-functions/N5IterativeRootFindingAns.html">數值迭代法與牛頓法求根（免寫程式）</a></td><td class="ref-tag">利用 Ans 迭代式逼近方程根</td></tr>
+<tr><td class="ref-no">N6</td><td><a class="ref-name" href="built-in-functions/N6NumberBaseCalculations.html">基數運算（二、八、十、十六進制）</a></td><td class="ref-tag">BASE 模式進制換算與邏輯運算</td></tr>
+<tr><td class="ref-no">N7</td><td><a class="ref-name" href="built-in-functions/N7ComplexNumberCalculations.html">複數運算（CMPLX 模式）</a></td><td class="ref-tag">複數四則運算與極坐標轉換</td></tr>
+<tr><td class="ref-no">N8</td><td><a class="ref-name" href="built-in-functions/N8ScientificConstants.html">內置科學常數</a></td><td class="ref-tag">40 個物理及化學內置科學常數</td></tr>
+<tr><td class="ref-no">N9</td><td><a class="ref-name" href="built-in-functions/N9SingleVariableStatisticsSD.html">普通單變數統計（SD 模式）</a></td><td class="ref-tag">SD 模式計算平均數與標準差</td></tr>
+<tr><td class="ref-no">N10</td><td><a class="ref-name" href="built-in-functions/N10RegressionCalculationsREG.html">雙變數回歸計算（REG 模式）</a></td><td class="ref-tag">線性、二次及非線性回歸計算</td></tr>
+<tr><td class="ref-no">N11</td><td><a class="ref-name" href="built-in-functions/N11IndependentMemoryAndAns.html">獨立記憶（M）與答案記憶（Ans）</a></td><td class="ref-tag">M 記憶累加及 Ans 連續運算</td></tr>
+<tr><td class="ref-no">N12</td><td><a class="ref-name" href="built-in-functions/N12PercentageCalculations.html">百分率運算</a></td><td class="ref-tag">% 鍵求百分率、加價與減價</td></tr>
+<tr><td class="ref-no">N13</td><td><a class="ref-name" href="built-in-functions/N13SexagesimalDMSConversion.html">時間、十進制與六十進制轉換</a></td><td class="ref-tag">°′″ 鍵互換十進制與度分秒</td></tr>
+<tr><td class="ref-no">N14</td><td><a class="ref-name" href="built-in-functions/N14AngleUnitConversion.html">角度單位轉換（度、弧度、百分度）</a></td><td class="ref-tag">Deg、Rad 與 Gra 角度單位互換</td></tr>
+<tr><td class="ref-no">N15</td><td><a class="ref-name" href="built-in-functions/N15DecimalPlacesAndSigFigs.html">小數位及有效數字顯示設定</a></td><td class="ref-tag">Fix、Sci 與 Norm 顯示格式設定</td></tr>
+<tr><td class="ref-no">N16</td><td><a class="ref-name" href="built-in-functions/N16EngineeringNotation.html">工程符號計算（ENG）</a></td><td class="ref-tag">以 10 的 3 次倍數冪次顯示</td></tr>
+<tr><td class="ref-no">N17</td><td><a class="ref-name" href="built-in-functions/N17ReplayMemoryBrowsing.html">重現記憶與編輯功能（REPLAY）</a></td><td class="ref-tag">翻查、修改及重算歷史算式</td></tr>
+<tr><td class="ref-no">N18</td><td><a class="ref-name" href="built-in-functions/N18DistanceAngleSlopePol.html">兩點距離、x 軸夾角及斜率（Pol 法）</a></td><td class="ref-tag">Pol 求兩點距離、夾角及斜率</td></tr>
+<tr><td class="ref-no">N19</td><td><a class="ref-name" href="built-in-functions/N19Lagrange3PointsBuiltInREGQuad.html">3 點拉格朗日插值（內置二次回歸法）</a></td><td class="ref-tag">REG Quad 三點插值多項式速求</td></tr>
+<tr><td class="ref-no">N20</td><td><a class="ref-name" href="built-in-functions/N20StraightLineREGLin.html">直線方程（內置線性回歸法）</a></td><td class="ref-tag">REG Lin 兩點速求直線斜率截距</td></tr>
+<tr><td class="ref-no">N21</td><td><a class="ref-name" href="built-in-functions/N21DivisionPointLineREGLin.html">分界點及直線方程（內置統計法）</a></td><td class="ref-tag">Stat 頻數求內外分點及直線方程</td></tr>
+<tr><td class="ref-no">N22</td><td><a class="ref-name" href="built-in-functions/N22PartialVariationBuiltInREG.html">部分變（含常數部分・回歸法）</a></td><td class="ref-tag">線性／倒數回歸求部分變常數</td></tr>
+<tr><td class="ref-no">N23</td><td><a class="ref-name" href="built-in-functions/N23QuadraticEquationBuiltInREGQuad.html">一元二次方程（內置二次回歸法）</a></td><td class="ref-tag">REG Quad 三點秒解二次方程</td></tr>
+<tr><td class="ref-no">N24</td><td><a class="ref-name" href="built-in-functions/N24Simultaneous2UnknownsREGLin.html">聯立二元一次方程（內置線性回歸法）</a></td><td class="ref-tag">REG Lin 免程式解二元聯立方程</td></tr>
+<tr><td class="ref-no">N25</td><td><a class="ref-name" href="built-in-functions/N25PolygonCentroidBuiltInREGLin.html">多邊形重心（內置線性回歸法）</a></td><td class="ref-tag">REG Lin 頂點平均值求重心坐標</td></tr>
+</tbody></table>
+</section>
+<section class="cat-section" id="cat-O">
+<div class="cat-section-head"><h2>內置程式庫</h2><a class="back-overview" href="#top">← 返回總覽</a></div>
+<table class="ref-table"><tbody>
+<tr><td class="ref-no">O1</td><td><a class="ref-name" href="built-in-formulas/O1FMLA01Quadratic.html">內置一元二次方程（FMLA 01）</a></td><td class="ref-tag">FMLA 01 解一元二次方程實根</td></tr>
+<tr><td class="ref-no">O2</td><td><a class="ref-name" href="built-in-formulas/O2FMLA02CosineLaw.html">內置餘弦定律（FMLA 02）</a></td><td class="ref-tag">FMLA 02 兩邊夾角求第三邊</td></tr>
+<tr><td class="ref-no">O3</td><td><a class="ref-name" href="built-in-formulas/O3FMLA03HeronFormula.html">希羅公式（FMLA 03）</a></td><td class="ref-tag">FMLA 03 三邊求三角形面積</td></tr>
+<tr><td class="ref-no">O4</td><td><a class="ref-name" href="built-in-formulas/O4FMLA04StandardNormalP.html">標準常態分佈 P(x)（FMLA 04）</a></td><td class="ref-tag">FMLA 04 求累積概率 P(Z ≤ x)</td></tr>
+<tr><td class="ref-no">O5</td><td><a class="ref-name" href="built-in-formulas/O5FMLA05StandardNormalQ.html">標準常態分佈 Q(x)（FMLA 05）</a></td><td class="ref-tag">FMLA 05 求 0 至 x 概率 Q(x)</td></tr>
+<tr><td class="ref-no">O6</td><td><a class="ref-name" href="built-in-formulas/O6FMLA06CoulombLaw.html">庫侖定律（FMLA 06）</a></td><td class="ref-tag">FMLA 06 庫侖定律求靜電力</td></tr>
+<tr><td class="ref-no">O7</td><td><a class="ref-name" href="built-in-formulas/O7FMLA07ConductorResistance.html">導電體電阻（FMLA 07）</a></td><td class="ref-tag">FMLA 07 電阻率求導體電阻</td></tr>
+<tr><td class="ref-no">O8</td><td><a class="ref-name" href="built-in-formulas/O8FMLA08MagneticForce.html">磁力（FMLA 08）</a></td><td class="ref-tag">FMLA 08 電流與磁場求磁力</td></tr>
+<tr><td class="ref-no">O9</td><td><a class="ref-name" href="built-in-formulas/O9FMLA09RCCircuitVoltage.html">RC 電路電阻終端電壓（FMLA 09）</a></td><td class="ref-tag">FMLA 09 求 RC 電路 R 終端電壓</td></tr>
+<tr><td class="ref-no">O10</td><td><a class="ref-name" href="built-in-formulas/O10FMLA10VoltageGain.html">分貝電壓增益（FMLA 10）</a></td><td class="ref-tag">FMLA 10 分貝電壓增益計算</td></tr>
+<tr><td class="ref-no">O11</td><td><a class="ref-name" href="built-in-formulas/O11FMLA11LRCSeriesImpedance.html">LRC 串聯電路阻抗（FMLA 11）</a></td><td class="ref-tag">FMLA 11 求 LRC 串聯電路阻抗</td></tr>
+<tr><td class="ref-no">O12</td><td><a class="ref-name" href="built-in-formulas/O12FMLA12LRCParallelImpedance.html">LRC 並聯電路阻抗（FMLA 12）</a></td><td class="ref-tag">FMLA 12 求 LRC 並聯電路阻抗</td></tr>
+<tr><td class="ref-no">O13</td><td><a class="ref-name" href="built-in-formulas/O13FMLA13LCOscillationFreq.html">LC 電震動諧振頻率（FMLA 13）</a></td><td class="ref-tag">FMLA 13 求 LC 諧振頻率</td></tr>
+<tr><td class="ref-no">O14</td><td><a class="ref-name" href="built-in-formulas/O14FMLA14DistanceFallen.html">自由落體下降距離（FMLA 14）</a></td><td class="ref-tag">FMLA 14 求自由落體下降距離</td></tr>
+<tr><td class="ref-no">O15</td><td><a class="ref-name" href="built-in-formulas/O15FMLA15SimplePendulumPeriod.html">單擺周期（FMLA 15）</a></td><td class="ref-tag">FMLA 15 由擺長求單擺周期</td></tr>
+<tr><td class="ref-no">O16</td><td><a class="ref-name" href="built-in-formulas/O16FMLA16SpringPendulumPeriod.html">彈簧擺周期（FMLA 16）</a></td><td class="ref-tag">FMLA 16 求彈簧振子周期</td></tr>
+<tr><td class="ref-no">O17</td><td><a class="ref-name" href="built-in-formulas/O17FMLA17DopplerEffect.html">多普勒效應（FMLA 17）</a></td><td class="ref-tag">FMLA 17 多普勒效應接收頻率</td></tr>
+<tr><td class="ref-no">O18</td><td><a class="ref-name" href="built-in-formulas/O18FMLA18IdealGasLaw.html">理想氣體定律（FMLA 18）</a></td><td class="ref-tag">FMLA 18 理想氣體定律求壓強</td></tr>
+<tr><td class="ref-no">O19</td><td><a class="ref-name" href="built-in-formulas/O19FMLA19CentrifugalForce.html">離心力（FMLA 19）</a></td><td class="ref-tag">FMLA 19 圓周運動離心力計算</td></tr>
+<tr><td class="ref-no">O20</td><td><a class="ref-name" href="built-in-formulas/O20FMLA20ElasticEnergy.html">彈性能（FMLA 20）</a></td><td class="ref-tag">FMLA 20 彈性位能與伸長量</td></tr>
+<tr><td class="ref-no">O21</td><td><a class="ref-name" href="built-in-formulas/O21FMLA21BernoulliTheorem.html">伯努利定律（FMLA 21）</a></td><td class="ref-tag">FMLA 21 伯努利定律求常數</td></tr>
+<tr><td class="ref-no">O22</td><td><a class="ref-name" href="built-in-formulas/O22FMLA22StadiaHeight.html">視距測量計算（高度差・FMLA 22）</a></td><td class="ref-tag">FMLA 22 視距測量高差計算</td></tr>
+<tr><td class="ref-no">O23</td><td><a class="ref-name" href="built-in-formulas/O23FMLA23StadiaDistance.html">視距測量計算（水平距離・FMLA 23）</a></td><td class="ref-tag">FMLA 23 視距法求水平距離</td></tr>
+</tbody></table>
+</section>
+</main>
+<footer class="site-foot">
+<span>WebCal · CASIO fx-50FH / fx-50FH II / fx-3650P II 速查手冊</span>
+<nav class="foot-nav"><a href="index.html">總覽</a><a href="guides/fx50FHFourModelsOverview.html">簡介</a><a href="guides/fx50FHUsageTips.html">貼士</a><a href="guides/fx50FHFAQ.html">FAQ</a></nav>
+</footer>
+</div>
+</div>
+</body>
+</html>

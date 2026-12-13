@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>8 程式的整合方法 · WebCal</title>
+<meta name="description" content="用 Goto 或 If／While 把多個程式併入同一程式位置，再按輸入編號選用。">
+<link rel="alternate" hreflang="zh-Hant-HK" href="combiningProgramsIntoOne.html">
+<link rel="alternate" hreflang="en" href="../en/guides/combiningProgramsIntoOne.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<script>{let theme=null;try{theme=localStorage.getItem("webcal_theme");}catch{}if(theme!=="light"&&theme!=="dark"){theme="light";if(matchMedia("(prefers-color-scheme: dark)").matches){theme="dark";}}document.documentElement.dataset.theme=theme;try{if(localStorage.getItem("webcal_sidebar")==="collapsed"){document.documentElement.dataset.sidebar="collapsed";}const w=Number(localStorage.getItem("webcal_sidebar_w"));if(w>=200&&w<=480){document.documentElement.style.setProperty("--sidebar-w",w+"px");}}catch{}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&amp;family=Google+Sans+Code:wght@400..700&amp;family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&amp;family=Noto+Sans+HK:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=20261213-prog-v6">
+<script src="../assets/search-index.js?v=de8943891f124d7f" defer></script>
+<script src="../assets/site.js?v=20261214-guides-v1" defer></script>
+</head>
+<body data-lang="zh" data-root="../" id="top" data-page="guides/combiningProgramsIntoOne">
+<a class="skip-link" href="#main">跳到內容</a>
+<header class="topbar">
+<button class="menu-btn" id="menu-btn" type="button" aria-label="選單" aria-expanded="false" aria-controls="sidebar">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+<a class="brand" href="../index.html">
+<svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="#121821" stroke="#0B57D0" stroke-width="1.5"/><rect x="6" y="5.5" width="20" height="7" rx="1.8" fill="#CFE0CD"/><circle cx="8.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="17" r="1.7" fill="#E8EDF4"/><circle cx="23.5" cy="17" r="1.7" fill="#6EA8FE"/><circle cx="8.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="13.5" cy="22.5" r="1.7" fill="#E8EDF4"/><circle cx="18.5" cy="22.5" r="1.7" fill="#E8EDF4"/><rect x="21.8" y="20.8" width="3.4" height="3.4" rx="1" fill="#F5B942"/></svg>
+<span>WebCal</span><span class="brand-model">fx-50FH</span>
+</a>
+<div class="search-wrap" role="search">
+<svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<input class="search-input" id="global-search" type="search" placeholder="搜尋程式或指南…" aria-label="搜尋程式或指南…" autocomplete="off">
+<span class="search-kbd">/</span>
+<div class="search-results" id="search-results" hidden></div>
+</div>
+<div class="topbar-tools">
+<a class="lang-switch" href="../en/guides/combiningProgramsIntoOne.html" hreflang="en" aria-label="English">EN</a>
+<button class="icon-btn" id="theme-toggle" type="button" aria-label="切換深淺色模式" title="切換深淺色模式">
+<svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
+</button>
+</div>
+</header>
+<div class="shell">
+<aside class="sidebar" id="sidebar" aria-label="程式分類">
+<ul class="side-list">
+<li><a class="side-link" href="../index.html"><span>總覽</span></a></li>
+<li><a class="side-link" href="../index.html#guides" aria-current="page"><span>入門與指南</span><span class="side-count">26</span></a></li>
+</ul>
+<div class="side-group">
+<div class="side-group-title">程式分類</div>
+<ul class="side-list">
+<li><a class="side-link" href="../index.html#cat-A"><span class="side-label"><span class="side-cat-code">A</span><span>方程</span></span><span class="side-count">49</span></a></li><li><a class="side-link" href="../index.html#cat-B"><span class="side-label"><span class="side-cat-code">B</span><span>代數</span></span><span class="side-count">53</span></a></li><li><a class="side-link" href="../index.html#cat-C"><span class="side-label"><span class="side-cat-code">C</span><span>矩陣及向量</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-D"><span class="side-label"><span class="side-cat-code">D</span><span>幾何</span></span><span class="side-count">19</span></a></li><li><a class="side-link" href="../index.html#cat-E"><span class="side-label"><span class="side-cat-code">E</span><span>坐標幾何</span></span><span class="side-count">31</span></a></li><li><a class="side-link" href="../index.html#cat-F"><span class="side-label"><span class="side-cat-code">F</span><span>數值方法</span></span><span class="side-count">51</span></a></li><li><a class="side-link" href="../index.html#cat-G"><span class="side-label"><span class="side-cat-code">G</span><span>統計</span></span><span class="side-count">38</span></a></li><li><a class="side-link" href="../index.html#cat-H"><span class="side-label"><span class="side-cat-code">H</span><span>財務</span></span><span class="side-count">21</span></a></li><li><a class="side-link" href="../index.html#cat-I"><span class="side-label"><span class="side-cat-code">I</span><span>科學及工程</span></span><span class="side-count">27</span></a></li><li><a class="side-link" href="../index.html#cat-J"><span class="side-label"><span class="side-cat-code">J</span><span>數論</span></span><span class="side-count">24</span></a></li><li><a class="side-link" href="../index.html#cat-K"><span class="side-label"><span class="side-cat-code">K</span><span>日期及時間</span></span><span class="side-count">7</span></a></li><li><a class="side-link" href="../index.html#cat-L"><span class="side-label"><span class="side-cat-code">L</span><span>遊戲</span></span><span class="side-count">23</span></a></li><li><a class="side-link" href="../index.html#cat-M"><span class="side-label"><span class="side-cat-code">M</span><span>其他</span></span><span class="side-count">17</span></a></li><li><a class="side-link" href="../index.html#cat-N"><span class="side-label"><span class="side-cat-code">N</span><span>內置功能</span></span><span class="side-count">25</span></a></li><li><a class="side-link" href="../index.html#cat-O"><span class="side-label"><span class="side-cat-code">O</span><span>內置程式庫</span></span><span class="side-count">23</span></a></li>
+</ul>
+</div>
+</aside>
+<div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
+<div class="stage-wrap">
+<main class="stage" id="main" tabindex="-1">
+<article class="doc">
+<nav class="crumbs"><a href="../index.html">總覽</a><span>/</span><a href="../index.html#guides">入門與指南</a><span>/</span><span class="crumb-no">8</span></nav>
+<header class="doc-head"><h1><span class="doc-no">8</span>程式的整合方法</h1><p class="doc-summary">用 Goto 或 If／While 把多個程式併入同一程式位置，再按輸入編號選用。</p>
+<div class="meta-pills"><span class="pill"><span class="pill-k">程式位置</span><span class="pill-v">4 個，可整合多個程式</span></span><span class="pill"><span class="pill-k">上限</span><span class="pill-v">680 bytes</span></span><span class="pill"><span class="pill-k">選擇</span><span class="pill-v">輸入編號（如 0、1、2）</span></span><span class="pill"><span class="pill-k">注意</span><span class="pill-v">ClrMemory 須移至最前且只留一個</span></span></div>
+</header>
+<div class="prose">
+<h2>程式</h2>
+
+
+<h3>Goto 方案一：各自獨立</h3>
+
+
+<figure class="program" id="program-1">
+<div class="program-head"><figcaption>選擇程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">Y</span> <span class="tok-op">=</span> <span class="tok-num">1</span> <span class="c-green"><span class="tok-op">=</span> <span class="tok-op">&gt;</span></span> <span class="tok-ctrl">Goto</span> <span class="tok-num">1</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">Y</span> <span class="tok-op">=</span> <span class="tok-num">2</span> <span class="c-green"><span class="tok-op">=</span> <span class="tok-op">&gt;</span></span> <span class="tok-ctrl">Goto</span> <span class="tok-num">2</span><span class="tok-sep">:</span></div>
+</div>
+<div class="program-legend"><span class="c-green">綠色是關係運算子的 =&gt; 符號</span></div>
+</figure>
+
+
+<figure class="program" id="program-2">
+<div class="program-head"><figcaption>程式編號 0 的程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="c-red">:</span></div>
+<div class="program-line"><span class="c-red">Goto 0:</span></div>
+<div class="program-line label"><span class="tok-ctrl">Lbl</span> <span class="tok-num">1</span><span class="tok-sep">:</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-3">
+<div class="program-head"><figcaption>程式編號 1 的程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="c-red">:</span></div>
+<div class="program-line"><span class="c-red">Goto 0:</span></div>
+<div class="program-line label"><span class="tok-ctrl">Lbl</span> <span class="tok-num">2</span><span class="tok-sep">:</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-4">
+<div class="program-head"><figcaption>程式編號 2 的程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="c-red">:</span></div>
+<div class="program-line label"><span class="c-red">Lbl 0</span></div>
+</div>
+</figure>
+
+
+<h3>Goto 方案二：共用相同部份</h3>
+
+
+<figure class="program" id="program-5">
+<div class="program-head"><figcaption>共用的輸入</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-6">
+<div class="program-head"><figcaption>選擇程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-var">Y</span> <span class="tok-op">=</span> <span class="tok-num">1</span> <span class="c-green"><span class="tok-op">=</span> <span class="tok-op">&gt;</span></span> <span class="tok-ctrl">Goto</span> <span class="tok-num">1</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-var">Y</span> <span class="tok-op">=</span> <span class="tok-num">2</span> <span class="c-green"><span class="tok-op">=</span> <span class="tok-op">&gt;</span></span> <span class="tok-ctrl">Goto</span> <span class="tok-num">2</span><span class="tok-sep">:</span></div>
+</div>
+<div class="program-legend"><span class="c-green">綠色是關係運算子的 =&gt; 符號</span></div>
+</figure>
+
+
+<figure class="program" id="program-7">
+<div class="program-head"><figcaption>程式編號 0 的程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="c-red">:</span></div>
+<div class="program-line"><span class="c-red">Goto 0:</span></div>
+<div class="program-line label"><span class="tok-ctrl">Lbl</span> <span class="tok-num">1</span><span class="tok-sep">:</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-8">
+<div class="program-head"><figcaption>程式編號 1 的程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="c-red">:</span></div>
+<div class="program-line"><span class="c-red">Goto 0:</span></div>
+<div class="program-line label"><span class="tok-ctrl">Lbl</span> <span class="tok-num">2</span><span class="tok-sep">:</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-9">
+<div class="program-head"><figcaption>程式編號 2 的程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="c-red">:</span></div>
+<div class="program-line label"><span class="c-red">Lbl 0</span></div>
+</div>
+</figure>
+
+
+<h3>If / While：二合一</h3>
+
+
+<figure class="program" id="program-10">
+<div class="program-head"><figcaption>二合一</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">If</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">Then</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-11">
+<div class="program-head"><figcaption>控制用的 If</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="c-red">If</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">Then</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-12">
+<div class="program-head"><figcaption>結束 If 並接上程式編號 0 的程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="c-red">IfEnd:</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-13">
+<div class="program-head"><figcaption>用 While 控制</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">While</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-14">
+<div class="program-head"><figcaption>結束 While 並接上程式編號 0 的程式</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="c-red">WhileEnd:</span></div>
+</div>
+</figure>
+
+
+<h3>三個或以上</h3>
+
+
+<figure class="program" id="program-15">
+<div class="program-head"><figcaption>程式編號 1 的條件</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">If</span> <span class="tok-var">Y</span> <span class="tok-op">=</span> <span class="tok-num">1</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">Then</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-16">
+<div class="program-head"><figcaption>程式編號 2 的條件</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-ctrl">IfEnd</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">If</span> <span class="tok-var">Y</span> <span class="tok-op">=</span> <span class="tok-num">2</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">Then</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-17">
+<div class="program-head"><figcaption>其餘情況執行程式編號 0</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-ctrl">Else</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-18">
+<div class="program-head"><figcaption>程式編號 1 的條件</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-io">?</span> <span class="tok-io">→</span> <span class="tok-var">Y</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">While</span> <span class="tok-var">Y</span> <span class="tok-op">=</span> <span class="tok-num">1</span><span class="tok-sep">:</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-19">
+<div class="program-head"><figcaption>程式編號 2 的條件</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-ctrl">WhileEnd</span><span class="tok-sep">:</span></div>
+<div class="program-line"><span class="tok-ctrl">While</span> <span class="tok-var">Y</span> <span class="tok-op">=</span> <span class="tok-num">2</span><span class="tok-sep">:</span></div>
+</div>
+</figure>
+
+
+<figure class="program" id="program-20">
+<div class="program-head"><figcaption>其餘情況執行程式編號 0</figcaption><button class="copy-btn" type="button">複製</button></div>
+<div class="program-body">
+<div class="program-line"><span class="tok-disp">◢</span></div>
+<div class="program-line"><span class="tok-ctrl">WhileEnd</span><span class="tok-sep">:</span></div>
+</div>
+</figure>
+
+
+<div class="note">
+<ul>
+<li>四個程式位置可各存多個程式，以編號（0、1、2…）在開頭選用；整合後仍受 680 bytes 限制。</li>
+<li><code><span class="t-cmd">ClrMemory</span><span class="t-sep">:</span></code> 須移至整合程式最前，多個程式都有時只留一個。</li>
+<li>Goto 方案一：先入編號 Y 再跳轉；<code><span class="t-cmd">Lbl</span></code> 編號各異。最簡單，現成程式多可直接併入，但每加一個程式都要額外控制碼。</li>
+<li>縮短：紅色 <span class="c-red">: Goto 0 :</span> 可改為 <code><span class="t-io">◢</span></code>，最後的 <span class="c-red">: Lbl 0</span> 可省；但此後不會自動結束，須按 <kbd>AC</kbd>。</li>
+<li>Goto 方案二：把共用的輸入改成相同（用同一組記憶），相似度越高越省空間。</li>
+<li>二合一：輸入 Y，真則執行程式 1，否則程式 0。比 Goto 簡潔，但 If 內不可再有 If，否則 Syntax ERROR。</li>
+<li>只有一個程式含 If：把控制用 If 抽出，只包住另一程式，該程式執行完須按 <kbd>AC</kbd>。</li>
+<li>兩個程式都有 If：改用 While 控制；但 While 內不可再有 While 或 For，最終或需回到 Goto。</li>
+<li>N 合一同理，寫法可用 If 或 While；有相同部份時可借方案二省空間。</li>
+</ul>
+</div>
+
+
+<div class="warn">
+<p>被整合的程式若本身有 Goto / Lbl，其編號不可與整合用的編號重複，否則衝突；改用未用的編號組合即可。</p>
+</div>
+</div>
+</article>
+</main>
+<footer class="site-foot">
+<span>WebCal · CASIO fx-50FH / fx-50FH II / fx-3650P II 速查手冊</span>
+<nav class="foot-nav"><a href="../index.html">總覽</a><a href="fx50FHFourModelsOverview.html">簡介</a><a href="fx50FHUsageTips.html">貼士</a><a href="fx50FHFAQ.html">FAQ</a></nav>
+</footer>
+</div>
+</div>
+</body>
+</html>
